@@ -9,6 +9,66 @@
     "en": {
      "title": "Retail Traffic Software That Keeps Lines Moving",
      "description": "Retail traffic software helps stores reduce visible lines, guide customers by phone, and give teams a clearer view of daily service demand at every site."
+    },
+    "zh-tw": {
+     "title": "零售客流管理系統：讓排隊人潮順暢流動",
+     "description": "零售客流管理系統能減少店內排隊人龍，用手機引導客人，並讓團隊清楚掌握每間門市每天的服務需求。"
+    },
+    "zh-hk": {
+     "title": "零售客流管理系統：令排隊人潮暢順流動",
+     "description": "零售客流管理系統有助店舖減少排隊人龍、以手機引導客人，並讓團隊清楚掌握各分店每日的服務需求。"
+    },
+    "zh-cn": {
+     "title": "零售客流管理系统：让排队人流顺畅流动",
+     "description": "零售客流管理系统帮助门店减少排队长龙、用手机引导顾客，并让团队清楚掌握每家门店每天的服务需求。"
+    },
+    "ja": {
+     "title": "小売店の来店客管理ソフト｜レジ前の行列を減らしスムーズな順番待ちを実現",
+     "description": "小売店向けの来店客管理ソフトで、目に見える行列を減らし、スマホでお客様を案内し、店舗ごとの日々の需要を把握できます。"
+    },
+    "ko": {
+     "title": "매장 대기 줄을 줄이는 리테일 고객 흐름 관리 소프트웨어",
+     "description": "리테일 고객 흐름 관리 소프트웨어로 매장 대기 줄을 줄이고, 휴대폰으로 고객을 안내하며, 매장별 일일 서비스 수요를 파악할 수 있습니다."
+    },
+    "tl": {
+     "title": "Retail Traffic Software: Paano Panatilihing Gumagalaw ang Pila sa Tindahan",
+     "description": "Tinutulungan ng retail traffic software ang mga tindahan na bawasan ang pila, gabayan ang customer sa phone, at makita ang demand sa bawat branch."
+    },
+    "fr": {
+     "title": "Logiciel de gestion des flux en magasin : fluidifiez vos files d’attente",
+     "description": "Un logiciel de gestion des flux aide les magasins à réduire les files visibles, guider les clients par téléphone et mieux suivre la demande."
+    },
+    "es": {
+     "title": "Software de flujo de clientes en tiendas para que la fila avance",
+     "description": "El software de flujo de clientes ayuda a las tiendas a reducir filas visibles, guiar a los clientes por teléfono y ver mejor la demanda diaria."
+    },
+    "pt": {
+     "title": "Software de fluxo de clientes para lojas: filas que andam",
+     "description": "Software de fluxo de clientes ajuda lojas a reduzir filas visíveis, orientar clientes pelo celular e enxergar melhor a demanda diária."
+    },
+    "ru": {
+     "title": "Программа для управления потоком покупателей в магазине: очереди без столпотворения",
+     "description": "Программа для управления потоком покупателей сокращает видимые очереди, ведёт клиентов через телефон и показывает команде реальный спрос."
+    },
+    "ar": {
+     "title": "برنامج إدارة حركة العملاء في المتاجر: طوابير أقصر وخدمة أسرع",
+     "description": "يساعد برنامج إدارة حركة العملاء المتاجر على تقليل الطوابير المرئية وتوجيه العملاء عبر الهاتف ومنح الفرق رؤية أوضح للطلب اليومي."
+    },
+    "hi": {
+     "title": "रिटेल ट्रैफ़िक सॉफ़्टवेयर: दुकान में कतारें तेज़ी से आगे बढ़ाएँ",
+     "description": "रिटेल ट्रैफ़िक सॉफ़्टवेयर दुकानों में दिखने वाली कतारें घटाता है, ग्राहकों को फ़ोन से गाइड करता है और हर स्टोर की रोज़ की मांग साफ़ दिखाता है।"
+    },
+    "bn": {
+     "title": "রিটেইল ট্রাফিক সফটওয়্যার: দোকানের লাইন দ্রুত এগিয়ে নিন",
+     "description": "রিটেইল ট্রাফিক সফটওয়্যার দোকানে দৃশ্যমান লাইন কমায়, ফোনে গ্রাহকদের পথ দেখায় এবং প্রতিটি শাখার দৈনিক চাহিদা স্পষ্ট করে।"
+    },
+    "id": {
+     "title": "Software Traffic Retail agar Antrean di Toko Tetap Lancar",
+     "description": "Software traffic retail membantu toko mengurangi antrean yang terlihat, memandu pelanggan lewat ponsel, dan memperjelas permintaan layanan harian."
+    },
+    "th": {
+     "title": "ซอฟต์แวร์จัดการลูกค้าในร้านค้าปลีก ช่วยให้คิวเดินเร็วขึ้น",
+     "description": "ซอฟต์แวร์จัดการลูกค้าในร้านค้าปลีกช่วยลดแถวหน้าเคาน์เตอร์ แจ้งคิวลูกค้าผ่านมือถือ และให้ทีมเห็นความต้องการใช้บริการในแต่ละวันของทุกสาขาได้ชัดเจนขึ้น"
     }
    }
   },
