@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "retail-traffic-software",
+   "pubDate": "2026-11-29T01:20:29.000Z",
+   "img": "img/retail-traffic-software.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/6785058b-c4cd-4879-acb5-a43a03a0c72f.webp",
+   "langs": {
+    "en": {
+     "title": "Retail Traffic Software That Keeps Lines Moving",
+     "description": "Retail traffic software helps stores reduce visible lines, guide customers by phone, and give teams a clearer view of daily service demand at every site."
+    }
+   }
+  },
+  {
    "slug": "clinic-arrival-workflow",
    "pubDate": "2026-11-28T01:22:24.000Z",
    "img": "img/clinic-arrival-workflow.webp",
