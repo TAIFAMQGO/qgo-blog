@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "queue-roi-digital-waiting-returns",
+   "pubDate": "2026-11-30T01:21:30.000Z",
+   "img": "img/queue-roi-digital-waiting-returns.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/4defda03-cd9a-4b20-85e8-ef4360d40a19.webp",
+   "langs": {
+    "en": {
+     "title": "Queue ROI: What Digital Waiting Really Returns",
+     "description": "Queue ROI is more than shorter lines. Learn how digital waitlists reduce staff strain, improve visits, and cut physical queue system costs for stores."
+    }
+   }
+  },
+  {
    "slug": "retail-traffic-software",
    "pubDate": "2026-11-29T01:20:29.000Z",
    "img": "img/retail-traffic-software.webp",
