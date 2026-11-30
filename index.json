@@ -9,6 +9,66 @@
     "en": {
      "title": "Queue ROI: What Digital Waiting Really Returns",
      "description": "Queue ROI is more than shorter lines. Learn how digital waitlists reduce staff strain, improve visits, and cut physical queue system costs for stores."
+    },
+    "zh-tw": {
+     "title": "排隊的投資報酬率：數位叫號到底能帶來什麼回報？",
+     "description": "排隊的投資報酬率不只是隊伍變短。看數位候位如何減輕員工負擔、改善來店體驗，並省下實體抽號機的成本。"
+    },
+    "zh-hk": {
+     "title": "排隊的投資回報：數碼取籌究竟帶來甚麼回報？",
+     "description": "排隊的投資回報不只是縮短人龍。了解數碼排隊如何減輕職員負擔、改善到店體驗，並節省實體取籌機成本。"
+    },
+    "zh-cn": {
+     "title": "排队的投资回报：数字化取号到底能带来什么回报？",
+     "description": "排队的投资回报不只是队伍变短。了解线上排队如何减轻员工负担、改善到店体验，并节省实体取号机成本。"
+    },
+    "ja": {
+     "title": "順番待ちのROIとは？デジタル化で得られる本当のリターン",
+     "description": "順番待ちのROIは行列短縮だけではありません。スタッフの負担軽減、来店体験の向上、発券機コスト削減の効果を解説します。"
+    },
+    "ko": {
+     "title": "대기 관리 ROI: 디지털 대기 시스템이 가져오는 실제 효과",
+     "description": "대기 관리 ROI는 짧은 줄 그 이상입니다. 디지털 대기로 직원 부담, 방문 경험, 번호표 발급기 비용이 어떻게 달라지는지 알아보세요."
+    },
+    "tl": {
+     "title": "Queue ROI: Ano Talaga ang Balik ng Digital na Pila",
+     "description": "Higit pa sa maikling pila ang queue ROI. Alamin kung paano binabawasan ng digital na pila ang pagod ng staff at gastos, at pinapaganda ang pagbisita."
+    },
+    "fr": {
+     "title": "ROI de la file d'attente : ce que rapporte vraiment l'attente digitale",
+     "description": "Le ROI d'une file d'attente digitale va au-delà de l'attente réduite : moins de pression sur le personnel, de meilleures visites, moins de matériel."
+    },
+    "es": {
+     "title": "ROI de la fila virtual: lo que realmente te deja la espera digital",
+     "description": "El ROI de una fila virtual va más allá de esperas cortas: menos presión para el personal, mejores visitas y menos costos de equipos físicos."
+    },
+    "pt": {
+     "title": "ROI da fila virtual: o que a espera digital realmente traz de retorno",
+     "description": "O ROI da fila virtual vai além de filas menores: menos sobrecarga para a equipe, visitas melhores e menos custos com máquinas de senha."
+    },
+    "ru": {
+     "title": "ROI очереди: что на самом деле даёт электронная очередь",
+     "description": "ROI очереди — это не только короткие очереди. Узнайте, как электронная очередь снижает нагрузку на персонал, улучшает визиты и сокращает затраты."
+    },
+    "ar": {
+     "title": "العائد على الاستثمار في الطوابير: ما الذي يقدمه الانتظار الرقمي فعلاً",
+     "description": "عائد الطابور أكثر من مجرد طوابير أقصر. تعرّف كيف تخفف قوائم الانتظار الرقمية ضغط الموظفين وتحسّن الزيارات وتقلل تكاليف أنظمة الطوابير."
+    },
+    "hi": {
+     "title": "कतार का ROI: डिजिटल इंतज़ार से असल में क्या फ़ायदा मिलता है",
+     "description": "कतार का ROI सिर्फ़ छोटी लाइन नहीं है। जानें कैसे डिजिटल वेटलिस्ट स्टाफ़ का बोझ घटाती, विज़िट बेहतर बनाती और फ़िज़िकल कतार सिस्टम का खर्च कम करती है।"
+    },
+    "bn": {
+     "title": "সারির ROI: ডিজিটাল অপেক্ষা আসলে কী ফেরত দেয়",
+     "description": "সারির ROI মানে শুধু ছোট লাইন নয়। জানুন ডিজিটাল ওয়েটলিস্ট কীভাবে কর্মীদের চাপ কমায়, ভিজিট উন্নত করে এবং ফিজিক্যাল সারি ব্যবস্থার খরচ কমায়।"
+    },
+    "id": {
+     "title": "ROI Antrean: Manfaat Nyata dari Antrean Digital",
+     "description": "ROI antrean bukan sekadar antrean lebih pendek. Pelajari cara antrean digital meringankan staf, memperbaiki kunjungan, dan memangkas biaya sistem fisik."
+    },
+    "th": {
+     "title": "ROI ของระบบคิว: ระบบคิวออนไลน์ให้ผลตอบแทนอะไรจริงๆ",
+     "description": "ROI ของระบบคิวไม่ได้มีแค่แถวที่สั้นลง มาดูว่าระบบคิวออนไลน์ช่วยลดภาระพนักงาน ยกระดับประสบการณ์ลูกค้า และลดต้นทุนเครื่องกดบัตรคิวให้ร้านได้อย่างไร"
     }
    }
   },
