@@ -9,6 +9,66 @@
     "en": {
      "title": "Restaurant Lobby Congestion Case Study Results",
      "description": "A restaurant lobby congestion case study showing how mobile queues can clear pickup bottlenecks, reduce staff interruptions, and improve wait visibility."
+    },
+    "zh-tw": {
+     "title": "餐廳門口大排長龍怎麼解？候位擁擠改善案例與成效",
+     "description": "透過餐廳門口擁擠的改善案例，看手機排隊叫號如何疏通取餐瓶頸、減少員工被打斷，讓等候進度一目了然。"
+    },
+    "zh-hk": {
+     "title": "餐廳門口人龍擠迫如何解決？候位擠擁改善個案與成效",
+     "description": "透過餐廳大堂擠迫的改善個案，了解手機取籌如何疏通取餐瓶頸、減少職員被打斷，令輪候進度一目了然。"
+    },
+    "zh-cn": {
+     "title": "餐厅门口排队拥堵怎么办？大堂拥堵改善案例与效果",
+     "description": "通过餐厅大堂拥堵的改善案例，看手机排队取号如何疏通取餐瓶颈、减少员工被打断，让等位进度一目了然。"
+    },
+    "ja": {
+     "title": "飲食店の待合スペース混雑を解消した事例：成果と改善のポイント",
+     "description": "飲食店の待合スペース混雑の事例。スマホ順番待ちで受け取り渋滞を解消し、スタッフへの問い合わせを減らし、待ち状況を見える化した方法を紹介します。"
+    },
+    "ko": {
+     "title": "레스토랑 대기 공간 혼잡 해결 사례와 결과",
+     "description": "레스토랑 대기 공간 혼잡 사례: 모바일 대기로 픽업 병목을 해소하고, 직원 업무 중단을 줄이며, 대기 현황을 투명하게 만든 방법을 소개합니다."
+    },
+    "tl": {
+     "title": "Siksikan sa Lobby ng Restaurant: Case Study at mga Resulta",
+     "description": "Case study sa siksikang lobby ng restaurant: paano binabawasan ng mobile queue ang bara sa pickup at abala sa staff, at nililinaw ang paghihintay."
+    },
+    "fr": {
+     "title": "Saturation de l'entrée d'un restaurant : résultats d'une étude de cas",
+     "description": "Étude de cas : comment une file d'attente sur téléphone désengorge l'entrée d'un restaurant, libère le personnel et rend l'attente visible."
+    },
+    "es": {
+     "title": "Congestión en la entrada de un restaurante: resultados de un caso de estudio",
+     "description": "Caso de estudio: cómo una fila en el teléfono despeja la entrada de un restaurante, reduce interrupciones al personal y hace visible la espera."
+    },
+    "pt": {
+     "title": "Congestionamento na entrada de restaurantes: resultados de um estudo de caso",
+     "description": "Estudo de caso: como uma fila no celular desafoga a entrada de um restaurante, reduz interrupções da equipe e deixa a espera visível."
+    },
+    "ru": {
+     "title": "Скопление гостей в холле ресторана: кейс и результаты",
+     "description": "Кейс о заторе в холле ресторана: как мобильная очередь разгружает зону выдачи, снижает нагрузку на персонал и делает ожидание прозрачным."
+    },
+    "ar": {
+     "title": "دراسة حالة: الحد من ازدحام مدخل المطعم والنتائج",
+     "description": "دراسة حالة عن ازدحام مدخل المطعم: كيف يخفف الطابور عبر الهاتف اختناق الاستلام ويقلل مقاطعة الموظفين ويوضح مدة الانتظار."
+    },
+    "hi": {
+     "title": "रेस्टोरेंट लॉबी में भीड़ की केस स्टडी: नतीजे और सबक",
+     "description": "रेस्टोरेंट लॉबी की भीड़ पर केस स्टडी: मोबाइल कतार से पिकअप की रुकावटें घटती हैं, स्टाफ़ कम टोका जाता है और इंतज़ार साफ़ दिखता है।"
+    },
+    "bn": {
+     "title": "রেস্টুরেন্ট লবিতে ভিড়: একটি কেস স্টাডি ও তার ফলাফল",
+     "description": "রেস্টুরেন্ট লবির ভিড় নিয়ে কেস স্টাডি: মোবাইল সারি কীভাবে পিকআপের জট কমায়, কর্মীদের বিরক্ত করা কমায় ও অপেক্ষা স্পষ্ট করে।"
+    },
+    "id": {
+     "title": "Studi Kasus Lobi Restoran yang Penuh Sesak: Hasil dan Pelajarannya",
+     "description": "Studi kasus lobi restoran yang padat: antrean di ponsel mengurai kemacetan pickup, mengurangi gangguan bagi staf, dan membuat waktu tunggu jelas."
+    },
+    "th": {
+     "title": "กรณีศึกษา: แก้ปัญหาล็อบบี้ร้านอาหารแออัดด้วยระบบคิว และผลลัพธ์ที่ได้",
+     "description": "กรณีศึกษาล็อบบี้ร้านอาหารแออัด: ใช้คิวผ่านมือถือลดคอขวดจุดรับอาหาร ลดการขัดจังหวะพนักงาน และทำให้ลูกค้าเห็นสถานะการรอชัดเจนขึ้น"
     }
    }
   },
