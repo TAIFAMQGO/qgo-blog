@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "restaurant-lobby-congestion-case-study-results",
+   "pubDate": "2026-12-01T01:15:08.000Z",
+   "img": "img/restaurant-lobby-congestion-case-study-results.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/8b429b58-b595-4856-bc24-982602434498.webp",
+   "langs": {
+    "en": {
+     "title": "Restaurant Lobby Congestion Case Study Results",
+     "description": "A restaurant lobby congestion case study showing how mobile queues can clear pickup bottlenecks, reduce staff interruptions, and improve wait visibility."
+    }
+   }
+  },
+  {
    "slug": "queue-roi-digital-waiting-returns",
    "pubDate": "2026-11-30T01:21:30.000Z",
    "img": "img/queue-roi-digital-waiting-returns.webp",
