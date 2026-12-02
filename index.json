@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "what-is-smartphone-check-in",
+   "pubDate": "2026-12-02T01:14:41.000Z",
+   "img": "img/what-is-smartphone-check-in.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/2e6cbf2b-f7a6-4e45-bfe8-89f88b981e2c.webp",
+   "langs": {
+    "en": {
+     "title": "What Is Smartphone Check In for Busy Stores?",
+     "description": "What is smartphone check in? See how mobile arrival tools cut lines, update customers, and help staff manage busy in-person service without extra hardware."
+    }
+   }
+  },
+  {
    "slug": "restaurant-lobby-congestion-case-study-results",
    "pubDate": "2026-12-01T01:15:08.000Z",
    "img": "img/restaurant-lobby-congestion-case-study-results.webp",
