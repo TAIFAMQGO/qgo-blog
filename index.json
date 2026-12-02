@@ -9,6 +9,66 @@
     "en": {
      "title": "What Is Smartphone Check In for Busy Stores?",
      "description": "What is smartphone check in? See how mobile arrival tools cut lines, update customers, and help staff manage busy in-person service without extra hardware."
+    },
+    "zh-tw": {
+     "title": "什麼是手機報到？忙碌店家的排隊叫號新做法",
+     "description": "什麼是手機報到？看客人如何用手機報到取號、掌握進度，幫店家減少排隊人潮，不必添購額外設備。"
+    },
+    "zh-hk": {
+     "title": "甚麼是手機登記？繁忙商戶的排隊取籌新方式",
+     "description": "甚麼是手機登記？了解客人如何用手機登記取籌、掌握進度，助商戶減少人龍，毋須添置額外設備。"
+    },
+    "zh-cn": {
+     "title": "什么是手机签到？繁忙门店的排队取号新方式",
+     "description": "什么是手机签到？了解顾客如何用手机签到取号、实时查看进度，帮商家减少排队，无需额外硬件。"
+    },
+    "ja": {
+     "title": "スマホチェックインとは？混雑する店舗の順番待ちをスマホで解決",
+     "description": "スマホチェックインの仕組みと導入メリットを解説。行列を減らし、お客様に状況を伝え、専用機器なしで混雑時の接客をスムーズにします。"
+    },
+    "ko": {
+     "title": "스마트폰 체크인이란? 붐비는 매장의 대기 관리 방법",
+     "description": "스마트폰 체크인의 원리와 장점을 알아봅니다. 별도 장비 없이 줄을 줄이고 고객에게 대기 상황을 알리며 직원의 매장 운영을 돕습니다."
+    },
+    "tl": {
+     "title": "Ano ang Smartphone Check-In para sa Mataong Tindahan?",
+     "description": "Ano ang smartphone check-in? Alamin kung paano nito pinaiikli ang pila, ina-update ang customer, at tinutulungan ang staff nang walang dagdag na hardware."
+    },
+    "fr": {
+     "title": "Enregistrement sur smartphone : à quoi ça sert en magasin ?",
+     "description": "Qu'est-ce que l'enregistrement sur smartphone ? Moins de files, des clients informés et un personnel soulagé, sans matériel supplémentaire."
+    },
+    "es": {
+     "title": "¿Qué es el check-in por celular para negocios con mucha demanda?",
+     "description": "¿Qué es el check-in por celular? Descubre cómo reduce filas, mantiene informados a los clientes y ayuda a tu personal sin equipos adicionales."
+    },
+    "pt": {
+     "title": "O que é check-in pelo celular para lojas movimentadas?",
+     "description": "O que é check-in pelo celular? Veja como ele reduz filas, mantém os clientes informados e ajuda a equipe, sem nenhum equipamento extra."
+    },
+    "ru": {
+     "title": "Что такое регистрация по смартфону и как она помогает загруженным магазинам",
+     "description": "Что такое регистрация по смартфону? Как она сокращает очереди, информирует клиентов и разгружает персонал без лишнего оборудования."
+    },
+    "ar": {
+     "title": "ما هو تسجيل الوصول عبر الهاتف الذكي للمتاجر المزدحمة؟",
+     "description": "ما هو تسجيل الوصول عبر الهاتف الذكي؟ تعرّف كيف يقلّل الطوابير ويُبقي العملاء على اطلاع ويساعد الموظفين في أوقات الذروة دون أجهزة إضافية."
+    },
+    "hi": {
+     "title": "स्मार्टफ़ोन चेक-इन क्या है? व्यस्त दुकानों के लिए पूरी गाइड",
+     "description": "स्मार्टफ़ोन चेक-इन क्या है? जानें कैसे मोबाइल चेक-इन कतारें घटाता है, ग्राहकों को अपडेट रखता है और बिना अतिरिक्त हार्डवेयर के स्टाफ़ की मदद करता है।"
+    },
+    "bn": {
+     "title": "স্মার্টফোন চেক-ইন কী? ব্যস্ত দোকানের জন্য সহজ গাইড",
+     "description": "স্মার্টফোন চেক-ইন কী? জানুন মোবাইল চেক-ইন কীভাবে লাইন কমায়, গ্রাহকদের আপডেট দেয় এবং বাড়তি হার্ডওয়্যার ছাড়াই কর্মীদের ভিড় সামলাতে সাহায্য করে।"
+    },
+    "id": {
+     "title": "Apa Itu Check-In Lewat Ponsel untuk Toko yang Ramai?",
+     "description": "Apa itu check-in lewat ponsel? Lihat cara check-in mobile memangkas antrean, memberi kabar ke pelanggan, dan membantu staf tanpa perangkat tambahan."
+    },
+    "th": {
+     "title": "Smartphone Check-in คืออะไร? ระบบเช็กอินผ่านมือถือสำหรับร้านที่คิวแน่น",
+     "description": "เช็กอินผ่านมือถือคืออะไร? ดูว่าช่วยลดแถวรอ แจ้งสถานะลูกค้า และช่วยพนักงานจัดการช่วงร้านยุ่งได้อย่างไร โดยไม่ต้องใช้อุปกรณ์เพิ่ม"
     }
    }
   },
