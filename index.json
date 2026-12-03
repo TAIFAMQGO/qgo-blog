@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "best-kiosk-free-service-tools",
+   "pubDate": "2026-12-03T01:14:39.000Z",
+   "img": "img/best-kiosk-free-service-tools.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/f075bee3-540a-4074-a9ab-0faf745eaea5.webp",
+   "langs": {
+    "en": {
+     "title": "Best Kiosk-Free Service Tools for Busy Stores",
+     "description": "Compare the best kiosk free service tools for digital queues, appointments, messaging, and pickup flow without adding hardware or another customer app."
+    }
+   }
+  },
+  {
    "slug": "what-is-smartphone-check-in",
    "pubDate": "2026-12-02T01:14:41.000Z",
    "img": "img/what-is-smartphone-check-in.webp",
