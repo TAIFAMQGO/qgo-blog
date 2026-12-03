@@ -9,6 +9,66 @@
     "en": {
      "title": "Best Kiosk-Free Service Tools for Busy Stores",
      "description": "Compare the best kiosk free service tools for digital queues, appointments, messaging, and pickup flow without adding hardware or another customer app."
+    },
+    "zh-tw": {
+     "title": "免抽號機服務工具推薦：忙碌店家的最佳選擇",
+     "description": "比較最好用的免抽號機服務工具：線上排隊、預約、訊息通知與取貨動線，不必加裝硬體，也不用客人另外下載 App。"
+    },
+    "zh-hk": {
+     "title": "免取籌機服務工具推介：繁忙商戶之選",
+     "description": "比較最佳免取籌機服務工具：網上排隊、預約、訊息通知及取貨流程，毋須添置硬件，客人亦毋須另外下載 App。"
+    },
+    "zh-cn": {
+     "title": "免取号机服务工具推荐：繁忙门店的最佳选择",
+     "description": "对比最好用的免取号机服务工具：线上排队、预约、消息通知和取货流程，无需添置硬件，顾客也不用另外下载 App。"
+    },
+    "ja": {
+     "title": "発券機不要のサービスツールおすすめ比較｜混雑店舗の順番待ち対策",
+     "description": "発券機なしで導入できる順番待ち・予約・通知・受け取り管理ツールを比較。追加の機器やアプリなしで混雑を解消する方法を解説します。"
+    },
+    "ko": {
+     "title": "키오스크 없는 서비스 도구 추천: 붐비는 매장을 위한 비교 가이드",
+     "description": "하드웨어나 별도 앱 없이 도입하는 디지털 대기, 예약, 메시지, 픽업 관리 도구를 비교하고 매장에 맞는 선택법을 안내합니다."
+    },
+    "tl": {
+     "title": "Pinakamahusay na Service Tools na Walang Kiosk para sa Abalang Tindahan",
+     "description": "Ikumpara ang mga service tool na walang kiosk para sa digital na pila, appointment, messaging, at pickup nang walang dagdag na hardware o app."
+    },
+    "fr": {
+     "title": "Meilleurs outils sans borne pour gérer l'affluence en magasin",
+     "description": "Comparez les meilleurs outils sans borne : file d'attente digitale, rendez-vous, messages et retrait de commandes, sans matériel ni appli à installer."
+    },
+    "es": {
+     "title": "Mejores herramientas sin kiosco para negocios con mucha fila",
+     "description": "Compara las mejores herramientas sin kiosco: filas digitales, citas, mensajes y entrega de pedidos, sin hardware extra ni otra app para tus clientes."
+    },
+    "pt": {
+     "title": "Melhores ferramentas sem totem para lojas com muito movimento",
+     "description": "Compare as melhores ferramentas sem totem: fila digital, agendamentos, mensagens e retirada de pedidos, sem hardware extra nem outro app para o cliente."
+    },
+    "ru": {
+     "title": "Лучшие инструменты обслуживания без терминалов для загруженных заведений",
+     "description": "Сравниваем инструменты без терминалов: электронная очередь, запись, уведомления и выдача заказов — без оборудования и лишних приложений."
+    },
+    "ar": {
+     "title": "أفضل أدوات الخدمة دون أجهزة تذاكر للمتاجر المزدحمة",
+     "description": "قارن أفضل أدوات الخدمة دون أجهزة تذاكر للطوابير الرقمية والمواعيد والرسائل واستلام الطلبات، دون معدات إضافية أو تطبيق جديد للعملاء."
+    },
+    "hi": {
+     "title": "व्यस्त दुकानों के लिए बिना कियोस्क वाले सबसे अच्छे सर्विस टूल",
+     "description": "डिजिटल कतार, अपॉइंटमेंट, मैसेजिंग और पिकअप के लिए बिना कियोस्क वाले सबसे अच्छे टूल की तुलना करें — न नया हार्डवेयर, न ग्राहकों के लिए कोई और ऐप।"
+    },
+    "bn": {
+     "title": "ব্যস্ত দোকানের জন্য কিয়স্ক ছাড়া সেরা সার্ভিস টুল",
+     "description": "ডিজিটাল সারি, অ্যাপয়েন্টমেন্ট, মেসেজিং ও পিকআপের জন্য কিয়স্ক ছাড়া সেরা টুলগুলোর তুলনা করুন — নতুন হার্ডওয়্যার বা গ্রাহকের জন্য আরেকটি অ্যাপ ছাড়াই।"
+    },
+    "id": {
+     "title": "Alat Layanan Tanpa Kios Terbaik untuk Toko yang Ramai",
+     "description": "Bandingkan alat layanan tanpa kios terbaik untuk antrean digital, janji temu, pesan, dan pengambilan pesanan tanpa perangkat keras atau aplikasi baru."
+    },
+    "th": {
+     "title": "เครื่องมือบริการไม่ต้องใช้คีออสก์ที่ดีที่สุด สำหรับร้านที่ลูกค้าแน่น",
+     "description": "เปรียบเทียบเครื่องมือคิวดิจิทัล นัดหมาย แจ้งเตือน และรับสินค้า ที่ไม่ต้องใช้คีออสก์ ไม่ต้องเพิ่มฮาร์ดแวร์หรือให้ลูกค้าโหลดแอป"
     }
    }
   },
