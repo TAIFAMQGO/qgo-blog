@@ -9,6 +9,66 @@
     "en": {
      "title": "Virtual Queue: Less Waiting, Better Store Flow",
      "description": "A virtual queue lets customers wait from their phones, helps staff manage demand, and keeps stores, clinics, and service counters moving more calmly."
+    },
+    "zh-tw": {
+     "title": "線上排隊系統：減少等待，讓店內動線更順暢",
+     "description": "線上排隊讓客人用手機等候叫號，協助工作人員掌握人潮，讓店家、診所與服務櫃台運作更從容。"
+    },
+    "zh-hk": {
+     "title": "網上排隊系統：減少輪候，令店內人流更暢順",
+     "description": "網上排隊讓客人用手機輪候，協助職員掌握人流，令商戶、診所及服務櫃枱運作更從容。"
+    },
+    "zh-cn": {
+     "title": "线上排队系统：减少等待，让门店客流更顺畅",
+     "description": "线上排队让顾客用手机等候，帮助工作人员掌握客流，让门店、诊所和服务柜台运转更从容。"
+    },
+    "ja": {
+     "title": "バーチャルキューとは？待ち時間を減らし、店舗の流れを改善する方法",
+     "description": "バーチャルキューなら、お客様はスマホで順番待ちができ、スタッフも混雑を管理しやすく、店舗やクリニック、窓口がスムーズに回ります。"
+    },
+    "ko": {
+     "title": "가상 대기열 시스템: 대기 시간은 줄이고 매장 흐름은 개선하는 방법",
+     "description": "가상 대기열로 고객은 휴대폰으로 기다리고, 직원은 수요를 관리하며, 매장·병원·창구 운영이 더 차분해집니다."
+    },
+    "tl": {
+     "title": "Virtual Queue: Mas Maikling Hintay, Mas Maayos na Daloy sa Tindahan",
+     "description": "Sa virtual queue, makapaghihintay ang customer gamit ang phone, mas madaling ma-manage ng staff ang dami ng tao, at mas kalmado ang tindahan at clinic."
+    },
+    "fr": {
+     "title": "File d'attente virtuelle : moins d'attente, un commerce plus fluide",
+     "description": "Une file d'attente virtuelle permet aux clients d'attendre depuis leur téléphone et aide le personnel à gérer l'affluence en commerce, cabinet ou guichet."
+    },
+    "es": {
+     "title": "Fila virtual: menos espera y un mejor flujo en tu negocio",
+     "description": "Una fila virtual permite a los clientes esperar desde su teléfono y ayuda al personal a manejar la demanda en tiendas, clínicas y mostradores."
+    },
+    "pt": {
+     "title": "Fila virtual: menos espera e um fluxo melhor na sua loja",
+     "description": "Com a fila virtual, o cliente espera pelo celular, a equipe controla a demanda e lojas, clínicas e balcões de atendimento funcionam com mais calma."
+    },
+    "ru": {
+     "title": "Виртуальная очередь: меньше ожидания, больше порядка в заведении",
+     "description": "Виртуальная очередь позволяет клиентам ждать со своего телефона, помогает персоналу управлять потоком и делает работу магазинов и клиник спокойнее."
+    },
+    "ar": {
+     "title": "الطابور الافتراضي: انتظار أقل وتدفق أفضل للعملاء في متجرك",
+     "description": "يتيح الطابور الافتراضي للعملاء الانتظار من هواتفهم، ويساعد الموظفين على إدارة الطلب، ويجعل المتاجر والعيادات ومنضدات الخدمة أكثر هدوءًا."
+    },
+    "hi": {
+     "title": "वर्चुअल कतार: कम इंतज़ार, दुकान में बेहतर व्यवस्था",
+     "description": "वर्चुअल कतार से ग्राहक फ़ोन पर इंतज़ार करते हैं, स्टाफ़ भीड़ संभाल पाता है और दुकानें, क्लिनिक व काउंटर शांति से चलते हैं।"
+    },
+    "bn": {
+     "title": "ভার্চুয়াল সারি: কম অপেক্ষা, দোকানে আরও গোছানো ভিড়",
+     "description": "ভার্চুয়াল সারিতে গ্রাহক ফোনেই অপেক্ষা করেন, কর্মীরা ভিড় সামলাতে পারেন, আর দোকান, ক্লিনিক ও কাউন্টার চলে আরও শান্তভাবে।"
+    },
+    "id": {
+     "title": "Antrean Virtual: Lebih Sedikit Menunggu, Toko Lebih Tertata",
+     "description": "Antrean virtual memungkinkan pelanggan menunggu lewat ponsel, membantu staf mengelola keramaian, dan membuat toko serta klinik lebih tenang."
+    },
+    "th": {
+     "title": "ระบบคิวเสมือน (Virtual Queue): ลดเวลารอ ร้านไหลลื่นขึ้น",
+     "description": "ระบบคิวเสมือนให้ลูกค้ารอคิวผ่านมือถือ ช่วยพนักงานจัดการจำนวนลูกค้า และทำให้ร้าน คลินิก และเคาน์เตอร์บริการดำเนินไปอย่างราบรื่นขึ้น"
     }
    }
   },
