@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "virtual-queue-less-waiting-better-store-flow",
+   "pubDate": "2026-12-04T01:15:05.000Z",
+   "img": "img/virtual-queue-less-waiting-better-store-flow.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/159b706e-4a6b-43b8-a230-337ea993cf56.webp",
+   "langs": {
+    "en": {
+     "title": "Virtual Queue: Less Waiting, Better Store Flow",
+     "description": "A virtual queue lets customers wait from their phones, helps staff manage demand, and keeps stores, clinics, and service counters moving more calmly."
+    }
+   }
+  },
+  {
    "slug": "best-kiosk-free-service-tools",
    "pubDate": "2026-12-03T01:14:39.000Z",
    "img": "img/best-kiosk-free-service-tools.webp",
