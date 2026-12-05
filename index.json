@@ -9,6 +9,66 @@
     "en": {
      "title": "Mobile Queue for Bank Branches That Cuts Lines",
      "description": "A mobile queue for bank branches reduces lobby crowding, gives customers live wait updates, and helps staff manage walk-ins without extra hardware on site."
+    },
+    "zh-tw": {
+     "title": "銀行分行手機叫號系統：告別大廳排長龍",
+     "description": "銀行分行改用手機叫號，減少大廳擁擠、讓客人即時掌握等候進度，工作人員也不必添購硬體就能管理臨櫃客人。"
+    },
+    "zh-hk": {
+     "title": "銀行分行手機取籌系統：減少大堂人龍",
+     "description": "銀行分行採用手機取籌，可減少大堂擠迫、讓客人即時掌握輪候進度，職員亦毋須添置硬件即可管理即場客人。"
+    },
+    "zh-cn": {
+     "title": "银行网点手机取号排队系统：告别大厅长队",
+     "description": "银行网点采用手机取号，减少大厅拥挤，让顾客实时了解等候进度，工作人员无需额外硬件即可管理现场顾客。"
+    },
+    "ja": {
+     "title": "銀行支店のモバイル順番待ちで行列を解消",
+     "description": "銀行支店のモバイル順番待ちで、ロビーの混雑を減らし、待ち状況をお客様にリアルタイムで通知。専用機器なしで来店対応を効率化します。"
+    },
+    "ko": {
+     "title": "은행 지점 모바일 대기 시스템으로 대기 줄 줄이기",
+     "description": "은행 지점용 모바일 대기로 객장 혼잡을 줄이고, 고객에게 실시간 대기 현황을 알리며, 별도 장비 없이 방문 고객을 관리하십시오."
+    },
+    "tl": {
+     "title": "Mobile Queue para sa Bank Branch: Wala Nang Mahabang Pila",
+     "description": "Sa mobile queue para sa bank branch, hindi siksikan ang lobby, may live update sa paghihintay ang customer, at madaling ma-manage ng staff ang walk-in."
+    },
+    "fr": {
+     "title": "File d'attente mobile en agence bancaire : fini les longues queues",
+     "description": "Une file d'attente mobile en agence bancaire désengorge le hall, informe les clients en temps réel et aide le personnel à gérer l'accueil sans matériel."
+    },
+    "es": {
+     "title": "Fila virtual para sucursales bancarias: adiós a las filas largas",
+     "description": "Una fila virtual para sucursales bancarias reduce la aglomeración, informa a los clientes en tiempo real y ayuda al personal sin equipos adicionales."
+    },
+    "pt": {
+     "title": "Fila virtual para agências bancárias: menos filas e espera",
+     "description": "Uma fila virtual para agências bancárias reduz a lotação, informa o cliente em tempo real e ajuda a equipe a organizar o atendimento sem equipamentos."
+    },
+    "ru": {
+     "title": "Электронная очередь для отделений банка: меньше очередей в зале",
+     "description": "Электронная очередь разгружает зал отделения банка, показывает клиентам ожидание в реальном времени и помогает персоналу без лишнего оборудования."
+    },
+    "ar": {
+     "title": "طابور إلكتروني عبر الهاتف لفروع البنوك يقلّل الزحام",
+     "description": "الطابور الإلكتروني عبر الهاتف يخفّف ازدحام صالات فروع البنوك، ويُطلع العملاء على وقت الانتظار لحظيًا، ويساعد الموظفين دون أجهزة إضافية."
+    },
+    "hi": {
+     "title": "बैंक शाखाओं के लिए मोबाइल कतार: लंबी लाइनों से छुटकारा",
+     "description": "बैंक शाखा में मोबाइल कतार से लॉबी की भीड़ घटती है, ग्राहकों को इंतज़ार के लाइव अपडेट मिलते हैं और स्टाफ़ बिना अतिरिक्त हार्डवेयर के वॉक-इन संभालता है।"
+    },
+    "bn": {
+     "title": "ব্যাংক শাখার জন্য মোবাইল সারি: লম্বা লাইন কমানোর সহজ উপায়",
+     "description": "ব্যাংক শাখায় মোবাইল সারি লবির ভিড় কমায়, গ্রাহকদের লাইভ অপেক্ষার আপডেট দেয় এবং বাড়তি হার্ডওয়্যার ছাড়াই কর্মীদের ওয়াক-ইন সামলাতে সাহায্য করে।"
+    },
+    "id": {
+     "title": "Antrean Online untuk Kantor Cabang Bank yang Memangkas Antrean Panjang",
+     "description": "Antrean online di kantor cabang bank mengurangi kepadatan lobi, memberi info waktu tunggu langsung, dan membantu staf melayani tanpa perangkat tambahan."
+    },
+    "th": {
+     "title": "ระบบคิวผ่านมือถือสำหรับสาขาธนาคาร ลดการต่อแถว",
+     "description": "ระบบคิวผ่านมือถือสำหรับสาขาธนาคาร ลดความแออัดในสาขา แจ้งสถานะคิวแบบเรียลไทม์ และช่วยพนักงานจัดการลูกค้าโดยไม่ต้องใช้เครื่องกดบัตรคิว"
     }
    }
   },
