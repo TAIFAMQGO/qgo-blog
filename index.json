@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "mobile-queue-for-bank-branches",
+   "pubDate": "2026-12-05T01:14:50.000Z",
+   "img": "img/mobile-queue-for-bank-branches.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/38c52c74-562d-46b9-94b2-a30f1aa332a6.webp",
+   "langs": {
+    "en": {
+     "title": "Mobile Queue for Bank Branches That Cuts Lines",
+     "description": "A mobile queue for bank branches reduces lobby crowding, gives customers live wait updates, and helps staff manage walk-ins without extra hardware on site."
+    }
+   }
+  },
+  {
    "slug": "virtual-queue-less-waiting-better-store-flow",
    "pubDate": "2026-12-04T01:15:05.000Z",
    "img": "img/virtual-queue-less-waiting-better-store-flow.webp",
