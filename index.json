@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "queue-software-faster-calmer-lines",
+   "pubDate": "2026-12-06T01:14:50.000Z",
+   "img": "img/queue-software-faster-calmer-lines.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/dda31c7b-24bb-460e-b793-493100cb5d33.webp",
+   "langs": {
+    "en": {
+     "title": "Queue Software for Faster, Calmer Lines",
+     "description": "Queue software helps stores replace crowded lines with mobile wait updates, clearer customer flow, and lower-cost operations without new hardware on-site."
+    }
+   }
+  },
+  {
    "slug": "mobile-queue-for-bank-branches",
    "pubDate": "2026-12-05T01:14:50.000Z",
    "img": "img/mobile-queue-for-bank-branches.webp",
