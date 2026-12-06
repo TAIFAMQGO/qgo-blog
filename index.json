@@ -9,6 +9,66 @@
     "en": {
      "title": "Queue Software for Faster, Calmer Lines",
      "description": "Queue software helps stores replace crowded lines with mobile wait updates, clearer customer flow, and lower-cost operations without new hardware on-site."
+    },
+    "zh-tw": {
+     "title": "排隊叫號系統：讓排隊更快、現場更從容",
+     "description": "叫號系統用手機候位通知取代擁擠人龍，讓客流更清楚、營運成本更低，現場也不必添購新硬體。"
+    },
+    "zh-hk": {
+     "title": "取籌系統：令排隊更快捷、現場更從容",
+     "description": "取籌系統以手機候位通知取代擁擠人龍，令客流更清晰、營運成本更低，現場亦毋須添置新硬件。"
+    },
+    "zh-cn": {
+     "title": "排队取号系统：让排队更快、现场更从容",
+     "description": "排队取号系统用手机候位通知取代拥挤长队，让客流更清晰、运营成本更低，现场也无需添置新硬件。"
+    },
+    "ja": {
+     "title": "順番待ちシステムで行列をスムーズに、待ち時間をもっと穏やかに",
+     "description": "順番待ちシステムなら、新たな機器なしで店舗の行列をスマホでの待ち状況通知に置き換え、客の流れを整理しコストも抑えられます。"
+    },
+    "ko": {
+     "title": "대기 관리 시스템으로 더 빠르고 차분한 줄서기 만들기",
+     "description": "대기 관리 시스템은 새 장비 없이 매장의 긴 줄을 휴대폰 대기 알림으로 바꿔 고객 흐름을 정리하고 운영 비용을 줄여 줍니다."
+    },
+    "tl": {
+     "title": "Queue Software para sa Mas Mabilis at Mas Maayos na Pila",
+     "description": "Tinutulungan ng queue software ang mga tindahan na palitan ang siksikang pila ng updates sa phone, mas maayos na daloy ng customer, at mas mababang gastos."
+    },
+    "fr": {
+     "title": "Logiciel de file d'attente : des files plus rapides et plus sereines",
+     "description": "Un logiciel de file d'attente remplace les files bondées par un suivi sur mobile, un flux clients plus clair et des coûts réduits, sans matériel."
+    },
+    "es": {
+     "title": "Software de filas: filas más rápidas y tranquilas",
+     "description": "Un software de filas reemplaza las filas llenas con avisos en el celular, un flujo de clientes más claro y menos costos, sin equipo nuevo."
+    },
+    "pt": {
+     "title": "Sistema de filas: filas mais rápidas e tranquilas",
+     "description": "Um sistema de filas troca filas lotadas por avisos no celular, um fluxo de clientes mais claro e custos menores, sem equipamento novo na loja."
+    },
+    "ru": {
+     "title": "Электронная очередь: быстрее, спокойнее и без толпы",
+     "description": "Электронная очередь заменяет толпу у стойки уведомлениями на телефон, упорядочивает поток клиентов и снижает расходы — без нового оборудования."
+    },
+    "ar": {
+     "title": "نظام إدارة الطوابير: انتظار أسرع وأكثر هدوءًا",
+     "description": "يساعد نظام إدارة الطوابير المتاجر على استبدال الطوابير المزدحمة بتحديثات على الهاتف وتدفق أوضح للعملاء وتكاليف أقل، دون أجهزة جديدة."
+    },
+    "hi": {
+     "title": "क्यू मैनेजमेंट सॉफ़्टवेयर: तेज़ और शांत कतारों का आसान तरीका",
+     "description": "क्यू मैनेजमेंट सॉफ़्टवेयर से दुकानें भीड़ भरी कतारों की जगह फ़ोन पर अपडेट, बेहतर ग्राहक प्रवाह और बिना नए हार्डवेयर के कम लागत वाला संचालन पाती हैं।"
+    },
+    "bn": {
+     "title": "কিউ ম্যানেজমেন্ট সফটওয়্যার: দ্রুত ও শান্ত লাইনের সহজ সমাধান",
+     "description": "কিউ ম্যানেজমেন্ট সফটওয়্যার দোকানে ভিড়ের লাইনের বদলে ফোনে আপডেট, গোছানো গ্রাহক প্রবাহ এবং নতুন হার্ডওয়্যার ছাড়াই কম খরচে পরিচালনা এনে দেয়।"
+    },
+    "id": {
+     "title": "Sistem Antrean Digital: Antrean Lebih Cepat dan Lebih Tenang",
+     "description": "Sistem antrean digital membantu toko mengganti antrean padat dengan update di ponsel, alur pelanggan lebih rapi, dan biaya lebih hemat tanpa perangkat baru."
+    },
+    "th": {
+     "title": "ระบบจัดคิวออนไลน์ ช่วยให้คิวเดินเร็วขึ้นและร้านดูสงบขึ้น",
+     "description": "ระบบจัดคิวช่วยให้ร้านเปลี่ยนแถวยาวเป็นการแจ้งสถานะคิวผ่านมือถือ จัดการลูกค้าได้เป็นระเบียบ และลดต้นทุนโดยไม่ต้องติดตั้งอุปกรณ์ใหม่ที่หน้าร้าน"
     }
    }
   },
