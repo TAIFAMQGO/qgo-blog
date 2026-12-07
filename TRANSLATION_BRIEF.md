@@ -20,6 +20,17 @@ Every article (all languages, English included) contains two `<div class="qgo-ct
 5. Keep the brand as "QGO". In Chinese you may write "QGO 叫號通" (zh-tw/zh-hk) or "QGO 叫号通" (zh-cn) the first time it appears in the body, "QGO" after that. Keep "QR code"-type terms as locals write them.
 6. Do not translate the slug, pubDate or image.
 
+## Quality bar (required — every translation must read as if written by a top local copywriter)
+Every translation goes through two passes: **translate**, then **native-editor review** by a separate reviewer who did not write it. The reviewer reads the translation against the English and fixes it in place. Checklist:
+1. **Completeness** — every paragraph, list item, heading, number and example from the English is there; nothing added.
+2. **Natural, polished language** — no translationese, no word-for-word calques, no awkward literal idioms. Sentences vary in length and flow like native editorial writing. Headings are crisp and engaging, not literal.
+3. **Terminology** — the per-language terms below are used consistently throughout the article and match the site.
+4. **Locale conventions** — correct punctuation for the language (全形標點 for Chinese/Japanese, « » with thin spaces for French, ¿ ¡ for Spanish, ، for Arabic, । for Hindi/Bengali), correct number/date style, no stray English unless locals really use it.
+5. **Typos & grammar** — zero spelling, grammar, particle or diacritic errors; zh-tw/zh-hk contain no simplified characters, zh-cn no traditional characters; zh-hk has no Cantonese colloquial.
+6. **Title & description** — search-friendly, compelling, within the length limits.
+7. **HTML** — identical tag structure; `check_translation.py` prints OK.
+Only after the review pass is a file considered done.
+
 ## Language codes and style (match the wording already used on qgolife.com)
 - `zh-tw` 繁體中文（台灣）: 叫號, 號碼單, 抽號機, 排隊, 店家, 客人, 櫃台, 工作人員, 手機, QR Code. Natural Taiwanese written style.
 - `zh-hk` 繁體中文（香港書面語）: 取籌/籌號, 籌號紙, 取籌機, 排隊, 商戶, 客人, 櫃枱/櫃位, 職員, 手機, QR Code; formal written HK style (毋須、亦、即可), NOT Cantonese colloquial (no 嘅/唔/喺).
