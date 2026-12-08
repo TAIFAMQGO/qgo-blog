@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Set Up Virtual Store Lines Without Hardware",
      "description": "Learn how to set up virtual store lines with mobile check-in, clear wait updates, and no kiosks, apps, or paper tickets for customers at every location."
+    },
+    "zh-tw": {
+     "title": "免硬體也能做虛擬排隊：店家線上叫號設定指南",
+     "description": "不用抽號機、不必下載 App、不印號碼單，客人用手機掃碼就能排隊，即時掌握等候進度。教你一步步建立店內虛擬排隊。"
+    },
+    "zh-hk": {
+     "title": "毋須硬件亦能設置虛擬排隊：商戶網上取籌設定指南",
+     "description": "毋須取籌機、毋須下載 App、不用籌號紙，客人以手機掃描即可排隊並掌握等候進度。逐步教你為店舖設置虛擬排隊。"
+    },
+    "zh-cn": {
+     "title": "无需硬件也能做虚拟排队：门店线上取号设置指南",
+     "description": "无需取号机、不用下载App、不打印号码单，顾客用手机扫码即可排队并随时掌握进度。手把手教你搭建门店虚拟排队。"
+    },
+    "ja": {
+     "title": "ハードウェア不要で始めるバーチャル順番待ち｜店舗の行列をスマホで解消する方法",
+     "description": "発券機もアプリも整理券も不要。スマホ受付とわかりやすい待ち状況の案内で、店舗にバーチャルな順番待ちを導入する方法を解説します。"
+    },
+    "ko": {
+     "title": "하드웨어 없이 매장 원격 줄서기(가상 대기열) 도입하는 방법",
+     "description": "번호표 발급기·앱·종이 번호표 없이, 휴대폰 접수와 명확한 대기 안내로 매장에 원격 줄서기를 도입하는 방법을 알아봅니다."
+    },
+    "tl": {
+     "title": "Paano Mag-set Up ng Virtual na Pila sa Tindahan Nang Walang Hardware",
+     "description": "Paano mag-set up ng virtual na pila sa tindahan: check-in sa phone at malinaw na update sa paghihintay—walang kiosk, app, o papel na tiket."
+    },
+    "fr": {
+     "title": "File d’attente virtuelle en magasin : la mettre en place sans matériel",
+     "description": "Mettez en place une file d’attente virtuelle en magasin : enregistrement sur mobile, attente claire, sans borne, sans appli ni ticket papier."
+    },
+    "es": {
+     "title": "Cómo crear una fila virtual en tu tienda sin hardware",
+     "description": "Aprende a crear una fila virtual en tu tienda con registro desde el celular, avisos claros y sin kioscos, apps ni turnos en papel."
+    },
+    "pt": {
+     "title": "Fila virtual na loja: como implantar sem nenhum equipamento",
+     "description": "Saiba como criar uma fila virtual na loja com check-in pelo celular, avisos claros e sem totens, apps ou senhas em papel."
+    },
+    "ru": {
+     "title": "Виртуальная очередь в магазине без оборудования: как её настроить",
+     "description": "Как запустить виртуальную очередь в магазине: регистрация с телефона и понятные уведомления — без терминалов, приложений и бумажных талонов."
+    },
+    "ar": {
+     "title": "كيف تنظّم طابورًا افتراضيًا في متجرك دون أي أجهزة",
+     "description": "تعرّف على إعداد طابور افتراضي في متجرك بتسجيل الوصول عبر الهاتف وتحديثات واضحة لوقت الانتظار، دون أكشاك أو تطبيقات أو تذاكر ورقية."
+    },
+    "hi": {
+     "title": "बिना हार्डवेयर के वर्चुअल कतार कैसे सेट करें: दुकानों के लिए पूरी गाइड",
+     "description": "मोबाइल चेक-इन, इंतज़ार की साफ़ जानकारी और बिना कियोस्क, ऐप या कागज़ी टोकन के अपनी दुकान में वर्चुअल कतार सेट करना सीखें — हर लोकेशन के लिए।"
+    },
+    "bn": {
+     "title": "হার্ডওয়্যার ছাড়াই দোকানে ভার্চুয়াল লাইন সেট আপ করবেন যেভাবে",
+     "description": "মোবাইল চেক-ইন, স্পষ্ট অপেক্ষার আপডেট আর কিয়স্ক, অ্যাপ বা কাগজের টোকেন ছাড়াই প্রতিটি শাখায় ভার্চুয়াল লাইন চালু করার উপায় জানুন।"
+    },
+    "id": {
+     "title": "Cara Membuat Antrean Virtual di Toko Tanpa Perangkat Keras",
+     "description": "Pelajari cara membuat antrean virtual di setiap cabang: check-in lewat ponsel, info waktu tunggu yang jelas, tanpa kios, aplikasi, atau tiket kertas."
+    },
+    "th": {
+     "title": "วิธีตั้งระบบคิวออนไลน์ในร้านโดยไม่ต้องใช้ฮาร์ดแวร์",
+     "description": "เรียนรู้วิธีตั้งระบบคิวออนไลน์ให้ลูกค้าเช็กอินผ่านมือถือ รู้สถานะการรอชัดเจน โดยไม่ต้องใช้ตู้คีออสก์ แอป หรือบัตรคิวกระดาษ ใช้ได้ทุกสาขา"
     }
    }
   },
