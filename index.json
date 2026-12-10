@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "reduce-checkout-wait-times",
+   "pubDate": "2026-12-10T01:54:03.000Z",
+   "img": "img/reduce-checkout-wait-times.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/694dbb00-6df9-45b1-949b-ecf778860bfd.webp",
+   "langs": {
+    "en": {
+     "title": "How to Reduce Checkout Wait Times in Store",
+     "description": "Learn how to reduce checkout wait times with smarter queue flow, mobile updates, and faster handoffs that keep customers moving and staff focused daily."
+    }
+   }
+  },
+  {
    "slug": "set-up-virtual-store-lines-without-hardware",
    "pubDate": "2026-12-08T01:54:44.000Z",
    "img": "img/set-up-virtual-store-lines-without-hardware.webp",
