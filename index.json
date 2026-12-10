@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Reduce Checkout Wait Times in Store",
      "description": "Learn how to reduce checkout wait times with smarter queue flow, mobile updates, and faster handoffs that keep customers moving and staff focused daily."
+    },
+    "zh-tw": {
+     "title": "如何縮短結帳排隊時間？門市實用改善指南",
+     "description": "從排隊動線、手機通知到順暢交接，學會縮短結帳等候時間，讓客人不卡關、工作人員更專注。"
+    },
+    "zh-hk": {
+     "title": "如何縮短結賬排隊時間？零售商戶實用改善指南",
+     "description": "透過更順暢的排隊流程、手機通知及快捷交接，有效縮短結賬等候時間，讓客人順利流轉、職員專注工作。"
+    },
+    "zh-cn": {
+     "title": "如何缩短门店结账排队时间？实用优化指南",
+     "description": "通过更顺畅的排队动线、手机通知和高效交接，缩短结账等待时间，让顾客不再久等、员工更加专注。"
+    },
+    "ja": {
+     "title": "レジの待ち時間を短縮するには？店舗ですぐ実践できる改善策",
+     "description": "順番待ちの流れの見直し、スマホでの案内、スムーズな引き継ぎで、レジの待ち時間を短縮。お客様の流れを止めない店舗運営のコツを解説します。"
+    },
+    "ko": {
+     "title": "매장 계산대 대기 시간 줄이는 법: 바로 적용할 수 있는 개선 전략",
+     "description": "대기 흐름 정비, 휴대폰 알림, 빠른 업무 인계로 계산대 대기 시간을 줄이는 방법. 고객은 막힘없이, 직원은 업무에 집중하게 하세요."
+    },
+    "tl": {
+     "title": "Paano Bawasan ang Paghihintay sa Checkout sa Tindahan",
+     "description": "Alamin kung paano bawasan ang paghihintay sa checkout gamit ang mas maayos na pila, updates sa phone, at mabilis na pasahan ng gawain ng staff."
+    },
+    "fr": {
+     "title": "Réduire l'attente en caisse : le guide pour fluidifier votre magasin",
+     "description": "Réduisez l'attente en caisse grâce à une file mieux organisée, des alertes sur téléphone et des relais plus rapides entre vos équipes."
+    },
+    "es": {
+     "title": "Cómo reducir el tiempo de espera en caja de tu tienda",
+     "description": "Reduce el tiempo de espera en caja con filas mejor organizadas, avisos al teléfono y relevos ágiles que mantienen a clientes y personal en movimiento."
+    },
+    "pt": {
+     "title": "Como reduzir o tempo de espera no caixa da sua loja",
+     "description": "Reduza o tempo de espera no caixa com filas mais organizadas, avisos no celular e trocas ágeis que mantêm a fila andando e a equipe focada."
+    },
+    "ru": {
+     "title": "Как сократить время ожидания на кассе в магазине",
+     "description": "Как сократить ожидание на кассе: продуманная организация очереди, уведомления на телефон и чёткое распределение задач между сотрудниками."
+    },
+    "ar": {
+     "title": "كيف تقلّل وقت الانتظار عند الدفع في متجرك",
+     "description": "تعرّف على كيفية تقليل وقت الانتظار عند الدفع بتنظيم أذكى للطابور، وتحديثات عبر الهاتف، وتسليم أسرع للمهام يحافظ على انسياب العملاء وتركيز الموظفين."
+    },
+    "hi": {
+     "title": "दुकान में चेकआउट पर इंतज़ार का समय कैसे कम करें",
+     "description": "बेहतर कतार व्यवस्था, मोबाइल अपडेट और तेज़ हैंडऑफ़ से चेकआउट पर इंतज़ार घटाएँ, ताकि ग्राहक आगे बढ़ते रहें और स्टाफ़ का ध्यान काम पर रहे।"
+    },
+    "bn": {
+     "title": "দোকানে চেকআউটের অপেক্ষার সময় কীভাবে কমাবেন",
+     "description": "স্মার্ট সারি-ব্যবস্থা, মোবাইল আপডেট আর দ্রুত হস্তান্তরে চেকআউটের অপেক্ষা কমান, যাতে গ্রাহক এগিয়ে চলেন আর কর্মীরা মনোযোগী থাকেন।"
+    },
+    "id": {
+     "title": "Cara Mengurangi Waktu Tunggu di Kasir Toko",
+     "description": "Kurangi waktu tunggu di kasir lewat alur antrean yang lebih cerdas, info via ponsel, dan serah terima cepat agar pelanggan lancar dan staf fokus."
+    },
+    "th": {
+     "title": "วิธีลดเวลารอคิวจ่ายเงินหน้าแคชเชียร์ในร้านค้า",
+     "description": "วิธีลดเวลารอคิวจ่ายเงินด้วยการจัดคิวที่ชาญฉลาด แจ้งเตือนผ่านมือถือ และส่งต่องานรวดเร็ว ให้ลูกค้าไม่ต้องรอนาน พนักงานทำงานได้เต็มที่"
     }
    }
   },
