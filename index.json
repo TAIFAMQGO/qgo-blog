@@ -9,6 +9,66 @@
     "en": {
      "title": "Virtual Lines Versus Physical Lines for Stores",
      "description": "Virtual lines versus physical lines affect wait times, staffing, and customer trust. See where each fits and how to choose better flow for your location."
+    },
+    "zh-tw": {
+     "title": "線上排隊 vs. 現場排隊：店家該怎麼選？",
+     "description": "線上排隊與現場排隊，影響等候時間、人力安排與客人信任。看懂兩者適用情境，為你的店選對動線。"
+    },
+    "zh-hk": {
+     "title": "網上排隊 vs 現場排隊：商戶應如何選擇？",
+     "description": "網上排隊與現場排隊，影響輪候時間、人手安排及客人信任。了解兩者適用情況，為商戶選擇合適的人流安排。"
+    },
+    "zh-cn": {
+     "title": "线上排队 vs 现场排队：商家该如何选择？",
+     "description": "线上排队和现场排队，影响等候时间、人员安排和顾客信任。看懂两者的适用场景，为门店选对客流方案。"
+    },
+    "ja": {
+     "title": "バーチャル行列と店頭の行列、店舗に合うのはどっち？選び方を解説",
+     "description": "バーチャル行列と店頭の行列は、待ち時間・人員配置・お客様の信頼に影響します。向いている場面と選び方を解説します。"
+    },
+    "ko": {
+     "title": "온라인 줄서기 vs 현장 대기 줄, 매장에 맞는 방식은?",
+     "description": "온라인 줄서기와 현장 대기 줄은 대기 시간, 인력 운영, 고객 신뢰에 영향을 줍니다. 각각이 맞는 상황과 선택 방법을 알아봅니다."
+    },
+    "tl": {
+     "title": "Virtual Queue o Pisikal na Pila: Alin ang Bagay sa Tindahan Mo?",
+     "description": "Ang virtual queue at pisikal na pila ay may epekto sa paghihintay, staffing, at tiwala ng customer. Alamin kung alin ang bagay sa lugar mo."
+    },
+    "fr": {
+     "title": "File d'attente virtuelle ou physique : que choisir pour votre commerce ?",
+     "description": "File virtuelle ou physique : l'impact sur l'attente, le personnel et la confiance client, et comment choisir la bonne option pour votre commerce."
+    },
+    "es": {
+     "title": "Filas virtuales vs. filas físicas: ¿cuál le conviene a tu negocio?",
+     "description": "Filas virtuales o físicas: cómo influyen en la espera, el personal y la confianza del cliente, y cómo elegir el mejor flujo para tu negocio."
+    },
+    "pt": {
+     "title": "Fila virtual ou fila física: qual é melhor para sua loja?",
+     "description": "Fila virtual ou física: o impacto no tempo de espera, na equipe e na confiança do cliente, e como escolher o melhor fluxo para o seu negócio."
+    },
+    "ru": {
+     "title": "Электронная или живая очередь: что выбрать для магазина",
+     "description": "Электронная и живая очередь по-разному влияют на ожидание, нагрузку на персонал и доверие клиентов. Разбираем, где уместна каждая и как выбрать."
+    },
+    "ar": {
+     "title": "الطابور الافتراضي أم التقليدي: أيهما أنسب لمتجرك؟",
+     "description": "يؤثر الاختيار بين الطابور الافتراضي والتقليدي في مدة الانتظار وتوزيع الموظفين وثقة العملاء. تعرّف على ما يناسب كلًّا منهما وكيف تختار الأنسب لمتجرك."
+    },
+    "hi": {
+     "title": "वर्चुअल कतार बनाम पारंपरिक कतार: आपकी दुकान के लिए कौन बेहतर?",
+     "description": "वर्चुअल और पारंपरिक कतार का असर इंतज़ार, स्टाफ़ और ग्राहकों के भरोसे पर पड़ता है। जानिए कब कौन-सा तरीका सही है और कैसे चुनें।"
+    },
+    "bn": {
+     "title": "ভার্চুয়াল লাইন বনাম সরাসরি লাইন: আপনার দোকানের জন্য কোনটি ঠিক?",
+     "description": "ভার্চুয়াল ও সরাসরি লাইন অপেক্ষার সময়, কর্মী ব্যবস্থাপনা আর গ্রাহকের আস্থায় প্রভাব ফেলে। জানুন কোনটি কোথায় মানায় ও কীভাবে বেছে নেবেন।"
+    },
+    "id": {
+     "title": "Antrean Virtual vs Antrean Fisik: Mana yang Tepat untuk Toko Anda?",
+     "description": "Antrean virtual vs fisik memengaruhi waktu tunggu, staf, dan kepercayaan pelanggan. Pahami kapan masing-masing cocok dan cara memilihnya."
+    },
+    "th": {
+     "title": "คิวออนไลน์ vs ยืนต่อแถว: แบบไหนเหมาะกับร้านของคุณ",
+     "description": "คิวออนไลน์และการยืนต่อแถวส่งผลต่อเวลารอ การจัดพนักงาน และความเชื่อมั่นของลูกค้า ดูว่าแบบไหนเหมาะกับสถานการณ์ใด และเลือกอย่างไรให้ร้านลื่นไหลขึ้น"
     }
    }
   },
