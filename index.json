@@ -9,6 +9,66 @@
     "en": {
      "title": "Hardware Free Line Operations Guide for Busy Stores",
      "description": "Use this hardware free line operations guide to move queues to phones, cut visible crowding, and give staff a simpler way to manage every wait at peak times."
+    },
+    "zh-tw": {
+     "title": "免設備排隊管理指南：繁忙店家的線上叫號實戰",
+     "description": "不必添購抽號機，把排隊移到客人手機上：減少門口人潮，讓工作人員在尖峰時段輕鬆掌握每一位等候客人。"
+    },
+    "zh-hk": {
+     "title": "免硬件排隊管理指南：繁忙商戶的手機取籌實戰",
+     "description": "毋須添置取籌機，把排隊轉移到客人手機上：減少門前人潮，讓職員在繁忙時段輕鬆管理每一位輪候客人。"
+    },
+    "zh-cn": {
+     "title": "无硬件排队管理指南：繁忙门店的手机取号实战",
+     "description": "无需添置取号机，把排队搬到顾客手机上：减少门口拥挤，让工作人员在高峰时段轻松管理每一位等候顾客。"
+    },
+    "ja": {
+     "title": "機器なしで回す順番待ち運用ガイド｜混雑する店舗のための実践手順",
+     "description": "発券機などの専用機器を使わず順番待ちをスマホへ移し、店内の混雑を減らしてピーク時の案内をシンプルにする運用ガイドです。"
+    },
+    "ko": {
+     "title": "번호표 발급기 없이 운영하는 대기 관리 가이드: 붐비는 매장을 위한 실전 방법",
+     "description": "별도 장비 없이 대기를 고객 휴대폰으로 옮겨 매장 혼잡을 줄이고, 피크 시간에도 직원이 대기를 손쉽게 관리하는 방법을 소개합니다."
+    },
+    "tl": {
+     "title": "Gabay sa Pila na Walang Hardware para sa Mga Abalang Tindahan",
+     "description": "Ilipat ang pila sa phone ng customer, bawasan ang siksikan, at bigyan ang staff ng mas simpleng paraan para hawakan ang paghihintay tuwing peak hours."
+    },
+    "fr": {
+     "title": "File d'attente sans matériel : le guide pour les commerces très fréquentés",
+     "description": "Passez la file d'attente sur le téléphone de vos clients, désengorgez votre commerce et simplifiez la gestion de l'attente aux heures de pointe."
+    },
+    "es": {
+     "title": "Fila sin hardware: guía para gestionar turnos en negocios con mucha demanda",
+     "description": "Lleva la fila al teléfono de tus clientes, evita aglomeraciones y dale a tu personal una forma más simple de gestionar la espera en horas pico."
+    },
+    "pt": {
+     "title": "Fila sem equipamento: guia de gestão de filas para lojas movimentadas",
+     "description": "Leve a fila para o celular dos clientes, acabe com a aglomeração e dê à equipe um jeito mais simples de gerenciar a espera nos horários de pico."
+    },
+    "ru": {
+     "title": "Электронная очередь без оборудования: руководство для загруженных магазинов",
+     "description": "Как перенести очередь в телефоны клиентов, убрать толпу в зале и дать персоналу простой способ управлять ожиданием в часы пик — без терминалов."
+    },
+    "ar": {
+     "title": "دليل إدارة الطوابير دون أجهزة للمتاجر المزدحمة",
+     "description": "انقل الطابور إلى هواتف العملاء، وخفّف الازدحام الظاهر، وامنح الموظفين طريقة أبسط لإدارة الانتظار في أوقات الذروة دون أي أجهزة."
+    },
+    "hi": {
+     "title": "बिना हार्डवेयर के कतार प्रबंधन: व्यस्त दुकानों के लिए पूरी गाइड",
+     "description": "बिना टोकन मशीन के कतार को ग्राहकों के फ़ोन पर ले जाएँ, भीड़ घटाएँ और पीक समय में स्टाफ़ के लिए हर इंतज़ार को संभालना आसान बनाएँ।"
+    },
+    "bn": {
+     "title": "হার্ডওয়্যার ছাড়া সারি ব্যবস্থাপনা: ব্যস্ত দোকানের জন্য সম্পূর্ণ গাইড",
+     "description": "টোকেন মেশিন ছাড়াই সারি নিয়ে যান গ্রাহকের ফোনে, ভিড় কমান এবং ব্যস্ত সময়ে কর্মীদের জন্য প্রতিটি অপেক্ষা সামলানো সহজ করুন।"
+    },
+    "id": {
+     "title": "Panduan Antrean Tanpa Perangkat Keras untuk Toko yang Ramai",
+     "description": "Pindahkan antrean ke ponsel pelanggan tanpa mesin tiket, kurangi kerumunan, dan permudah staf mengelola setiap antrean saat jam sibuk."
+    },
+    "th": {
+     "title": "คู่มือจัดคิวแบบไม่ต้องใช้เครื่องกดบัตรคิว สำหรับร้านที่ลูกค้าเยอะ",
+     "description": "ย้ายคิวไปไว้บนมือถือลูกค้าโดยไม่ต้องใช้อุปกรณ์เพิ่ม ลดความแออัดหน้าร้าน และช่วยให้พนักงานจัดการคิวช่วงพีคได้ง่ายขึ้น"
     }
    }
   },
