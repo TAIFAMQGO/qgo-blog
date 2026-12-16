@@ -9,6 +9,66 @@
     "en": {
      "title": "Web Checkin Versus Native Apps for Queues",
      "description": "Web checkin versus native apps: compare adoption, speed, costs, and customer access to choose the right digital queue experience for your locations today"
+    },
+    "zh-tw": {
+     "title": "網頁取號 vs. 原生 App：排隊系統該怎麼選？",
+     "description": "網頁取號和原生 App 怎麼選？從使用意願、速度、成本到客人便利性一次比較，幫店家挑出最合適的線上排隊方式。"
+    },
+    "zh-hk": {
+     "title": "網上取籌 vs 原生 App：排隊系統應如何選擇？",
+     "description": "網上取籌與原生 App 應如何取捨？從使用意願、速度、成本及客人便利程度全面比較，助商戶選出最合適的數碼排隊方案。"
+    },
+    "zh-cn": {
+     "title": "网页取号还是原生 App？排队系统怎么选",
+     "description": "网页取号和原生 App 该怎么选？从使用意愿、速度、成本到顾客便利性全面对比，帮商家找到最合适的线上排队方案。"
+    },
+    "ja": {
+     "title": "Web受付とネイティブアプリ、順番待ちに向いているのはどっち？",
+     "description": "Web受付とネイティブアプリを、利用率・スピード・コスト・使いやすさで比較。自店舗に合ったデジタル順番待ちの選び方を解説します。"
+    },
+    "ko": {
+     "title": "웹 체크인 vs 네이티브 앱, 대기 관리에 맞는 방식은?",
+     "description": "웹 체크인과 네이티브 앱을 이용률, 속도, 비용, 고객 접근성으로 비교해 매장에 맞는 디지털 대기 방식을 고르는 법을 알려 드립니다."
+    },
+    "tl": {
+     "title": "Web Check-in o Native App para sa Pila: Alin ang Mas Bagay?",
+     "description": "Web check-in o native app? Ikumpara ang paggamit, bilis, gastos, at access ng customer para mapili ang tamang digital na pila para sa negosyo mo."
+    },
+    "fr": {
+     "title": "Enregistrement web ou appli native : que choisir pour votre file d'attente ?",
+     "description": "Enregistrement web ou appli native : comparez adoption, rapidité, coûts et accessibilité pour choisir la bonne file d'attente numérique."
+    },
+    "es": {
+     "title": "Check-in web vs. apps nativas: ¿qué conviene para tu fila?",
+     "description": "Check-in web vs. apps nativas: compara adopción, rapidez, costos y acceso para elegir la mejor experiencia de fila digital para tus sucursales."
+    },
+    "pt": {
+     "title": "Check-in pela web ou app nativo: qual é melhor para sua fila?",
+     "description": "Check-in pela web ou app nativo: compare adesão, rapidez, custos e acesso para escolher a melhor experiência de fila digital para suas unidades."
+    },
+    "ru": {
+     "title": "Электронная очередь: веб-регистрация или приложение?",
+     "description": "Веб-регистрация или нативное приложение? Сравниваем охват, скорость, затраты и доступность, чтобы выбрать удобную электронную очередь."
+    },
+    "ar": {
+     "title": "التسجيل عبر الويب أم التطبيق الأصلي لإدارة الطوابير: أيهما تختار؟",
+     "description": "التسجيل عبر الويب أم التطبيق الأصلي؟ قارن الإقبال والسرعة والتكلفة وسهولة الوصول لتختار تجربة الطابور الرقمي الأنسب لفروعك."
+    },
+    "hi": {
+     "title": "वेब चेक-इन बनाम नेटिव ऐप: कतार के लिए कौन-सा बेहतर है?",
+     "description": "वेब चेक-इन बनाम नेटिव ऐप: अपनाने की दर, रफ़्तार, लागत और ग्राहकों की पहुँच की तुलना करें और अपनी लोकेशन के लिए सही डिजिटल कतार चुनें।"
+    },
+    "bn": {
+     "title": "ওয়েব চেক-ইন বনাম নেটিভ অ্যাপ: সারির জন্য কোনটি ভালো?",
+     "description": "ওয়েব চেক-ইন বনাম নেটিভ অ্যাপ: ব্যবহারের হার, গতি, খরচ ও গ্রাহকের সুবিধা তুলনা করে আপনার শাখার জন্য সঠিক ডিজিটাল সারি বেছে নিন।"
+    },
+    "id": {
+     "title": "Check-In Web vs Aplikasi Native: Mana Terbaik untuk Antrean?",
+     "description": "Check-in web vs aplikasi native: bandingkan tingkat pemakaian, kecepatan, biaya, dan akses pelanggan untuk memilih sistem antrean digital yang tepat."
+    },
+    "th": {
+     "title": "เช็กอินผ่านเว็บ vs แอปบนมือถือ แบบไหนเหมาะกับระบบคิวของร้านคุณ",
+     "description": "เปรียบเทียบการเช็กอินผ่านเว็บกับแอปบนมือถือ ทั้งอัตราการใช้งาน ความเร็ว ต้นทุน และการเข้าถึงของลูกค้า เพื่อเลือกระบบคิวดิจิทัลที่เหมาะกับร้านของคุณ"
     }
    }
   },
