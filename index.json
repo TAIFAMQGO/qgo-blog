@@ -2692,11 +2692,11 @@
     },
     "ko": {
      "title": "관공서 대기 시스템: 붐비지 않는 민원실 만들기",
-     "description": "관공서 대기 시스템으로 붐비는 민원실 대기 공간을 줄이고, 다양한 언어의 방문객을 지원하며, 휴대폰으로 대기하는 방법을 소개합니다."
+     "description": "관공서 대기 시스템으로 민원실 혼잡을 줄이고, 다양한 언어를 쓰는 방문객을 지원하며, 휴대폰으로 대기하는 방법을 소개합니다."
     },
     "tl": {
      "title": "Queue System para sa Government Office na Walang Siksikang Bulwagan",
-     "description": "Paano binabawasan ng queue system sa government office ang siksikang waiting hall, nagse-serve sa iba't ibang wika, at hinahayaang maghintay sa phone."
+     "description": "Paano nababawasan ng queue system sa government office ang siksikan, natutulungan ang mga bisitang iba-iba ang wika, at nakakapaghintay sila sa phone."
     },
     "fr": {
      "title": "Gestion de file d’attente pour services publics, sans salle bondée",
@@ -2704,7 +2704,7 @@
     },
     "es": {
      "title": "Sistema de turnos para oficinas de gobierno sin salas llenas",
-     "description": "Cómo un sistema de turnos para oficinas de gobierno reduce las salas de espera llenas, atiende en varios idiomas y permite esperar desde el teléfono."
+     "description": "Cómo un sistema de turnos para oficinas de gobierno ayuda a evitar salas llenas, atiende en varios idiomas y permite esperar desde el teléfono."
     },
     "pt": {
      "title": "Sistema de senhas para órgãos públicos sem salas lotadas",
@@ -2724,7 +2724,7 @@
     },
     "bn": {
      "title": "সরকারি অফিসের সারি ব্যবস্থা: ভিড়ভরা হল ছাড়াই টোকেন সিস্টেম",
-     "description": "সরকারি অফিসের সারি ব্যবস্থা কীভাবে অপেক্ষার হলের ভিড় কমায়, নানা ভাষার মানুষকে সেবা দেয় এবং নিজের ফোনে অপেক্ষার সুযোগ দেয়।"
+     "description": "সরকারি অফিসের সারি ব্যবস্থা কীভাবে অপেক্ষার হলের ভিড় কমাতে, নানা ভাষার মানুষকে সেবা দিতে এবং ফোনেই পালার খবর জানাতে পারে, জেনে নিন।"
     },
     "id": {
      "title": "Sistem Antrean Kantor Pemerintahan tanpa Ruang Tunggu yang Sesak",
@@ -2843,11 +2843,11 @@
      "description": "Mga praktikal na paraan sa pharmacy queue management para umikli ang pila, may privacy sa counter, at makapaghintay ang customer sa sariling phone."
     },
     "fr": {
-     "title": "Gestion de la file d’attente en pharmacie : des retraits plus fluides",
-     "description": "Des idées concrètes pour gérer la file d’attente en pharmacie : moins de monde au comptoir, plus de confidentialité et une attente sur téléphone."
+     "title": "Gestion de la file d’attente en pharmacie : des retraits plus fluides",
+     "description": "Des idées concrètes pour gérer la file d’attente en pharmacie : moins de monde au comptoir, plus de confidentialité et une attente sur téléphone."
     },
     "es": {
-     "title": "Gestión de filas en farmacias para entregas más ágiles",
+     "title": "Gestión de filas en farmacias para una recogida más ágil",
      "description": "Ideas prácticas para gestionar la fila en tu farmacia: menos gente en el mostrador, más privacidad y espera desde el propio teléfono."
     },
     "pt": {
@@ -2856,7 +2856,7 @@
     },
     "ru": {
      "title": "Управление очередью в аптеке: как ускорить выдачу заказов",
-     "description": "Практичные идеи для управления очередью в аптеке: меньше людей у прилавка, больше конфиденциальности и ожидание прямо на своём телефоне."
+     "description": "Как управлять очередью в аптеке: меньше людей у прилавка, больше конфиденциальности, а следить за очередью можно со своего телефона."
     },
     "ar": {
      "title": "إدارة الطوابير في الصيدليات: استلام أسرع للأدوية دون زحام",
@@ -2868,11 +2868,11 @@
     },
     "bn": {
      "title": "ফার্মেসি সারি ব্যবস্থাপনা: ওষুধ নেওয়ার লাইন দ্রুত এগিয়ে নিন",
-     "description": "ফার্মেসি সারি ব্যবস্থাপনার কার্যকর উপায়: লম্বা লাইন কমান, কাউন্টারে গোপনীয়তা রক্ষা করুন, আর গ্রাহককে নিজের ফোনে অপেক্ষা করতে দিন।"
+     "description": "ফার্মেসি সারি ব্যবস্থাপনার কার্যকর উপায়: লম্বা লাইন কমান, কাউন্টারে গোপনীয়তা রক্ষা করুন, আর গ্রাহককে ফোনেই পালার খবর জানান।"
     },
     "id": {
      "title": "Manajemen Antrean Apotek agar Pengambilan Obat Tetap Lancar",
-     "description": "Ide praktis manajemen antrean apotek untuk memperpendek barisan, menjaga privasi di konter, dan membiarkan pelanggan menunggu lewat ponsel sendiri."
+     "description": "Ide praktis manajemen antrean apotek untuk memperpendek barisan, menjaga privasi di konter, dan memungkinkan pelanggan menunggu lewat ponsel sendiri."
     },
     "th": {
      "title": "ระบบจัดการคิวร้านขายยา ช่วยให้รับยาได้เร็วขึ้น",
@@ -2916,7 +2916,7 @@
     },
     "fr": {
      "title": "Logiciel de file d’attente pour événements : fluidifiez l’accueil",
-     "description": "Un logiciel de gestion de file d’attente pour événements réduit l’affluence, informe les visiteurs et aide le personnel à gérer chaque arrivée."
+     "description": "Un logiciel de gestion de file d’attente pour événements évite les attroupements, informe les visiteurs et aide le personnel à gérer chaque arrivée."
     },
     "es": {
      "title": "Software de gestión de filas para eventos que mantiene el flujo",
@@ -2928,7 +2928,7 @@
     },
     "ru": {
      "title": "Система управления очередью на мероприятиях: очереди без заторов",
-     "description": "Электронная очередь на мероприятии снижает скопление людей, держит гостей в курсе и помогает персоналу быстрее обслуживать каждого посетителя."
+     "description": "Электронная очередь на мероприятии избавляет от толпы, держит гостей в курсе и помогает персоналу быстрее обслуживать каждого посетителя."
     },
     "ar": {
      "title": "برنامج إدارة الطوابير للفعاليات: طوابير تتحرك بلا ازدحام",
@@ -2940,7 +2940,7 @@
     },
     "bn": {
      "title": "ইভেন্ট কিউ ম্যানেজমেন্ট সফটওয়্যার: লম্বা লাইনও থাকবে সচল",
-     "description": "ইভেন্ট কিউ ম্যানেজমেন্ট সফটওয়্যার ভিড় কমায়, অতিথিদের আপডেট রাখে এবং কর্মীদের প্রতিটি আগমন সহজে সামলাতে সাহায্য করে।"
+     "description": "ইভেন্ট কিউ ম্যানেজমেন্ট সফটওয়্যার ভিড় কমায়, অতিথিদের আপডেট রাখে এবং কর্মীদের আসা প্রতিটি অতিথিকে সহজে সামলাতে সাহায্য করে।"
     },
     "id": {
      "title": "Software Manajemen Antrean Event agar Antrean Tetap Bergerak",
@@ -2971,8 +2971,8 @@
      "description": "預約爆滿管理讓客人掌握進度、職員專注服務，毋須額外硬件或下載 App，亦能控制擠擁的輪候區。"
     },
     "zh-cn": {
-     "title": "预约爆满怎么办？预约溢出管理让排队持续流动",
-     "description": "预约溢出管理让顾客随时掌握进度、员工专注服务，无需额外硬件或下载 App，也能控制拥挤的等候区。"
+     "title": "预约爆满怎么办？用预约分流管理让队伍持续流动",
+     "description": "预约分流管理让顾客随时掌握进度、员工专注服务，无需额外硬件或下载 App，也能让等候区井然有序。"
     },
     "ja": {
      "title": "予約の混雑対策：順番待ちをスムーズに進める予約オーバーフロー管理",
@@ -2987,8 +2987,8 @@
      "description": "Sa tamang appointment overflow management, updated ang customer, nakatutok ang staff, at maayos ang waiting area—walang dagdag na hardware o app download."
     },
     "fr": {
-     "title": "Gestion du débordement des rendez-vous : fluidifier la file d’attente",
-     "description": "Gérez le débordement des rendez-vous : clients informés, personnel concentré et salle d’attente sous contrôle, sans matériel ni application."
+     "title": "Gestion du débordement des rendez-vous : fluidifier la file d’attente",
+     "description": "Gérez le débordement des rendez-vous : clients informés, personnel concentré et salle d’attente sous contrôle, sans matériel ni application."
     },
     "es": {
      "title": "Gestión del exceso de citas para que la fila siga avanzando",
@@ -2996,11 +2996,11 @@
     },
     "pt": {
      "title": "Gestão do excesso de agendamentos para a fila não parar",
-     "description": "Gestão do excesso de agendamentos: clientes informados, equipe focada e sala de espera sob controle, sem hardware extra nem baixar aplicativo."
+     "description": "Gestão do excesso de agendamentos: clientes informados, equipe focada e sala de espera sob controle, sem hardware extra nem download de aplicativo."
     },
     "ru": {
      "title": "Запись переполнена: как избежать очередей при наплыве клиентов",
-     "description": "Как справляться с перегрузкой записи: клиенты в курсе, персонал сосредоточен, зона ожидания не переполнена — без лишнего оборудования и приложений."
+     "description": "Что делать, когда запись переполнена: клиенты в курсе, персонал не отвлекается, в зоне ожидания свободно — без лишнего оборудования и приложений."
     },
     "ar": {
      "title": "إدارة فائض المواعيد: كيف تحافظ على حركة الطابور في أوقات الذروة",
@@ -3056,11 +3056,11 @@
     },
     "tl": {
      "title": "Virtual Waiting Room para sa Salon: Mas Maginhawang Pagbisita",
-     "description": "Mag-set up ng virtual waiting room sa salon na nag-a-update sa customer, lumuluwag sa lobby, at nagbibigay sa stylist ng oras para sa bawat appointment."
+     "description": "Mag-set up ng virtual waiting room sa salon na nag-a-update sa customer, nagpapaluwag ng lobby, at nagbibigay sa stylist ng oras para sa bawat appointment."
     },
     "fr": {
      "title": "Salle d’attente virtuelle pour salon de coiffure : un meilleur accueil",
-     "description": "Mettez en place une salle d’attente virtuelle qui informe vos clients, désengorge l’accueil et laisse vos coiffeurs se concentrer sur chaque rendez-vous."
+     "description": "Une salle d’attente virtuelle informe vos clients, désengorge l’accueil et laisse vos coiffeurs se concentrer sur chaque rendez-vous."
     },
     "es": {
      "title": "Sala de espera virtual para salones de belleza: mejores visitas",
@@ -3112,7 +3112,7 @@
     },
     "zh-hk": {
      "title": "客人等候時間通知：有效紓緩人龍的取籌提示",
-     "description": "等候時間通知可減少人龍擠擁、減少職員被打斷，讓客人在輪到時適時返回。"
+     "description": "等候時間通知可紓緩擠擁的人龍、減少職員被打斷，讓客人在輪到時適時返回。"
     },
     "zh-cn": {
      "title": "顾客等候时间通知怎么做才有效？告别门口排长队",
@@ -3136,15 +3136,15 @@
     },
     "es": {
      "title": "Notificaciones de tiempo de espera para clientes que sí funcionan",
-     "description": "Las notificaciones de tiempo de espera reducen filas llenas, evitan interrupciones al personal y ayudan a que los clientes regresen justo a tiempo."
+     "description": "Las notificaciones de tiempo de espera reducen aglomeraciones, evitan interrupciones al personal y ayudan a que los clientes regresen justo a tiempo."
     },
     "pt": {
      "title": "Notificações de tempo de espera para clientes que realmente funcionam",
-     "description": "Notificações de tempo de espera diminuem filas lotadas, reduzem interrupções da equipe e ajudam o cliente a voltar na hora certa do atendimento."
+     "description": "Notificações de tempo de espera diminuem filas lotadas, reduzem interrupções da equipe e ajudam o cliente a voltar na hora de ser atendido."
     },
     "ru": {
      "title": "Уведомления клиентам о времени ожидания: как сделать их полезными",
-     "description": "Уведомления о времени ожидания уменьшают толпы у стойки, реже отвлекают персонал и помогают клиентам вернуться точно к своей очереди."
+     "description": "С уведомлениями о времени ожидания у стойки меньше толпы, персонал реже отвлекают, а клиенты возвращаются вовремя — к своей очереди."
     },
     "ar": {
      "title": "إشعارات وقت الانتظار للعملاء: كيف تجعلها فعّالة",
@@ -3192,11 +3192,11 @@
     },
     "ja": {
      "title": "サービスカウンターの順番待ち管理を成功させるコツ",
-     "description": "サービスカウンターの順番待ち管理で行列を減らし、お客様に状況を伝え、ピーク時の来店対応をスタッフがもっとシンプルに。"
+     "description": "サービスカウンターの順番待ち管理で行列を減らし、お客様に状況を伝え、ピーク時の来店対応をもっとシンプルにする方法を紹介します。"
     },
     "ko": {
      "title": "서비스 데스크 대기 관리, 제대로 하는 방법",
-     "description": "서비스 데스크 대기 관리로 눈에 보이는 줄을 줄이고, 고객에게 상황을 알리며, 피크 시간대 매장 수요를 더 쉽게 관리하세요."
+     "description": "서비스 데스크 대기 관리로 눈에 보이는 줄을 줄이고, 고객에게 상황을 알리며, 피크 시간대 방문 고객을 더 쉽게 관리하세요."
     },
     "tl": {
      "title": "Queue Management para sa Service Desk na Talagang Epektibo",
@@ -3220,7 +3220,7 @@
     },
     "ar": {
      "title": "إدارة الطوابير في مكاتب الخدمة: نظام يعمل فعلًا",
-     "description": "تقلل إدارة الطوابير في مكاتب الخدمة من الصفوف المرئية، وتُبقي العملاء على اطلاع، وتمنح الفرق طريقة أبسط لإدارة الإقبال في أوقات الذروة."
+     "description": "تقلل إدارة الطوابير في مكاتب الخدمة من الطوابير الظاهرة، وتُبقي العملاء على اطلاع، وتمنح الفرق طريقة أبسط لإدارة الإقبال في أوقات الذروة."
     },
     "hi": {
      "title": "सर्विस डेस्क के लिए कतार प्रबंधन: जो सच में काम करे",
@@ -3232,7 +3232,7 @@
     },
     "id": {
      "title": "Manajemen Antrean untuk Meja Layanan yang Efektif",
-     "description": "Manajemen antrean untuk meja layanan mengurangi barisan panjang, membuat pelanggan tetap terinformasi, dan memudahkan tim saat jam sibuk."
+     "description": "Manajemen antrean untuk meja layanan mengurangi barisan panjang, memberi pelanggan kabar terbaru, dan memudahkan tim saat jam sibuk."
     },
     "th": {
      "title": "ระบบจัดการคิวสำหรับเคาน์เตอร์บริการที่ได้ผลจริง",
@@ -3264,18 +3264,18 @@
     },
     "ja": {
      "title": "飲食店向けモバイル順番待ちシステムで入口の混雑を解消",
-     "description": "飲食店のモバイル順番待ちなら、入口の混雑を減らし、お客様に状況を分かりやすく伝え、スタッフの席案内もスムーズになります。"
+     "description": "飲食店のモバイル順番待ちなら、入口の混雑を減らし、お客様に状況をわかりやすく伝え、スタッフの席案内もスムーズになります。"
     },
     "ko": {
      "title": "식당 모바일 웨이팅 시스템으로 입구 혼잡 해소하기",
-     "description": "식당 모바일 웨이팅은 붐비는 입구를 줄이고, 고객에게 명확한 대기 정보를 제공하며, 직원의 테이블 관리를 더 수월하게 만듭니다."
+     "description": "식당 모바일 웨이팅은 입구 혼잡을 줄이고, 고객에게 명확한 대기 정보를 제공하며, 직원의 테이블 관리를 더 수월하게 만듭니다."
     },
     "tl": {
      "title": "Mobile Waitlist para sa Restaurant: Tuloy-tuloy ang Pila",
      "description": "Sa mobile waitlist, lumuluwag ang entrance ng restaurant, malinaw ang update sa customer, at mas madali sa host ang pag-aasikaso ng mesa araw-araw."
     },
     "fr": {
-     "title": "Liste d’attente mobile pour restaurant : fluidifiez l’accueil",
+     "title": "Liste d’attente mobile pour restaurant : fluidifiez l’accueil",
      "description": "Une liste d’attente mobile pour restaurant désengorge l’entrée, informe clairement les clients et aide l’accueil à gérer les tables plus sereinement."
     },
     "es": {
@@ -3288,7 +3288,7 @@
     },
     "ru": {
      "title": "Электронная очередь для ресторана со смартфона",
-     "description": "Электронная очередь со смартфона разгружает вход в ресторан, держит гостей в курсе и помогает хостес рассаживать гостей без лишней суеты."
+     "description": "Электронная очередь со смартфона разгружает вход в ресторан, держит гостей в курсе и помогает хостес управлять посадкой без лишней суеты."
     },
     "ar": {
      "title": "قائمة انتظار عبر الهاتف للمطاعم تُبقي الطابور متحركًا",
@@ -3348,11 +3348,11 @@
     },
     "fr": {
      "title": "Logiciel de gestion des clients sans rendez-vous : moins d’attente",
-     "description": "Un logiciel de gestion des clients sans rendez-vous remplace les files bondées par des mises à jour sur mobile, un service plus rapide et moins de travail."
+     "description": "Un logiciel de gestion des clients sans rendez-vous remplace les files bondées par un suivi mobile, accélère le service et soulage vos équipes."
     },
     "es": {
      "title": "Software de gestión de clientes sin cita que elimina las filas",
-     "description": "Un software de gestión de clientes sin cita reemplaza las filas llenas con avisos al teléfono, atención más rápida y menos trabajo para tu personal."
+     "description": "Un software de gestión de clientes sin cita reemplaza las aglomeraciones con avisos al teléfono, atención más rápida y menos trabajo para tu personal."
     },
     "pt": {
      "title": "Sistema de gestão de clientes sem agendamento que acaba com as filas",
@@ -3372,7 +3372,7 @@
     },
     "bn": {
      "title": "ওয়াক-ইন ম্যানেজমেন্ট সফটওয়্যার: লাইনের ভিড় ছাড়াই গ্রাহক সামলান",
-     "description": "ওয়াক-ইন ম্যানেজমেন্ট সফটওয়্যার ভিড়ের লাইনের বদলে দেয় ফোনে পরিষ্কার আপডেট, দ্রুত সেবা ও কর্মীদের জন্য কম কাজ।"
+     "description": "ওয়াক-ইন ম্যানেজমেন্ট সফটওয়্যার ভিড়ে ঠাসা লাইনের বদলে দেয় ফোনে পরিষ্কার আপডেট, দ্রুত সেবা ও কর্মীদের জন্য কম কাজ।"
     },
     "id": {
      "title": "Software Manajemen Walk-In: Atur Antrean Pelanggan Tanpa Kerumunan",
@@ -3408,18 +3408,18 @@
     },
     "ja": {
      "title": "クリニックの待ち時間を減らす順番待ちシステム",
-     "description": "クリニック向けの順番待ちシステムで、患者さんに状況を伝え、混雑した待合室を解消し、受付や遅れへの対応をスタッフがもっと簡単に。"
+     "description": "クリニック向けの順番待ちシステムなら、患者さんに状況を伝え、待合室の混雑を減らし、受付や遅れへの対応も簡単になります。"
     },
     "ko": {
      "title": "대기 시간을 줄이는 병원 대기 시스템",
-     "description": "병원 대기 시스템으로 환자에게 진행 상황을 알리고, 붐비는 대기실을 줄이며, 직원이 접수와 지연을 더 쉽게 관리할 수 있습니다."
+     "description": "병원 대기 시스템으로 환자에게 진행 상황을 알리고, 대기실 혼잡을 줄이며, 직원이 접수와 지연을 더 쉽게 관리하게 해 줍니다."
     },
     "tl": {
      "title": "Digital Queue para sa Clinic: Paikliin ang Paghihintay",
-     "description": "Sa digital queue para sa clinic, updated ang pasyente, hindi siksikan ang waiting room, at mas madali para sa staff ang pag-handle ng dating at delay."
+     "description": "Sa digital queue para sa clinic, updated ang pasyente, mas maluwag ang waiting room, at mas madaling asikasuhin ng staff ang mga dumarating at delay."
     },
     "fr": {
-     "title": "File d’attente digitale pour cabinets médicaux : moins d’attente",
+     "title": "File d’attente digitale pour cabinets médicaux : moins d’attente",
      "description": "Une file d’attente digitale informe les patients, désengorge la salle d’attente et aide le personnel à gérer arrivées et retards plus simplement."
     },
     "es": {
@@ -3428,11 +3428,11 @@
     },
     "pt": {
      "title": "Fila digital para clínicas: menos espera para os pacientes",
-     "description": "A fila digital para clínicas mantém os pacientes informados, esvazia a recepção e facilita para a equipe gerenciar chegadas e atrasos."
+     "description": "A fila digital para clínicas mantém os pacientes informados, alivia a sala de espera e ajuda a equipe a gerenciar chegadas e atrasos."
     },
     "ru": {
      "title": "Электронная очередь для клиники: как сократить ожидание",
-     "description": "Электронная очередь в клинике держит пациентов в курсе, разгружает зал ожидания и помогает персоналу проще управлять потоком и задержками."
+     "description": "Электронная очередь в клинике держит пациентов в курсе, разгружает зал ожидания и помогает персоналу справляться с потоком и задержками."
     },
     "ar": {
      "title": "طابور إلكتروني للعيادات يقلّل وقت الانتظار",
@@ -3444,7 +3444,7 @@
     },
     "bn": {
      "title": "ক্লিনিকের জন্য ডিজিটাল সারি ব্যবস্থা: রোগীদের অপেক্ষা কমানোর উপায়",
-     "description": "ক্লিনিকের ডিজিটাল সারি রোগীদের ফোনে আপডেট রাখে, ওয়েটিং রুমের ভিড় কমায় আর কর্মীদের জন্য রোগী আসা ও দেরি সামলানো সহজ করে।"
+     "description": "ক্লিনিকের ডিজিটাল সারি রোগীদের ফোনে আপডেট দেয়, ওয়েটিং রুমের ভিড় কমায় আর কর্মীদের জন্য রোগী আসা ও দেরি সামলানো সহজ করে।"
     },
     "id": {
      "title": "Sistem Antrean Digital untuk Klinik yang Mengurangi Waktu Tunggu",
@@ -3468,7 +3468,7 @@
     },
     "zh-tw": {
      "title": "零售店排隊管理：讓隊伍順暢前進，不再塞到門口",
-     "description": "零售排隊管理能減少店內排隊人潮，讓客人清楚掌握等候進度，店家每天服務更多人、更少摩擦。"
+     "description": "零售排隊管理能減少店內排隊人潮，讓客人清楚掌握等候進度，也幫店家每天更順暢地服務更多人。"
     },
     "zh-hk": {
      "title": "零售店排隊管理：網上取籌，讓人龍順暢流動",
@@ -3476,7 +3476,7 @@
     },
     "zh-cn": {
      "title": "零售门店排队管理：让队伍顺畅流动，不再堵到门口",
-     "description": "零售排队管理可减少店内排队人群，让顾客清楚了解等待进度，帮助门店每天以更少摩擦服务更多顾客。"
+     "description": "零售排队管理可减少店内排队人群，让顾客清楚了解等待进度，帮助门店每天更顺畅地服务更多顾客。"
     },
     "ja": {
      "title": "小売店の順番待ち管理｜行列を止めずにスムーズに接客する方法",
@@ -3491,7 +3491,7 @@
      "description": "Binabawasan ng retail queue management ang mahahabang pila, nagbibigay ng malinaw na update sa hintay, at tumutulong sa staff na magsilbi sa mas marami."
     },
     "fr": {
-     "title": "Gestion de file d’attente en magasin : fluidifier l’attente",
+     "title": "Gestion de file d’attente en magasin : fluidifier l’attente",
      "description": "La gestion de file d’attente en magasin réduit les files visibles, informe clairement les clients et aide vos équipes à servir plus de monde."
     },
     "es": {
@@ -3504,11 +3504,11 @@
     },
     "ru": {
      "title": "Управление очередью в магазине: как ускорить её движение",
-     "description": "Электронная очередь в магазине убирает толпу у кассы, сообщает покупателям понятный статус ожидания и помогает персоналу обслуживать больше клиентов."
+     "description": "Управление очередью в магазине: меньше толпы у кассы, понятный статус ожидания для покупателей и больше обслуженных клиентов каждый день."
     },
     "ar": {
      "title": "إدارة الطوابير في متاجر التجزئة: كيف تحافظ على حركة الطابور",
-     "description": "تقلّل إدارة الطوابير في المتاجر الطوابير المرئية، وتمنح المتسوقين تحديثات واضحة عن الانتظار، وتساعد الموظفين على خدمة عدد أكبر بسلاسة."
+     "description": "تقلّل إدارة الطوابير في المتاجر الطوابير الظاهرة، وتمنح المتسوقين تحديثات واضحة عن الانتظار، وتساعد الموظفين على خدمة عدد أكبر بسلاسة."
     },
     "hi": {
      "title": "रिटेल कतार प्रबंधन: स्टोर की लाइन को तेज़ी से आगे बढ़ाएँ",
@@ -3520,7 +3520,7 @@
     },
     "id": {
      "title": "Manajemen Antrean Ritel agar Antrean Toko Terus Bergerak",
-     "description": "Manajemen antrean ritel mengurangi antrean panjang, memberi pembeli info tunggu yang jelas, dan membantu staf toko melayani lebih banyak orang setiap hari."
+     "description": "Manajemen antrean ritel mengurangi antrean panjang, memberi info waktu tunggu yang jelas, dan membantu staf toko melayani lebih banyak orang tiap hari."
     },
     "th": {
      "title": "ระบบจัดการคิวร้านค้าปลีก ช่วยให้คิวเดินต่อเนื่องไม่ติดขัด",
@@ -3563,8 +3563,8 @@
      "description": "Alamin kung paano binabawasan ng QR code queue system ang mahahabang pila, inaabisuhan ang customer sa phone, at pinapadali ang trabaho ng staff."
     },
     "fr": {
-     "title": "File d’attente par QR code : des visites en magasin plus fluides",
-     "description": "La file d’attente par QR code réduit les files visibles, informe vos clients sur leur téléphone et allège le travail du personnel aux heures de pointe."
+     "title": "File d’attente par QR code : des visites en magasin plus fluides",
+     "description": "La file d’attente par QR code réduit les files visibles, informe vos clients sur leur téléphone et soulage le personnel aux heures de pointe."
     },
     "es": {
      "title": "Sistema de turnos con código QR para visitas más ágiles",
@@ -3576,11 +3576,11 @@
     },
     "ru": {
      "title": "Электронная очередь по QR-коду: быстрее обслуживание в магазине",
-     "description": "Как электронная очередь по QR-коду убирает видимые очереди, держит клиентов в курсе на телефоне и упрощает работу персонала в часы пик."
+     "description": "Электронная очередь по QR-коду избавляет от толпы в зале, показывает клиентам их место на телефоне и упрощает работу персонала в часы пик."
     },
     "ar": {
      "title": "نظام طابور برمز QR لزيارات أسرع إلى المتجر",
-     "description": "تعرّف كيف يقلّل نظام الطابور برمز QR الطوابير المرئية، ويُبقي العملاء على اطلاع عبر هواتفهم، ويسهّل على الموظفين إدارة ساعات الذروة."
+     "description": "تعرّف كيف يقلّل نظام الطابور برمز QR الطوابير الظاهرة، ويُبقي العملاء على اطلاع عبر هواتفهم، ويسهّل على الموظفين إدارة ساعات الذروة."
     },
     "hi": {
      "title": "QR कोड कतार सिस्टम: दुकान पर तेज़ और आसान सर्विस",
@@ -3640,7 +3640,7 @@
     },
     "es": {
      "title": "Software para reemplazar el dispensador de turnos que sí se adapta",
-     "description": "Un software que reemplaza el dispensador de turnos elimina papeletas, mantenimiento de quioscos y filas visibles con avisos móviles sencillos."
+     "description": "Un software que reemplaza el dispensador de turnos elimina tickets de papel, mantenimiento de kioscos y filas visibles con avisos móviles sencillos."
     },
     "pt": {
      "title": "Software para substituir a máquina de senhas no seu negócio",
@@ -3648,7 +3648,7 @@
     },
     "ru": {
      "title": "Электронная очередь вместо терминала для талонов: что выбрать",
-     "description": "Программа вместо терминала для талонов заменяет бумажные талоны, обслуживание киосков и живые очереди простыми уведомлениями на телефоне."
+     "description": "Электронная очередь вместо терминала: без бумажных талонов, обслуживания аппаратов и толпы в зале — клиенты следят за ожиданием на телефоне."
     },
     "ar": {
      "title": "برنامج بديل لجهاز التذاكر يناسب نشاطك التجاري",
@@ -3656,7 +3656,7 @@
     },
     "hi": {
      "title": "टोकन मशीन की जगह लेने वाला सही सॉफ़्टवेयर",
-     "description": "टोकन मशीन का विकल्प बनने वाला सॉफ़्टवेयर कागज़ी टोकन, कियोस्क के रखरखाव और लंबी कतारों की जगह ग्राहकों को फ़ोन पर आसान अपडेट देता है।"
+     "description": "टोकन मशीन का विकल्प बनने वाला सॉफ़्टवेयर काग़ज़ी टोकन, कियोस्क के रखरखाव और लंबी कतारों की जगह ग्राहकों को फ़ोन पर आसान अपडेट देता है।"
     },
     "bn": {
      "title": "টোকেন মেশিনের বিকল্প সফটওয়্যার: আপনার ব্যবসার জন্য সঠিক সমাধান",
@@ -3692,7 +3692,7 @@
     },
     "zh-cn": {
      "title": "多语言排队取号系统：让队伍顺畅流动",
-     "description": "多语言排队取号系统用手机实时推送清晰的排队进度，无需自助机、号码单或下载 App，帮门店服务更多顾客。"
+     "description": "多语言排队取号系统用手机实时推送清晰的排队进度，无需自助机、号码单或下载 App，员工省心，门店能服务更多顾客。"
     },
     "ja": {
      "title": "多言語対応の順番待ちシステムで行列をスムーズに",
@@ -3712,7 +3712,7 @@
     },
     "es": {
      "title": "Software de filas multilingüe para que la fila avance",
-     "description": "Un software de filas multilingüe da a cada cliente avisos claros en su teléfono, sin quioscos, tickets ni descargas, y sin confundir al personal."
+     "description": "Un software de filas multilingüe da a cada cliente avisos claros en su teléfono, sin kioscos, tickets ni descargas, y sin confundir al personal."
     },
     "pt": {
      "title": "Sistema de filas multilíngue que mantém o atendimento fluindo",
@@ -3724,7 +3724,7 @@
     },
     "ar": {
      "title": "برنامج طوابير متعدد اللغات يُبقي الطابور في حركة مستمرة",
-     "description": "برنامج طوابير متعدد اللغات يساعد المتاجر على خدمة عملاء أكثر بتحديثات انتظار واضحة على الهاتف، دون أجهزة أو تذاكر أو تنزيل تطبيقات."
+     "description": "برنامج طوابير متعدد اللغات يساعد المتاجر على خدمة عملاء أكثر بتحديثات انتظار واضحة على الهاتف، دون أجهزة أو تذاكر أو تنزيل تطبيقات أو إرباك للموظفين."
     },
     "hi": {
      "title": "बहुभाषी कतार सॉफ़्टवेयर जो कतार को आगे बढ़ाता रहे",
@@ -3732,11 +3732,11 @@
     },
     "bn": {
      "title": "বহুভাষিক কিউ সফটওয়্যার: লাইন থাকবে সচল, গ্রাহক থাকবেন নিশ্চিন্ত",
-     "description": "বহুভাষিক কিউ সফটওয়্যার ফোনে স্পষ্ট অপেক্ষার আপডেট দিয়ে দোকানকে আরও গ্রাহক সামলাতে সাহায্য করে - কিয়স্ক, টোকেন, ডাউনলোড বা কর্মীদের বিভ্রান্তি ছাড়াই।"
+     "description": "বহুভাষিক কিউ সফটওয়্যার ফোনে স্পষ্ট অপেক্ষার আপডেট দিয়ে দোকানকে আরও গ্রাহক সামলাতে সাহায্য করে—কিয়স্ক, টোকেন, ডাউনলোড বা কর্মীদের বিভ্রান্তি ছাড়াই।"
     },
     "id": {
      "title": "Software Antrean Multibahasa agar Antrean Tetap Lancar",
-     "description": "Software antrean multibahasa membantu toko melayani lebih banyak pelanggan lewat info antrean di ponsel - tanpa kios, tiket, unduhan, atau staf kewalahan."
+     "description": "Software antrean multibahasa membantu toko melayani lebih banyak pelanggan lewat info antrean di ponsel, tanpa mesin, tiket, unduhan, atau staf kewalahan."
     },
     "th": {
      "title": "ระบบคิวหลายภาษา ช่วยให้คิวเดินต่อเนื่อง",
@@ -3772,7 +3772,7 @@
     },
     "ko": {
      "title": "현장에 딱 맞는 디지털 대기 관리 시스템",
-     "description": "디지털 대기 관리 시스템으로 눈에 보이는 줄을 줄이고, 고객에게 대기 상황을 알리며, 장비 부담 없이 붐비는 매장을 운영하세요."
+     "description": "디지털 대기 관리 시스템으로 눈에 보이는 줄을 줄이고, 고객에게 대기 상황을 알리며, 장비 부담을 줄이면서 붐비는 매장을 운영하세요."
     },
     "tl": {
      "title": "Digital Queue Management Software na Swak sa Totoong Buhay ng Negosyo",
@@ -3784,7 +3784,7 @@
     },
     "es": {
      "title": "Software de gestión de filas que se adapta a la vida real",
-     "description": "Un software de gestión de filas reduce las filas visibles, mantiene informados a tus clientes y ordena tu negocio con menos equipos cada día."
+     "description": "Un software de gestión de filas reduce las filas visibles, mantiene informados a tus clientes y ordena tu negocio con menos hardware."
     },
     "pt": {
      "title": "Software de gestão de filas digital que funciona na vida real",
@@ -3792,7 +3792,7 @@
     },
     "ru": {
      "title": "Программа электронной очереди, которая работает в реальной жизни",
-     "description": "Программа электронной очереди убирает видимые очереди, держит клиентов в курсе и помогает управлять потоком посетителей с минимумом оборудования."
+     "description": "Программа электронной очереди убирает видимые очереди, держит клиентов в курсе и помогает управлять потоком посетителей — с минимумом оборудования."
     },
     "ar": {
      "title": "برنامج رقمي لإدارة الطوابير يناسب واقع العمل اليومي",
@@ -3848,10 +3848,10 @@
     },
     "tl": {
      "title": "Queue System na Walang App: Mas Mabilis na Pila sa Tindahan",
-     "description": "Live na update sa phone mula sa queue system na walang app, habang nababawasan ang pila, gastos sa hardware, at pressure sa staff."
+     "description": "Sa queue system na walang app, may live na update ang customer sa sariling phone habang nababawasan ang pila, gastos sa hardware, at pressure sa staff."
     },
     "fr": {
-     "title": "File d’attente sans application : des visites en magasin plus rapides",
+     "title": "File d’attente sans application : des visites en magasin plus rapides",
      "description": "Une file d’attente sans application informe vos clients en direct sur leur téléphone et réduit files, coûts de matériel et pression sur le personnel."
     },
     "es": {
