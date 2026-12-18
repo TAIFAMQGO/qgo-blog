@@ -31,6 +31,14 @@ Every translation goes through two passes: **translate**, then **native-editor r
 7. **HTML** — identical tag structure; `check_translation.py` prints OK.
 Only after the review pass is a file considered done.
 
+## Site-wide consistency (added 2026-12-18 — enforced by `check_translation.py`)
+- **Title length**: max 32 characters for zh-tw, zh-hk, zh-cn, ja, ko; max 70 characters for every other language (aim for ~60). Keep the main keyword, ideally at the front. No two articles in a language may share a title.
+- **Quotation marks and apostrophes** in text are always typographic, never straight `"`: “ ” for ko, es, pt, id, tl, hi, bn, th; « » for ar; « » with thin spaces and ’ for fr; « » for ru; 「」 for zh-tw, zh-hk, ja; “ ” for zh-cn. Japanese uses full-width ？ and ！.
+- **Ticket machine / printer**: zh-tw 抽號機 · zh-hk 取籌機 · zh-cn 取号机 · ja 発券機 · ko 번호표 발급기 · th เครื่องกดบัตรคิว · hi टोकन मशीन (a queue ticket is टोकन; टिकट only for event/travel tickets).
+- **Position in the queue**: zh-cn never uses 排位 — write 排在第几位, 排队位置, 位置 or 排队进度.
+- **Counter / front desk**: ar المنضدة, never الكاونتر · id resepsionis (people), meja resepsionis, meja layanan or konter (place), never meja depan.
+- **Other**: es order pickup = recogida (not retiro) · id shift (not sif) · tl hyphenate fully: mag-check-in, nag-check-in, pag-check-in.
+
 ## Language codes and style (match the wording already used on qgolife.com)
 - `zh-tw` 繁體中文（台灣）: 叫號, 號碼單, 抽號機, 排隊, 店家, 客人, 櫃台, 工作人員, 手機, QR Code. Natural Taiwanese written style.
 - `zh-hk` 繁體中文（香港書面語）: 取籌/籌號, 籌號紙, 取籌機, 排隊, 商戶, 客人, 櫃枱/櫃位, 職員, 手機, QR Code; formal written HK style (毋須、亦、即可), NOT Cantonese colloquial (no 嘅/唔/喺).
