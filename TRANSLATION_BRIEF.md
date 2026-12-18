@@ -55,3 +55,29 @@ Only after the review pass is a file considered done.
 - `hi` हिन्दी: कतार, टोकन, टोकन मशीन, ग्राहक, दुकान/व्यवसाय, स्टाफ़, फ़ोन, QR कोड. Natural modern Hindi (common English loanwords OK).
 - `bn` বাংলা: সারি/লাইন, টোকেন, টোকেন মেশিন, গ্রাহক, দোকান/ব্যবসা, কর্মী, ফোন, QR কোড.
 - `id` Bahasa Indonesia: antrean, nomor antrean, tiket, mesin tiket, pelanggan, toko/usaha, staf, ponsel, kode QR.
+
+## Editor's notes (from the December 2026 full review of all older articles)
+Recurring mistakes found by native editors. Translators and reviewers: read ALL plus your language.
+
+- ALL: recurring meaning traps: "prescription" being picked up = the medicine, not the paper; "staff questions" = questions staff must answer; "confirm they are checked in" = tell the customer; "floor" = shop floor/operation; "walk-in service"; "visible line" = physically visible queue; "intake" is not hospital admission; kiosk ≠ ticket printer; lost "may/can/often"; no " - " as a dash.
+- zh-tw: no 隊列 (use 隊伍/排隊), no 前台 for front desk (櫃台), 應用程式商店 for app store, running text uses 你 (您 only in sample messages to customers).
+- zh-hk: 裏 not 裡, 樽頸 not 瓶頸, 帶位處 for host stand, 你 in running text (您 only in sample messages).
+- zh-cn: 现场队伍 not 实体队伍/实体队列, 自助机 not 自助终端, 数字化排队 not 数字排队, 你 consistent.
+- ja: わかる not 分かる, 案内カウンター for host stand, Webアプリ not Web体験, 見通し not 期待値; "where they stand" = place in the queue; サービスエリア → 受付やカウンター.
+- ko: keep each article's own ending style; kiosk = 키오스크, ticket printer = 번호표 발급기.
+- tl: apostrophe ’; not "Pakibalik" (→ Bumalik na po), not "kita" for visible, not "hayagang pila", not "paandarin ang pila", bisita ≠ visit, reseta ≠ the medicine.
+- fr: narrow no-break space (U+202F) inside « » and before ? ! ;, no-break space (U+00A0) before :.
+- es: order pickup = recogida / recoger pedidos (not entrega, not retirar pedidos); kiosco not quiosco; "Agregar a pantalla de inicio".
+- pt: máquina de senhas not impressora de senhas; "Comece aos poucos" not "Comece pequeno"; avoid "lugar claro na fila"; senha = queue ticket, so login password = "login e senha".
+- ru: терминал not киоск; электронная очередь not цифровая очередь; ресепшен; живая очередь = physical line only.
+- ar: جهاز خدمة ذاتية not كشك/جهاز ذاتي; الطوابير الظاهرة not المرئية; مكتب الاستقبال for front desk; ذوي الإعاقة; العملاء not الزبائن; توزيع الموظفين for staffing (not التوظيف).
+- hi: उन्हीं सवालों / उसी सवाल का; spell खास, माँग, काग़ज़, कियोस्क; English labels for "Add to Home Screen".
+- bn: রেস্তোরাঁ not রেস্টুরেন্ট; টোকেন মেশিন not টোকেন প্রিন্টার; অভ্যর্থনা ডেস্ক; respectful তাঁরা for customers/staff; avoid "ভাষা সমর্থন", and মেঝে for shop floor.
+- id: kios antrean / kios layanan mandiri (bare "kios" = small shop); resepsionis not resepsi; "Tambahkan ke Layar Utama".
+- th: walk-in (Latin), สมาร์ตโฟน, ออร์เดอร์, แอปสโตร์, คีออสก์, space before and after ๆ, no "?" after Thai; avoid การไหลของคิว, ฝูงชน.
+
+More notes:
+- ALL: "You're next" / "We'll notify you when you're next" = next in line, not "your turn has come"; "busy teams" = with a lot of work, not crowded; "large party" = group with many people, not VIP; "longest delays" ≠ most frequent; "consultation" = in-store advice, not consultancy; appointment times in 24h/daytime form per locale. Never run blanket character replacements that can hit unrelated words (a ja 分か→わか script corrupted 「1時45分から」).
+- zh-hk: 屏幕, 着 (aspect), no 定 for "or" (還是). zh-cn/zh-tw: arrival rate = 到店人数/來客量, not 到店率. ko: order pickup 픽업; kiosk never 번호표 발급기; QGO "web experience" = 설치형 웹 앱. ar: اضغط/ضغطة not انقر/نقرة; position = ترتيب. hi: host stand = वेलकम डेस्क; कियोस्क; shop floor never फ़र्श. bn: staffing = কর্মী বণ্টন, not নিয়োগ. th: หน้าจอโฮม; "Am I next?" = คิวต่อไปใช่ของฉันไหม. es: “ ” only, not « ». fr: cabinet / centre médical for clinic, goulot. ru: shop/host desk стойка администратора. tl: descriptions ≤150 chars.
+- ALL (third round): customers who "ask three questions" ask them, they do not answer them; wait "range" is not a deadline; "holding area" is a waiting area, not detention; "guide customers by phone" = on their phone, not by phone call; do not make a claim stronger than the English ("faster", "no more lines").
+- bn: রিটেইল. id: meja penyambut tamu (host stand), toko aplikasi. ru: регистрация через смартфон; "live queue" = в реальном времени. zh-cn: bank customers are 客户.
