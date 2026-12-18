@@ -9,6 +9,66 @@
     "en": {
      "title": "Customer Check-In Systems That Keep Lines Moving",
      "description": "Customer check-in systems replace visible lines with mobile updates, helping teams organize arrivals, reduce crowding, and keep service moving daily."
+    },
+    "zh-tw": {
+     "title": "客人報到系統怎麼選？讓排隊順暢不卡關",
+     "description": "客人報到系統用手機通知取代現場長長的隊伍，幫店家理順到店順序、紓解擁擠，讓每天的服務都順暢運作。"
+    },
+    "zh-hk": {
+     "title": "客人登記系統：告別擠迫人龍，服務更暢順",
+     "description": "客人登記系統以手機通知取代現場人龍，助商戶有序接待到訪客人、紓緩擠迫，令日常服務時刻保持暢順。"
+    },
+    "zh-cn": {
+     "title": "顾客签到系统怎么选？让排队更顺畅的实用指南",
+     "description": "顾客签到系统用手机通知取代现场长队，帮商家理顺到店秩序、缓解拥挤，让每天的服务都顺畅运转。"
+    },
+    "ja": {
+     "title": "店舗のチェックインシステムとは？順番待ちを滞らせない受付の選び方と導入のコツ",
+     "description": "来店受付をスマホで完結させるチェックインシステム。行列や混雑を減らし、受付から呼び出しまでを滞りなく進めるための選び方と運用のコツを解説します。"
+    },
+    "ko": {
+     "title": "고객 체크인 시스템: 대기 줄을 막힘없이 운영하는 방법",
+     "description": "고객 체크인 시스템은 눈앞의 긴 줄을 모바일 알림으로 바꿔 줍니다. 방문 접수를 정리하고 혼잡을 줄이는 선택 기준과 도입 방법을 알아보세요."
+    },
+    "tl": {
+     "title": "Customer Check-In System Para Tuloy-Tuloy ang Usad ng Pila",
+     "description": "Sa customer check-in system, updates sa phone ang kapalit ng mahabang pila: mas maayos ang pagdating, mas kaunti ang siksikan, at tuloy ang serbisyo."
+    },
+    "fr": {
+     "title": "Enregistrement des clients : le système qui fait avancer la file",
+     "description": "Un système d'enregistrement des clients remplace la file visible par un suivi sur téléphone : arrivées organisées, moins d'affluence, service fluide."
+    },
+    "es": {
+     "title": "Sistemas de check-in de clientes: filas que sí avanzan",
+     "description": "Los sistemas de check-in de clientes cambian la fila visible por avisos en el teléfono: llegadas en orden, menos aglomeración y un servicio ágil."
+    },
+    "pt": {
+     "title": "Sistema de check-in de clientes: como fazer a fila andar",
+     "description": "Sistemas de check-in de clientes trocam a fila visível por avisos no celular: chegadas organizadas, menos aglomeração e atendimento sempre fluindo."
+    },
+    "ru": {
+     "title": "Системы регистрации клиентов, с которыми очередь не стоит на месте",
+     "description": "Система регистрации клиентов заменяет живую очередь уведомлениями на телефоне: меньше толпы, больше порядка, а обслуживание идёт без остановок."
+    },
+    "ar": {
+     "title": "أنظمة تسجيل وصول العملاء: كيف تُبقي الطابور في حركة مستمرة؟",
+     "description": "أنظمة تسجيل وصول العملاء تُغني عن الطوابير الظاهرة بتحديثات على الهاتف، فتنظّم الوصول وتخفّف الازدحام وتُبقي الخدمة مستمرة كل يوم."
+    },
+    "hi": {
+     "title": "कस्टमर चेक-इन सिस्टम: कतार चलती रहे, भीड़ न लगे",
+     "description": "कस्टमर चेक-इन सिस्टम लंबी कतारों की जगह मोबाइल अपडेट देते हैं, ताकि टीम आने वालों को व्यवस्थित रखे, भीड़ घटे और सेवा रोज़ बिना रुके चले।"
+    },
+    "bn": {
+     "title": "কাস্টমার চেক-ইন সিস্টেম: ভিড় কমিয়ে লাইন সচল রাখার উপায়",
+     "description": "কাস্টমার চেক-ইন সিস্টেম লম্বা লাইনের বদলে মোবাইলে আপডেট দেয়। এতে গ্রাহক সামলানো সহজ হয়, ভিড় কমে, আর সেবা প্রতিদিন সচল থাকে।"
+    },
+    "id": {
+     "title": "Sistem Check-In Pelanggan agar Antrean Terus Bergerak",
+     "description": "Sistem check-in pelanggan mengganti antrean fisik dengan info di ponsel: kedatangan tertata, kerumunan berkurang, layanan tetap lancar tiap hari."
+    },
+    "th": {
+     "title": "ระบบเช็กอินลูกค้า ช่วยให้คิวเดินต่อเนื่อง หน้าร้านไม่แออัด",
+     "description": "ระบบเช็กอินลูกค้าเปลี่ยนแถวยาวหน้าร้านเป็นการแจ้งเตือนบนมือถือ ช่วยจัดลำดับลูกค้าที่มาถึง ลดความแออัด และให้บริการได้ต่อเนื่องทุกวัน"
     }
    }
   },
