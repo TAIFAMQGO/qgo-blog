@@ -23,7 +23,7 @@
      "description": "顾客签到系统用手机通知取代现场长队，帮商家理顺到店秩序、缓解拥挤，让每天的服务都顺畅运转。"
     },
     "ja": {
-     "title": "店舗のチェックインシステムとは？順番待ちを滞らせない受付の選び方と導入のコツ",
+     "title": "店舗のチェックインシステムとは？順番待ちを滞らせない選び方",
      "description": "来店受付をスマホで完結させるチェックインシステム。行列や混雑を減らし、受付から呼び出しまでを滞りなく進めるための選び方と運用のコツを解説します。"
     },
     "ko": {
@@ -36,7 +36,7 @@
     },
     "fr": {
      "title": "Enregistrement des clients : le système qui fait avancer la file",
-     "description": "Un système d'enregistrement des clients remplace la file visible par un suivi sur téléphone : arrivées organisées, moins d'affluence, service fluide."
+     "description": "Un système d’enregistrement des clients remplace la file visible par un suivi sur téléphone : arrivées organisées, moins d’affluence, service fluide."
     },
     "es": {
      "title": "Sistemas de check-in de clientes: filas que sí avanzan",
@@ -107,8 +107,8 @@
      "description": "Web check-in o native app? Ikumpara ang paggamit, bilis, gastos, at access ng customer para mapili ang tamang digital na pila para sa negosyo mo."
     },
     "fr": {
-     "title": "Enregistrement web ou appli native : que choisir pour votre file d'attente ?",
-     "description": "Enregistrement web ou appli native : comparez adoption, rapidité, coûts et accessibilité pour choisir la bonne file d'attente numérique."
+     "title": "Enregistrement web ou appli native pour votre file d’attente ?",
+     "description": "Enregistrement web ou appli native : comparez adoption, rapidité, coûts et accessibilité pour choisir la bonne file d’attente numérique."
     },
     "es": {
      "title": "Check-in web vs. apps nativas: ¿qué conviene para tu fila?",
@@ -171,7 +171,7 @@
      "description": "発券機などの専用機器を使わず順番待ちをスマホへ移し、店内の混雑を減らしてピーク時の案内をシンプルにする運用ガイドです。"
     },
     "ko": {
-     "title": "번호표 발급기 없이 운영하는 대기 관리 가이드: 붐비는 매장을 위한 실전 방법",
+     "title": "장비 없는 대기 줄 운영 가이드: 붐비는 매장 실전 노하우",
      "description": "별도 장비 없이 대기를 고객 휴대폰으로 옮겨 매장 혼잡을 줄이고, 피크 시간에도 직원이 대기를 손쉽게 관리하는 방법을 소개합니다."
     },
     "tl": {
@@ -179,11 +179,11 @@
      "description": "Ilipat ang pila sa phone ng customer, bawasan ang siksikan, at bigyan ang staff ng mas simpleng paraan para hawakan ang paghihintay tuwing peak hours."
     },
     "fr": {
-     "title": "File d'attente sans matériel : le guide pour les commerces très fréquentés",
-     "description": "Passez la file d'attente sur le téléphone de vos clients, désengorgez votre commerce et simplifiez la gestion de l'attente aux heures de pointe."
+     "title": "File d’attente sans matériel : guide pour commerces très fréquentés",
+     "description": "Passez la file d’attente sur le téléphone de vos clients, désengorgez votre commerce et simplifiez la gestion de l’attente aux heures de pointe."
     },
     "es": {
-     "title": "Fila sin hardware: guía para gestionar turnos en negocios con mucha demanda",
+     "title": "Filas sin hardware: guía práctica para negocios concurridos",
      "description": "Lleva la fila al teléfono de tus clientes, evita aglomeraciones y dale a tu personal una forma más simple de gestionar la espera en horas pico."
     },
     "pt": {
@@ -191,7 +191,7 @@
      "description": "Leve a fila para o celular dos clientes, acabe com a aglomeração e dê à equipe um jeito mais simples de gerenciar a espera nos horários de pico."
     },
     "ru": {
-     "title": "Электронная очередь без оборудования: руководство для загруженных магазинов",
+     "title": "Электронная очередь без оборудования: руководство для магазинов",
      "description": "Как перенести очередь в телефоны клиентов, убрать толпу в зале и дать персоналу простой способ управлять ожиданием в часы пик — без терминалов."
     },
     "ar": {
@@ -251,8 +251,8 @@
      "description": "Ang virtual queue at pisikal na pila ay may epekto sa paghihintay, staffing, at tiwala ng customer. Alamin kung alin ang bagay sa lugar mo."
     },
     "fr": {
-     "title": "File d'attente virtuelle ou physique : que choisir pour votre commerce ?",
-     "description": "File virtuelle ou physique : l'impact sur l'attente, le personnel et la confiance client, et comment choisir la bonne option pour votre commerce."
+     "title": "File d’attente virtuelle ou physique : que choisir en magasin ?",
+     "description": "File virtuelle ou physique : l’impact sur l’attente, le personnel et la confiance client, et comment choisir la bonne option pour votre commerce."
     },
     "es": {
      "title": "Filas virtuales vs. filas físicas: ¿cuál le conviene a tu negocio?",
@@ -315,7 +315,7 @@
      "description": "順番待ちの流れの見直し、スマホでの案内、スムーズな引き継ぎで、レジの待ち時間を短縮。お客様の流れを止めない店舗運営のコツを解説します。"
     },
     "ko": {
-     "title": "매장 계산대 대기 시간 줄이는 법: 바로 적용할 수 있는 개선 전략",
+     "title": "매장 계산대 대기 시간 줄이는 법: 실전 개선 전략",
      "description": "대기 흐름 정비, 휴대폰 알림, 빠른 업무 인계로 계산대 대기 시간을 줄이는 방법. 고객은 막힘없이, 직원은 업무에 집중하게 하세요."
     },
     "tl": {
@@ -323,8 +323,8 @@
      "description": "Alamin kung paano bawasan ang paghihintay sa checkout gamit ang mas maayos na pila, updates sa phone, at mabilis na pasahan ng gawain ng staff."
     },
     "fr": {
-     "title": "Réduire l'attente en caisse : le guide pour fluidifier votre magasin",
-     "description": "Réduisez l'attente en caisse grâce à une file mieux organisée, des alertes sur téléphone et des relais plus rapides entre vos équipes."
+     "title": "Réduire l’attente en caisse : le guide pour fluidifier votre magasin",
+     "description": "Réduisez l’attente en caisse grâce à une file mieux organisée, des alertes sur téléphone et des relais plus rapides entre vos équipes."
     },
     "es": {
      "title": "Cómo reducir el tiempo de espera en caja de tu tienda",
@@ -383,11 +383,11 @@
      "description": "无需取号机、不用下载App、不打印号码单，顾客用手机扫码即可排队并随时掌握进度。手把手教你搭建门店虚拟排队。"
     },
     "ja": {
-     "title": "ハードウェア不要で始めるバーチャル順番待ち｜店舗の行列をスマホで解消する方法",
+     "title": "機器不要のバーチャル順番待ち｜店舗の行列をスマホで解消する方法",
      "description": "発券機もアプリも整理券も不要。スマホ受付とわかりやすい待ち状況の案内で、店舗にバーチャルな順番待ちを導入する方法を解説します。"
     },
     "ko": {
-     "title": "하드웨어 없이 매장 원격 줄서기(가상 대기열) 도입하는 방법",
+     "title": "장비 없이 매장 원격 줄서기(가상 대기열) 도입하는 법",
      "description": "번호표 발급기·앱·종이 번호표 없이, 휴대폰 접수와 명확한 대기 안내로 매장에 원격 줄서기를 도입하는 방법을 알아봅니다."
     },
     "tl": {
@@ -467,8 +467,8 @@
      "description": "Tinutulungan ng queue software ang mga tindahan na palitan ang siksikang pila ng updates sa phone, mas maayos na daloy ng customer, at mas mababang gastos."
     },
     "fr": {
-     "title": "Logiciel de file d'attente : des files plus rapides et plus sereines",
-     "description": "Un logiciel de file d'attente remplace les files bondées par un suivi sur mobile, un flux clients plus clair et des coûts réduits, sans matériel."
+     "title": "Logiciel de file d’attente : des files plus rapides et plus sereines",
+     "description": "Un logiciel de file d’attente remplace les files bondées par un suivi sur mobile, un flux clients plus clair et des coûts réduits, sans matériel."
     },
     "es": {
      "title": "Software de filas: filas más rápidas y tranquilas",
@@ -539,8 +539,8 @@
      "description": "Sa mobile queue para sa bank branch, hindi siksikan ang lobby, may live update sa paghihintay ang customer, at madaling ma-manage ng staff ang walk-in."
     },
     "fr": {
-     "title": "File d'attente mobile en agence bancaire : fini les longues queues",
-     "description": "Une file d'attente mobile en agence bancaire désengorge le hall, informe les clients en temps réel et aide le personnel à gérer l'accueil sans matériel."
+     "title": "File d’attente mobile en agence bancaire : fini les longues queues",
+     "description": "Une file d’attente mobile en agence bancaire désengorge le hall, informe les clients en temps réel et aide le personnel à gérer l’accueil sans matériel."
     },
     "es": {
      "title": "Fila virtual para sucursales bancarias: adiós a las filas largas",
@@ -603,7 +603,7 @@
      "description": "バーチャルキューなら、お客様はスマホで順番待ちができ、スタッフも混雑を管理しやすく、店舗やクリニック、窓口がスムーズに回ります。"
     },
     "ko": {
-     "title": "가상 대기열 시스템: 대기 시간은 줄이고 매장 흐름은 개선하는 방법",
+     "title": "가상 대기열: 대기 시간은 줄이고 매장 흐름은 원활하게",
      "description": "가상 대기열로 고객은 휴대폰으로 기다리고, 직원은 수요를 관리하며, 매장·병원·창구 운영이 더 차분해집니다."
     },
     "tl": {
@@ -611,8 +611,8 @@
      "description": "Sa virtual queue, makapaghihintay ang customer gamit ang phone, mas madaling ma-manage ng staff ang dami ng tao, at mas kalmado ang tindahan at clinic."
     },
     "fr": {
-     "title": "File d'attente virtuelle : moins d'attente, un commerce plus fluide",
-     "description": "Une file d'attente virtuelle permet aux clients d'attendre depuis leur téléphone et aide le personnel à gérer l'affluence en commerce, cabinet ou guichet."
+     "title": "File d’attente virtuelle : moins d’attente, un commerce plus fluide",
+     "description": "Une file d’attente virtuelle permet aux clients d’attendre depuis leur téléphone et aide le personnel à gérer l’affluence en commerce, cabinet ou guichet."
     },
     "es": {
      "title": "Fila virtual: menos espera y un mejor flujo en tu negocio",
@@ -675,16 +675,16 @@
      "description": "発券機なしで導入できる順番待ち・予約・通知・受け取り管理ツールを比較。追加の機器やアプリなしで混雑を解消する方法を解説します。"
     },
     "ko": {
-     "title": "키오스크 없는 서비스 도구 추천: 붐비는 매장을 위한 비교 가이드",
+     "title": "키오스크 없는 서비스 도구 추천: 붐비는 매장을 위한 비교",
      "description": "하드웨어나 별도 앱 없이 도입하는 디지털 대기, 예약, 메시지, 픽업 관리 도구를 비교하고 매장에 맞는 선택법을 안내합니다."
     },
     "tl": {
-     "title": "Pinakamahusay na Service Tools na Walang Kiosk para sa Abalang Tindahan",
+     "title": "Pinakamahusay na Service Tools na Walang Kiosk para sa Tindahan",
      "description": "Ikumpara ang mga service tool na walang kiosk para sa digital na pila, appointment, messaging, at pickup nang walang dagdag na hardware o app."
     },
     "fr": {
-     "title": "Meilleurs outils sans borne pour gérer l'affluence en magasin",
-     "description": "Comparez les meilleurs outils sans borne : file d'attente digitale, rendez-vous, messages et retrait de commandes, sans matériel ni appli à installer."
+     "title": "Meilleurs outils sans borne pour gérer l’affluence en magasin",
+     "description": "Comparez les meilleurs outils sans borne : file d’attente digitale, rendez-vous, messages et retrait de commandes, sans matériel ni appli à installer."
     },
     "es": {
      "title": "Mejores herramientas sin kiosco para negocios con mucha fila",
@@ -695,7 +695,7 @@
      "description": "Compare as melhores ferramentas sem totem: fila digital, agendamentos, mensagens e retirada de pedidos, sem hardware extra nem outro app para o cliente."
     },
     "ru": {
-     "title": "Лучшие инструменты обслуживания без терминалов для загруженных заведений",
+     "title": "Лучшие инструменты обслуживания без терминалов для магазинов",
      "description": "Сравниваем инструменты без терминалов: электронная очередь, запись, уведомления и выдача заказов — без оборудования и лишних приложений."
     },
     "ar": {
@@ -756,7 +756,7 @@
     },
     "fr": {
      "title": "Enregistrement sur smartphone : à quoi ça sert en magasin ?",
-     "description": "Qu'est-ce que l'enregistrement sur smartphone ? Moins de files, des clients informés et un personnel soulagé, sans matériel supplémentaire."
+     "description": "Qu’est-ce que l’enregistrement sur smartphone ? Moins de files, des clients informés et un personnel soulagé, sans matériel supplémentaire."
     },
     "es": {
      "title": "¿Qué es el check-in por celular para negocios con mucha demanda?",
@@ -767,7 +767,7 @@
      "description": "O que é check-in pelo celular? Veja como ele reduz filas, mantém os clientes informados e ajuda a equipe, sem nenhum equipamento extra."
     },
     "ru": {
-     "title": "Что такое регистрация по смартфону и как она помогает загруженным магазинам",
+     "title": "Что такое регистрация по смартфону и чем она полезна магазинам",
      "description": "Что такое регистрация по смартфону? Как она сокращает очереди, информирует клиентов и разгружает персонал без лишнего оборудования."
     },
     "ar": {
@@ -827,15 +827,15 @@
      "description": "Case study sa siksikang lobby ng restaurant: paano binabawasan ng mobile queue ang bara sa pickup at abala sa staff, at nililinaw ang paghihintay."
     },
     "fr": {
-     "title": "Saturation de l'entrée d'un restaurant : résultats d'une étude de cas",
-     "description": "Étude de cas : comment une file d'attente sur téléphone désengorge l'entrée d'un restaurant, libère le personnel et rend l'attente visible."
+     "title": "Saturation de l’entrée d’un restaurant : résultats d’une étude de cas",
+     "description": "Étude de cas : comment une file d’attente sur téléphone désengorge l’entrée d’un restaurant, libère le personnel et rend l’attente visible."
     },
     "es": {
-     "title": "Congestión en la entrada de un restaurante: resultados de un caso de estudio",
+     "title": "Entrada de restaurante congestionada: resultados de un caso de estudio",
      "description": "Caso de estudio: cómo una fila en el teléfono despeja la entrada de un restaurante, reduce interrupciones al personal y hace visible la espera."
     },
     "pt": {
-     "title": "Congestionamento na entrada de restaurantes: resultados de um estudo de caso",
+     "title": "Entrada de restaurante lotada: resultados de um estudo de caso",
      "description": "Estudo de caso: como uma fila no celular desafoga a entrada de um restaurante, reduz interrupções da equipe e deixa a espera visível."
     },
     "ru": {
@@ -891,7 +891,7 @@
      "description": "順番待ちのROIは行列短縮だけではありません。スタッフの負担軽減、来店体験の向上、発券機コスト削減の効果を解説します。"
     },
     "ko": {
-     "title": "대기 관리 ROI: 디지털 대기 시스템이 가져오는 실제 효과",
+     "title": "대기 관리 ROI: 디지털 대기 시스템의 실제 효과",
      "description": "대기 관리 ROI는 짧은 줄 그 이상입니다. 디지털 대기로 직원 부담, 방문 경험, 번호표 발급기 비용이 어떻게 달라지는지 알아보세요."
     },
     "tl": {
@@ -899,8 +899,8 @@
      "description": "Higit pa sa maikling pila ang queue ROI. Alamin kung paano binabawasan ng digital na pila ang pagod ng staff at gastos, at pinapaganda ang pagbisita."
     },
     "fr": {
-     "title": "ROI de la file d'attente : ce que rapporte vraiment l'attente digitale",
-     "description": "Le ROI d'une file d'attente digitale va au-delà de l'attente réduite : moins de pression sur le personnel, de meilleures visites, moins de matériel."
+     "title": "ROI de la file d’attente : ce que rapporte vraiment l’attente digitale",
+     "description": "Le ROI d’une file d’attente digitale va au-delà de l’attente réduite : moins de pression sur le personnel, de meilleures visites, moins de matériel."
     },
     "es": {
      "title": "ROI de la fila virtual: lo que realmente te deja la espera digital",
@@ -959,7 +959,7 @@
      "description": "零售客流管理系统帮助门店减少排队长龙、用手机引导顾客，并让团队清楚掌握每家门店每天的服务需求。"
     },
     "ja": {
-     "title": "小売店の来店客管理ソフト｜レジ前の行列を減らしスムーズな順番待ちを実現",
+     "title": "小売店の来店客管理ソフト｜行列を減らしスムーズな順番待ちへ",
      "description": "小売店向けの来店客管理ソフトで、目に見える行列を減らし、スマホでお客様を案内し、店舗ごとの日々の需要を把握できます。"
     },
     "ko": {
@@ -967,11 +967,11 @@
      "description": "리테일 고객 흐름 관리 소프트웨어로 매장 대기 줄을 줄이고, 휴대폰으로 고객을 안내하며, 매장별 일일 서비스 수요를 파악할 수 있습니다."
     },
     "tl": {
-     "title": "Retail Traffic Software: Paano Panatilihing Gumagalaw ang Pila sa Tindahan",
+     "title": "Retail Traffic Software: Tuloy-tuloy ang Usad ng Pila sa Tindahan",
      "description": "Tinutulungan ng retail traffic software ang mga tindahan na bawasan ang pila, gabayan ang customer sa phone, at makita ang demand sa bawat branch."
     },
     "fr": {
-     "title": "Logiciel de gestion des flux en magasin : fluidifiez vos files d’attente",
+     "title": "Logiciel de gestion des flux en magasin : des files plus fluides",
      "description": "Un logiciel de gestion des flux aide les magasins à réduire les files visibles, guider les clients par téléphone et mieux suivre la demande."
     },
     "es": {
@@ -983,7 +983,7 @@
      "description": "Software de fluxo de clientes ajuda lojas a reduzir filas visíveis, orientar clientes pelo celular e enxergar melhor a demanda diária."
     },
     "ru": {
-     "title": "Программа для управления потоком покупателей в магазине: очереди без столпотворения",
+     "title": "Программа управления потоком покупателей: магазин без заторов",
      "description": "Программа для управления потоком покупателей сокращает видимые очереди, ведёт клиентов через телефон и показывает команде реальный спрос."
     },
     "ar": {
@@ -1039,15 +1039,15 @@
      "description": "환자는 휴대폰으로 접수하고 직원은 실시간으로 현황을 확인하는, 붐비는 대기실을 관리하는 병원 내원 접수 방법을 소개합니다."
     },
     "tl": {
-     "title": "Maayos na Pagdating ng Pasyente sa Clinic para Hindi Siksikan ang Waiting Area",
-     "description": "Sa mas maayos na arrival workflow, nagche-check in ang pasyente sa phone, live na nakikita ng staff ang pila, at hindi siksikan ang waiting area."
+     "title": "Pagdating ng Pasyente sa Clinic: Iwas-Siksikan sa Waiting Room",
+     "description": "Sa mas maayos na arrival workflow, nagche-check-in ang pasyente sa phone, live na nakikita ng staff ang pila, at hindi siksikan ang waiting area."
     },
     "fr": {
-     "title": "Accueil des patients en cabinet : un processus qui désengorge la salle d’attente",
+     "title": "Accueil des patients au cabinet : désengorgez la salle d’attente",
      "description": "Enregistrement sur mobile, vue en temps réel pour l’accueil : un meilleur processus d’arrivée garde la salle d’attente sous contrôle."
     },
     "es": {
-     "title": "Flujo de llegada de pacientes en tu clínica: salas de espera sin aglomeraciones",
+     "title": "Llegada de pacientes a la clínica: salas de espera despejadas",
      "description": "Un mejor flujo de llegada permite registrarse desde el celular, da al personal una vista en tiempo real y evita salas de espera llenas."
     },
     "pt": {
@@ -1055,7 +1055,7 @@
      "description": "Com um fluxo de chegada melhor, o paciente faz check-in pelo celular, a equipe acompanha tudo em tempo real e a sala de espera não lota."
     },
     "ru": {
-     "title": "Регистрация пациентов в клинике: как избежать переполненной зоны ожидания",
+     "title": "Регистрация пациентов в клинике без переполненной зоны ожидания",
      "description": "Удобная регистрация по прибытии: пациенты отмечаются с телефона, персонал видит очередь в реальном времени, а в холле нет толпы."
     },
     "ar": {
@@ -1115,8 +1115,8 @@
      "description": "Alamin kung paano bawasan ang umaalis sa pila gamit ang mobile waitlist, malinaw na update, at mabilis na handoff para manatili at handang bumili ang customer."
     },
     "fr": {
-     "title": "Réduire les abandons de file d'attente en magasin",
-     "description": "Réduisez les abandons de file d'attente en magasin grâce à une file virtuelle sur mobile, des mises à jour claires et une prise en charge plus rapide."
+     "title": "Réduire les abandons de file d’attente en magasin",
+     "description": "Réduisez les abandons de file d’attente en magasin grâce à une file virtuelle sur mobile, des mises à jour claires et une prise en charge plus rapide."
     },
     "es": {
      "title": "Cómo reducir el abandono de la fila en tu negocio",
@@ -1175,11 +1175,11 @@
      "description": "可安装的网页版排队取号系统，让顾客用手机加入排队、随时查看进度、在哪儿等都行，无需下载 App、取号机或号码单。"
     },
     "ja": {
-     "title": "インストールできるWebアプリで順番待ち｜混雑する店舗のためのスマホ受付",
+     "title": "インストールできるWebアプリで順番待ち｜混雑店舗のスマホ受付",
      "description": "インストール可能なWebアプリの順番待ちなら、お客様はスマホで受付し、順番を確認しながら好きな場所で待てます。発券機も整理券もダウンロードも不要です。"
     },
     "ko": {
-     "title": "설치형 웹 앱 대기 시스템: 붐비는 매장을 위한 모바일 번호표",
+     "title": "설치형 웹 앱 대기 시스템: 붐비는 매장의 모바일 번호표",
      "description": "설치형 웹 앱 대기 시스템으로 고객은 휴대폰으로 대기 등록 후 어디서든 기다립니다. 번호표 발급기, 종이 번호표, 앱 다운로드가 필요 없습니다."
     },
     "tl": {
@@ -1187,8 +1187,8 @@
      "description": "Sa installable web app queue, pumipila ang customer gamit ang phone, nakikita ang puwesto, at naghihintay kahit saan—walang kiosk, tiket, o download."
     },
     "fr": {
-     "title": "File d'attente en web app installable pour les lieux très fréquentés",
-     "description": "Avec une file d'attente en web app installable, vos clients rejoignent la file sur leur téléphone et attendent où ils veulent, sans borne ni ticket."
+     "title": "File d’attente en web app installable pour les lieux très fréquentés",
+     "description": "Avec une file d’attente en web app installable, vos clients rejoignent la file sur leur téléphone et attendent où ils veulent, sans borne ni ticket."
     },
     "es": {
      "title": "Fila virtual con web app instalable para lugares concurridos",
@@ -1259,8 +1259,8 @@
      "description": "Pinaiikli ng customer flow management ang pila, pinananatiling updated ang customer, at pinadadali ang abalang oras nang walang dagdag na hardware."
     },
     "fr": {
-     "title": "Gestion du flux clients : fluidifier la file d'attente",
-     "description": "La gestion du flux clients réduit l'attente, informe les clients et aide vos équipes à mieux gérer les pics d'affluence, sans matériel en plus."
+     "title": "Gestion du flux clients : fluidifier la file d’attente",
+     "description": "La gestion du flux clients réduit l’attente, informe les clients et aide vos équipes à mieux gérer les pics d’affluence, sans matériel en plus."
     },
     "es": {
      "title": "Gestión del flujo de clientes para que la fila avance",
@@ -1319,7 +1319,7 @@
      "description": "做好取货排队管理，让订单交付更顺畅，缓解柜台和路边取货拥堵，无需添置设备或下载 App，也能随时通知顾客进度。"
     },
     "ja": {
-     "title": "受け取り待ちの列を整理する方法｜注文の受け渡しをスムーズにする順番待ち管理",
+     "title": "受け取り待ちの列を整理する方法｜注文の受け渡しをスムーズに",
      "description": "受け取り待ちの列を上手に管理すれば、注文の受け渡しが滞らず、店頭や駐車場での混雑も解消。専用機器やアプリは不要です。"
     },
     "ko": {
@@ -1327,7 +1327,7 @@
      "description": "픽업 대기 줄을 잘 관리하면 주문 수령이 빨라지고 매장과 주차장 혼잡이 줄어듭니다. 별도 기기나 앱 없이 가능합니다."
     },
     "tl": {
-     "title": "Pickup Line Management: Paano Panatilihing Tuloy-tuloy ang Order Pickup",
+     "title": "Pickup Line Management: Paano Pabilisin ang Order Pickup",
      "description": "Tuloy-tuloy na orders, mas kaunting siksikan sa counter at curbside, at malinaw na updates sa customer—walang dagdag na hardware o app."
     },
     "fr": {
@@ -1348,7 +1348,7 @@
     },
     "ar": {
      "title": "إدارة طابور استلام الطلبات: كيف تُبقي الطلبات تتحرك بسلاسة",
-     "description": "إدارة طابور استلام الطلبات تُبقي الطلبات تتحرك، وتخفف الازدحام عند الكاونتر وموقف السيارات، وتمنح العملاء تحديثات واضحة دون أجهزة أو تطبيقات."
+     "description": "إدارة طابور استلام الطلبات تُبقي الطلبات تتحرك، وتخفف الازدحام عند المنضدة وموقف السيارات، وتمنح العملاء تحديثات واضحة دون أجهزة أو تطبيقات."
     },
     "hi": {
      "title": "पिकअप लाइन मैनेजमेंट: ऑर्डर बिना रुकावट आगे बढ़ते रहें",
@@ -1403,8 +1403,8 @@
      "description": "Alamin kung paano ayusin ang siksikang entrance ng tindahan gamit ang mobile na pila, malinaw na daanan, at real-time updates para kalmado ang customer."
     },
     "fr": {
-     "title": "Comment désengorger rapidement l'entrée d'un magasin bondé",
-     "description": "Désengorgez l'entrée de votre magasin grâce à la file d'attente sur téléphone, des parcours clairs et des mises à jour en temps réel."
+     "title": "Comment désengorger rapidement l’entrée d’un magasin bondé",
+     "description": "Désengorgez l’entrée de votre magasin grâce à la file d’attente sur téléphone, des parcours clairs et des mises à jour en temps réel."
     },
     "es": {
      "title": "Cómo organizar rápido la entrada de una tienda llena de gente",
@@ -1463,7 +1463,7 @@
      "description": "用手机排队取代纸质登记、取号机和门口长队之前，先看懂网页版排队系统该评估哪些要点。"
     },
     "ja": {
-     "title": "Webアプリ型の順番待ちシステムを比較・検討するポイント｜混雑する店舗向け",
+     "title": "Webアプリ型順番待ちシステムの比較ポイント｜混雑する店舗向け",
      "description": "紙の受付表や発券機、店先の行列をスマホ中心の受付に切り替える前に、確認すべきポイントを解説します。"
     },
     "ko": {
@@ -1475,8 +1475,8 @@
      "description": "Mga dapat suriin bago palitan ang papel na listahan, ticket machine, at siksikang pila ng waitlist na nasa phone ng customer."
     },
     "fr": {
-     "title": "Liste d'attente en web app : le guide pour les lieux très fréquentés",
-     "description": "Ce qu'il faut évaluer avant de remplacer listes papier, bornes et files bondées par une liste d'attente web app pensée pour le téléphone."
+     "title": "Liste d’attente en web app : le guide pour les lieux très fréquentés",
+     "description": "Ce qu’il faut évaluer avant de remplacer listes papier, bornes et files bondées par une liste d’attente web app pensée pour le téléphone."
     },
     "es": {
      "title": "Lista de espera web: cómo evaluarla para negocios con mucha afluencia",
@@ -1487,7 +1487,7 @@
      "description": "O que avaliar antes de trocar listas de papel, máquinas de senhas e filas lotadas por uma lista de espera web app pelo celular."
     },
     "ru": {
-     "title": "Обзор веб-приложения для электронной очереди: что важно для загруженных заведений",
+     "title": "Обзор веб-приложений для электронной очереди: что важно бизнесу",
      "description": "Что проверить, прежде чем заменить бумажные списки, терминалы и толпу у входа электронной очередью на телефоне клиента."
     },
     "ar": {
@@ -1495,11 +1495,11 @@
      "description": "ما الذي يجب تقييمه قبل استبدال القوائم الورقية وأجهزة التذاكر والطوابير المزدحمة بتجربة انتظار تعتمد على هاتف العميل."
     },
     "hi": {
-     "title": "वेब ऐप वेटलिस्ट रिव्यू: भीड़ वाली जगहों के लिए सही कतार सिस्टम कैसे चुनें",
+     "title": "वेब ऐप वेटलिस्ट रिव्यू: भीड़ वाली जगहों के लिए क्या चुनें",
      "description": "पेपर लिस्ट, कियोस्क और लंबी कतारों की जगह फ़ोन-आधारित वेटलिस्ट अपनाने से पहले किन बातों को परखें — व्यस्त टीमों के लिए वेब ऐप वेटलिस्ट रिव्यू।"
     },
     "bn": {
-     "title": "ওয়েব অ্যাপ ওয়েটলিস্ট রিভিউ: ভিড়ের জায়গার জন্য সঠিক সারি ব্যবস্থা বাছাই",
+     "title": "ওয়েব অ্যাপ ওয়েটলিস্ট রিভিউ: ভিড়ের জায়গার জন্য কোনটি ঠিক?",
      "description": "কাগজের তালিকা, কিয়স্ক আর লম্বা লাইনের বদলে ফোন-ভিত্তিক ওয়েটলিস্ট চালুর আগে কী যাচাই করবেন — ব্যস্ত টিমের জন্য ওয়েব অ্যাপ ওয়েটলিস্ট রিভিউ।"
     },
     "id": {
@@ -1547,8 +1547,8 @@
      "description": "Halimbawa kung paano mababawasan ang pila sa tindahan, mapapanatiling gumagalaw ang mga customer, at matutulungan ang staff tuwing peak hours."
     },
     "fr": {
-     "title": "Réduire les files d'attente en magasin : un exemple concret",
-     "description": "Un exemple concret pour réduire la file d'attente en magasin : moins d'attente visible, des clients qui circulent et un personnel mieux organisé."
+     "title": "Réduire les files d’attente en magasin : un exemple concret",
+     "description": "Un exemple concret pour réduire la file d’attente en magasin : moins d’attente visible, des clients qui circulent et un personnel mieux organisé."
     },
     "es": {
      "title": "Cómo reducir filas en tiendas: un ejemplo real que funciona",
@@ -1611,7 +1611,7 @@
      "description": "紙の整理券とデジタル順番待ちを、コスト・見える化・スタッフ負担・利用しやすさ・顧客体験の観点で比較します。"
     },
     "ko": {
-     "title": "종이 번호표 vs 디지털 대기 시스템: 우리 매장에 맞는 선택은?",
+     "title": "종이 번호표 vs 디지털 대기: 우리 매장에 맞는 선택은?",
      "description": "종이 번호표와 디지털 대기 시스템을 비용, 대기 현황 확인, 직원 업무, 접근성, 고객 경험 측면에서 비교합니다."
     },
     "tl": {
@@ -1619,8 +1619,8 @@
      "description": "Ikumpara ang papel na tiket at digital na pila para sa mataong lugar: gastos, visibility, trabaho ng staff, access, at karanasan ng customer."
     },
     "fr": {
-     "title": "Tickets papier ou file d'attente numérique : que choisir ?",
-     "description": "Tickets papier ou file d'attente numérique : comparez coût, visibilité, charge du personnel, accessibilité et expérience client au quotidien."
+     "title": "Tickets papier ou file d’attente numérique : que choisir ?",
+     "description": "Tickets papier ou file d’attente numérique : comparez coût, visibilité, charge du personnel, accessibilité et expérience client au quotidien."
     },
     "es": {
      "title": "Turnos en papel vs. fila virtual: ¿cuál conviene más?",
@@ -1679,11 +1679,11 @@
      "description": "这份服务产能规划指南帮你预测客流、科学排班、缩短排队，并用手机让顾客轻松掌握进度。"
     },
     "ja": {
-     "title": "サービスキャパシティ計画ガイド：混雑する店舗のための需要予測と人員配置",
+     "title": "サービスキャパシティ計画ガイド｜混雑店舗の需要予測と人員配置",
      "description": "需要予測、効率的な人員配置、行列の削減、スマホでの待ち時間案内まで。混雑する店舗のためのキャパシティ計画ガイドです。"
     },
     "ko": {
-     "title": "서비스 수용 능력 계획 가이드: 붐비는 매장을 위한 수요 예측과 인력 배치",
+     "title": "서비스 수용 능력 계획 가이드: 수요 예측과 인력 배치",
      "description": "수요 예측, 효율적인 인력 배치, 대기 줄 감소, 휴대폰 대기 안내까지 붐비는 매장을 위한 수용 능력 계획 가이드입니다."
     },
     "tl": {
@@ -1691,19 +1691,19 @@
      "description": "Alamin kung paano hulaan ang dami ng customer, ayusin ang schedule ng staff, paikliin ang pila, at i-update ang customer sa phone."
     },
     "fr": {
-     "title": "Planification de la capacité de service : le guide pour les équipes débordées",
-     "description": "Prévoyez la demande, organisez mieux le personnel, réduisez les files d'attente et informez vos clients sur leur téléphone grâce à ce guide."
+     "title": "Planifier la capacité de service : guide pour équipes débordées",
+     "description": "Prévoyez la demande, organisez mieux le personnel, réduisez les files d’attente et informez vos clients sur leur téléphone grâce à ce guide."
     },
     "es": {
-     "title": "Guía de planificación de la capacidad de servicio para equipos con alta demanda",
+     "title": "Planificación de la capacidad de servicio: guía para equipos ocupados",
      "description": "Con esta guía de capacidad de servicio podrás prever la demanda, organizar mejor al personal, reducir filas e informar a tus clientes en su teléfono."
     },
     "pt": {
-     "title": "Guia de planejamento da capacidade de atendimento para equipes com alta demanda",
+     "title": "Planejamento da capacidade de atendimento: guia para equipes ocupadas",
      "description": "Com este guia de planejamento de capacidade, você prevê a demanda, organiza melhor a equipe, reduz filas e informa os clientes pelo celular."
     },
     "ru": {
-     "title": "Планирование пропускной способности сервиса: руководство для загруженных команд",
+     "title": "Планирование пропускной способности сервиса: руководство",
      "description": "Как прогнозировать спрос, грамотно планировать смены персонала, сокращать очереди и держать клиентов в курсе через телефон."
     },
     "ar": {
@@ -1755,7 +1755,7 @@
      "description": "デジタル順番待ちの仕組みを解説。お客様の登録から通知までの流れを知り、行列を減らしてスムーズな接客を。"
     },
     "ko": {
-     "title": "디지털 대기 시스템은 어떻게 작동할까? 붐비는 매장을 위한 가이드",
+     "title": "디지털 대기 시스템, 붐비는 매장에서 어떻게 작동할까?",
      "description": "디지털 대기 시스템의 작동 방식을 알아봅니다. 고객 등록부터 알림까지 이해하고 줄을 줄여 서비스를 원활하게 운영하세요."
     },
     "tl": {
@@ -1763,8 +1763,8 @@
      "description": "Paano gumagana ang digital waitlist? Pumipila ang customer gamit ang phone, nakikita ang puwesto, at naaabisuhan—kaya umiikli ang pila at tuloy ang serbisyo."
     },
     "fr": {
-     "title": "Comment fonctionne une file d'attente virtuelle en magasin ?",
-     "description": "Comment fonctionne une file d'attente virtuelle ? Inscription, suivi de sa place, notification : réduisez l'attente et fluidifiez le service."
+     "title": "Comment fonctionne une file d’attente virtuelle en magasin ?",
+     "description": "Comment fonctionne une file d’attente virtuelle ? Inscription, suivi de sa place, notification : réduisez l’attente et fluidifiez le service."
     },
     "es": {
      "title": "¿Cómo funcionan las filas virtuales en negocios con mucha gente?",
@@ -1835,15 +1835,15 @@
      "description": "Ihambing ang mga waitlist tool para sa tindahan, clinic, restaurant, at service team, at pumili ng simpleng mobile na pila na tuloy-tuloy araw-araw."
     },
     "fr": {
-     "title": "Les 7 meilleurs outils de liste d’attente pour les commerces très fréquentés",
+     "title": "Les 7 meilleurs outils de liste d’attente pour lieux très fréquentés",
      "description": "Comparez les meilleurs outils de liste d’attente pour commerces, cliniques et restaurants, et choisissez un parcours mobile simple et fluide."
     },
     "es": {
-     "title": "Las 7 mejores herramientas de lista de espera para negocios concurridos",
+     "title": "Las 7 mejores herramientas de lista de espera para locales concurridos",
      "description": "Compara las mejores herramientas de lista de espera para tiendas, clínicas y restaurantes, y elige un flujo móvil simple que agilice la fila."
     },
     "pt": {
-     "title": "As 7 melhores ferramentas de lista de espera para negócios movimentados",
+     "title": "As 7 melhores ferramentas de lista de espera para locais movimentados",
      "description": "Compare as melhores ferramentas de lista de espera para lojas, clínicas e restaurantes e escolha um fluxo pelo celular que agiliza a fila."
     },
     "ru": {
@@ -1935,7 +1935,7 @@
      "description": "এমন মোবাইল অপেক্ষার অভিজ্ঞতা তৈরি করুন যা দৃশ্যমান লাইন কমায়, গ্রাহককে আপডেট রাখে এবং কিয়স্ক ছাড়াই কর্মীদের সেবার জন্য বেশি সময় দেয়।"
     },
     "id": {
-     "title": "Cara Membuat Antrean Online di Ponsel untuk Pengalaman Menunggu yang Lebih Baik",
+     "title": "Cara Membuat Antrean Online di Ponsel agar Menunggu Lebih Nyaman",
      "description": "Cara membuat pengalaman menunggu di ponsel yang mengurangi antrean, memberi kabar ke pelanggan, dan memberi staf lebih banyak waktu melayani tanpa kios."
     },
     "th": {
@@ -1979,8 +1979,8 @@
      "description": "Pinapalitan ng waiting room software ang siksikang pila ng updates sa phone, mas malinaw na oras ng paghihintay, at mas magaan na trabaho ng staff."
     },
     "fr": {
-     "title": "Logiciel de file d'attente : réduire le stress de l'attente",
-     "description": "Un logiciel de file d'attente remplace les files bondées par un suivi sur téléphone, une attente plus claire et moins de coordination pour le personnel."
+     "title": "Logiciel de file d’attente : réduire le stress de l’attente",
+     "description": "Un logiciel de file d’attente remplace les files bondées par un suivi sur téléphone, une attente plus claire et moins de coordination pour le personnel."
     },
     "es": {
      "title": "Software de sala de espera que reduce el estrés de la fila",
@@ -2043,7 +2043,7 @@
      "description": "混雑する店舗での受付端末とスマホ受付を比較。費用、使いやすさ、スタッフ負担、お客様の流れの違いを解説します。"
     },
     "ko": {
-     "title": "키오스크 vs 휴대폰 접수: 우리 매장에 맞는 대기 방식은?",
+     "title": "키오스크 vs 휴대폰 접수: 우리 매장에 맞는 방식은?",
      "description": "혼잡한 매장의 키오스크와 휴대폰 접수를 비교합니다. 비용, 접근성, 직원 업무, 고객 흐름의 차이를 확인하세요."
     },
     "tl": {
@@ -2052,7 +2052,7 @@
     },
     "fr": {
      "title": "Borne ou enregistrement sur smartphone : que choisir ?",
-     "description": "Borne ou smartphone pour l'enregistrement en point de vente ? Coût, accessibilité, personnel et flux clients : comparez avant de choisir."
+     "description": "Borne ou smartphone pour l’enregistrement en point de vente ? Coût, accessibilité, personnel et flux clients : comparez avant de choisir."
     },
     "es": {
      "title": "Kiosco o check-in con el teléfono: ¿cuál te conviene?",
@@ -2115,11 +2115,11 @@
      "description": "店舗やクリニックなどの混雑を緩和する方法を紹介。分かりやすい動線、スマホでの順番待ち、スムーズな受け渡しで来店体験を改善します。"
     },
     "ko": {
-     "title": "붐비는 매장의 혼잡 완화 방법: 대기 줄을 줄이는 핵심 전략",
+     "title": "매장 혼잡 완화 방법: 붐비는 공간의 긴 줄을 줄이는 전략",
      "description": "매장, 병원, 서비스 공간의 혼잡을 완화하는 방법을 알아보세요. 명확한 동선, 휴대폰 대기, 빠른 전달로 방문 경험을 개선합니다."
     },
     "tl": {
-     "title": "Mga Pinakamabisang Paraan para Mabawasan ang Siksikan at Mahabang Pila sa Abalang Lugar",
+     "title": "Pinakamabisang Paraan para Mabawasan ang Siksikan sa Abalang Lugar",
      "description": "Mga paraan para mabawasan ang siksikan sa tindahan, clinic, at service area: malinaw na daloy, paghihintay sa phone, at mabilis na abutan."
     },
     "fr": {
@@ -2127,7 +2127,7 @@
      "description": "Les meilleures façons de désengorger commerces, cabinets et guichets : parcours clair, attente sur mobile et remise plus rapide, à chaque visite."
     },
     "es": {
-     "title": "Las mejores formas de reducir las aglomeraciones en lugares concurridos",
+     "title": "Cómo reducir las aglomeraciones en lugares concurridos",
      "description": "Descubre cómo reducir aglomeraciones en tiendas, clínicas y negocios con un flujo claro, espera desde el teléfono y entregas más rápidas."
     },
     "pt": {
@@ -2135,7 +2135,7 @@
      "description": "Veja como reduzir aglomerações em lojas, clínicas e balcões de atendimento com fluxo claro, espera pelo celular e entregas mais rápidas."
     },
     "ru": {
-     "title": "Как разгрузить поток посетителей: лучшие способы избежать толпы и очередей",
+     "title": "Как разгрузить поток посетителей: лучшие способы избежать толпы",
      "description": "Лучшие способы разгрузить поток посетителей в магазинах, клиниках и сервисах: понятный маршрут, электронная очередь и быстрая выдача."
     },
     "ar": {
@@ -2187,16 +2187,16 @@
      "description": "モバイル順番待ち、わかりやすい待ち時間の案内、的確な人員配置で、発券機・整理券・アプリなしに飛び込み客の混雑を解消する方法を解説します。"
     },
     "ko": {
-     "title": "워크인 고객 수요 관리: 긴 대기 줄 없이 매장 혼잡을 줄이는 방법",
+     "title": "워크인 고객 관리: 긴 대기 줄 없이 혼잡을 줄이는 방법",
      "description": "모바일 대기, 명확한 대기 시간 안내, 효율적인 인력 배치로 번호표 발급기나 앱 설치 없이 워크인 수요를 관리하는 방법."
     },
     "tl": {
-     "title": "Paano I-manage ang Dagsa ng Walk-in Customers Nang Walang Mahabang Pila",
+     "title": "Paano I-manage ang Dagsa ng Walk-in Nang Walang Mahabang Pila",
      "description": "Alamin kung paano i-manage ang walk-in customers gamit ang mobile queue, malinaw na wait updates, at mas matalinong staffing—walang kiosk, tiket, o app."
     },
     "fr": {
-     "title": "Gérer l'affluence des clients sans rendez-vous, sans longues files d'attente",
-     "description": "Gérez l'affluence sans rendez-vous avec une file d'attente sur mobile, une attente claire et un personnel mieux réparti, sans borne ni ticket."
+     "title": "Clients sans rendez-vous : gérer l’affluence sans longues files",
+     "description": "Gérez l’affluence sans rendez-vous avec une file d’attente sur mobile, une attente claire et un personnel mieux réparti, sans borne ni ticket."
     },
     "es": {
      "title": "Cómo gestionar la demanda de clientes sin cita sin filas largas",
@@ -2207,7 +2207,7 @@
      "description": "Saiba gerenciar a demanda sem agendamento com fila pelo celular, espera clara e equipe bem distribuída, sem totem, senha de papel ou app."
     },
     "ru": {
-     "title": "Как управлять потоком клиентов без записи и не допускать длинных очередей",
+     "title": "Как принимать клиентов без записи и без длинных очередей",
      "description": "Как управлять потоком клиентов без записи: электронная очередь, понятное время ожидания и умное распределение персонала — без терминалов и приложений."
     },
     "ar": {
@@ -2267,8 +2267,8 @@
      "description": "Sa gabay na ito sa pagpaplano ng pagdating ng customer, bawasan ang siksikan, linawin ang inaasahan, at panatilihing tuloy-tuloy ang serbisyo."
     },
     "fr": {
-     "title": "Planifier l'arrivée des clients : guide pour les commerces très fréquentés",
-     "description": "Planifiez l'arrivée de vos clients pour éviter l'affluence, fixer des attentes claires et garder un service fluide toute la journée."
+     "title": "Planifier l’arrivée des clients : guide pour lieux très fréquentés",
+     "description": "Planifiez l’arrivée de vos clients pour éviter l’affluence, fixer des attentes claires et garder un service fluide toute la journée."
     },
     "es": {
      "title": "Guía para planificar la llegada de clientes en negocios concurridos",
@@ -2287,11 +2287,11 @@
      "description": "استخدم دليل تخطيط وصول العملاء هذا لتقليل الازدحام ووضع توقعات واضحة والحفاظ على سير الخدمة بسلاسة طوال اليوم."
     },
     "hi": {
-     "title": "ग्राहक आगमन योजना गाइड: व्यस्त दुकानों और काउंटरों पर भीड़ कैसे संभालें",
+     "title": "ग्राहक आगमन योजना गाइड: व्यस्त जगहों पर भीड़ कैसे संभालें",
      "description": "इस ग्राहक आगमन योजना गाइड से भीड़ घटाएँ, साफ़ उम्मीदें तय करें और पूरे दिन हर ग्राहक के लिए सर्विस को सुचारु रखें।"
     },
     "bn": {
-     "title": "গ্রাহক আগমন পরিকল্পনা গাইড: ব্যস্ত দোকান ও কাউন্টারে ভিড় সামলানোর উপায়",
+     "title": "গ্রাহক আগমন পরিকল্পনা গাইড: ব্যস্ত জায়গায় ভিড় সামলানোর উপায়",
      "description": "এই গ্রাহক আগমন পরিকল্পনা গাইড দিয়ে ভিড় কমান, স্পষ্ট প্রত্যাশা দিন এবং সারাদিন প্রত্যেক গ্রাহকের সার্ভিস নির্বিঘ্ন রাখুন।"
     },
     "id": {
@@ -2331,7 +2331,7 @@
      "description": "順番待ちシステムなら、お客様はスマホで待つだけ。目に見える行列を減らし、スタッフは流れを管理して、毎日の接客をスムーズに保てます。"
     },
     "ko": {
-     "title": "줄이 멈추지 않는 대기 관리 시스템, 웨이팅 시스템 도입 가이드",
+     "title": "웨이팅 시스템 도입 가이드: 줄이 멈추지 않는 대기 관리",
      "description": "대기 관리 시스템으로 고객은 휴대폰으로 기다리고, 직원은 흐름을 관리해 눈에 보이는 줄을 줄이고 매일 매장 운영을 원활하게 유지합니다."
     },
     "tl": {
@@ -2339,8 +2339,8 @@
      "description": "Sa waitlist software, naghihintay ang customer gamit ang phone habang hawak ng staff ang daloy, nababawasan ang pila, at tuloy-tuloy ang serbisyo."
     },
     "fr": {
-     "title": "Logiciel de liste d'attente : fluidifiez vos files d'attente",
-     "description": "Avec un logiciel de liste d'attente, vos clients patientent depuis leur téléphone pendant que votre équipe gère le flux et réduit les files visibles."
+     "title": "Logiciel de liste d’attente : fluidifiez vos files d’attente",
+     "description": "Avec un logiciel de liste d’attente, vos clients patientent depuis leur téléphone pendant que votre équipe gère le flux et réduit les files visibles."
     },
     "es": {
      "title": "Software de lista de espera que mantiene las filas en movimiento",
@@ -2351,7 +2351,7 @@
      "description": "Com um sistema de lista de espera, seus clientes aguardam pelo celular enquanto sua equipe gerencia o fluxo e reduz as filas visíveis."
     },
     "ru": {
-     "title": "Электронная очередь ожидания: программа, которая не даёт очереди стоять на месте",
+     "title": "Программа для листа ожидания, с которой очередь не стоит на месте",
      "description": "Программа для листа ожидания позволяет клиентам ждать со своего телефона, а персоналу — управлять потоком и убрать очереди у стойки."
     },
     "ar": {
@@ -2411,7 +2411,7 @@
      "description": "Binabawasan ng smart store operations ang mahahabang pila, malinaw na ina-update ang customer, at tinutulungan ang staff nang walang bagong hardware."
     },
     "fr": {
-     "title": "Optimiser la gestion du magasin pour réduire l'attente",
+     "title": "Optimiser la gestion du magasin pour réduire l’attente",
      "description": "Moins de files visibles, des clients informés de leur attente et un personnel plus efficace, sans nouveau matériel : la gestion intelligente du magasin."
     },
     "es": {
@@ -2475,19 +2475,19 @@
      "description": "店舗の混雑対策ガイド。現場に機器を増やさずに行列を減らし、お客様の流れを整え、待ち時間をわかりやすくする方法を解説します。"
     },
     "ko": {
-     "title": "매장 혼잡 관리 가이드: 대기 줄을 줄이고 고객 흐름을 정리하는 방법",
+     "title": "매장 혼잡 관리 가이드: 고객 흐름을 정리하는 방법",
      "description": "현장에 장비를 늘리지 않고 대기 줄을 줄이고 고객 흐름을 안내하며 대기 시간을 명확히 하는 매장 혼잡 관리 가이드입니다."
     },
     "tl": {
-     "title": "Gabay sa Pag-manage ng Daloy ng Customer sa Tindahan para sa Abalang Team",
+     "title": "Gabay sa Pag-manage ng Daloy ng Customer sa Abalang Tindahan",
      "description": "Gabay para sa abalang team: bawasan ang pila, ayusin ang daloy ng customer, at gawing malinaw ang paghihintay nang walang dagdag na hardware."
     },
     "fr": {
-     "title": "Gestion des flux clients en magasin : le guide pour les équipes débordées",
-     "description": "Ce guide de gestion des flux en magasin aide les équipes à réduire les files d'attente, orienter les clients et clarifier l'attente sans matériel en plus."
+     "title": "Gestion des flux clients en magasin : guide pour équipes débordées",
+     "description": "Ce guide de gestion des flux en magasin aide les équipes à réduire les files d’attente, orienter les clients et clarifier l’attente sans matériel en plus."
     },
     "es": {
-     "title": "Guía para gestionar el flujo de clientes en tu tienda: equipos con mucho trabajo",
+     "title": "Gestión del flujo de clientes en tu tienda: guía para equipos ocupados",
      "description": "Esta guía de gestión del flujo de clientes ayuda a tu equipo a reducir filas, orientar a los clientes y aclarar la espera sin sumar equipos en el local."
     },
     "pt": {
@@ -2495,7 +2495,7 @@
      "description": "Este guia de gestão do fluxo de clientes na loja ajuda equipes a reduzir filas, orientar clientes e deixar a espera clara sem mais equipamentos no local."
     },
     "ru": {
-     "title": "Управление потоком клиентов в магазине: руководство для загруженных команд",
+     "title": "Управление потоком клиентов в магазине: практическое руководство",
      "description": "Как сократить очереди, направлять поток клиентов и сделать ожидание понятным — без дополнительного оборудования в зале."
     },
     "ar": {
@@ -2543,7 +2543,7 @@
      "description": "打造多语言顾客体验，让每位顾客用手机看清排队进度，减轻工作人员负担，让门店运转更顺畅。"
     },
     "ja": {
-     "title": "多言語対応で順番待ちをスムーズに｜外国人のお客様にも伝わる顧客体験",
+     "title": "多言語対応で順番待ちをスムーズに｜外国人のお客様にも伝わる接客",
      "description": "多言語の順番待ち案内とスマホ通知で、外国人のお客様にも待ち状況が伝わり、スタッフの負担と混雑を減らせます。"
     },
     "ko": {
@@ -2555,8 +2555,8 @@
      "description": "Bumuo ng multilingual customer experience na may malinaw na queue update para sa bawat customer, mas kaunting abala sa staff, at tuloy-tuloy na pila."
     },
     "fr": {
-     "title": "Expérience client multilingue : des files d'attente plus fluides",
-     "description": "Offrez une expérience client multilingue : infos claires sur la file d'attente, moins de friction pour le personnel et un flux fluide."
+     "title": "Expérience client multilingue : des files d’attente plus fluides",
+     "description": "Offrez une expérience client multilingue : infos claires sur la file d’attente, moins de friction pour le personnel et un flux fluide."
     },
     "es": {
      "title": "Experiencia del cliente multilingüe que mantiene la fila en movimiento",
@@ -2628,14 +2628,14 @@
     },
     "fr": {
      "title": "Rendez-vous ou sans rendez-vous : quel modèle choisir ?",
-     "description": "Rendez-vous ou sans rendez-vous : impact sur le personnel, l'attente et les clients. Quand choisir chaque modèle et comment une file virtuelle aide."
+     "description": "Rendez-vous ou sans rendez-vous : impact sur le personnel, l’attente et les clients. Quand choisir chaque modèle et comment une file virtuelle aide."
     },
     "es": {
      "title": "Citas vs. clientes sin cita: ¿qué modelo funciona mejor?",
      "description": "Citas o clientes sin cita: cómo afectan al personal, la espera y la elección del cliente, cuándo conviene cada modelo y cómo ayuda una fila digital."
     },
     "pt": {
-     "title": "Agendamento ou atendimento por ordem de chegada: o que funciona melhor?",
+     "title": "Agendamento ou ordem de chegada: o que funciona melhor?",
      "description": "Agendamento ou ordem de chegada: veja o impacto na equipe, na espera e no cliente, quando usar cada modelo e como uma fila digital ajuda."
     },
     "ru": {
@@ -2907,7 +2907,7 @@
      "description": "イベントの順番待ち管理システムで混雑を減らし、来場者に状況を伝え、スタッフの受付対応を効率化します。"
     },
     "ko": {
-     "title": "이벤트 대기 관리 시스템: 줄을 멈추지 않고 원활하게 운영하는 법",
+     "title": "이벤트 대기 관리 시스템: 줄을 원활하게 운영하는 법",
      "description": "이벤트 대기 관리 시스템으로 혼잡을 줄이고, 고객에게 대기 현황을 알리며, 직원이 더 빠르게 방문객을 응대할 수 있습니다."
     },
     "tl": {
@@ -2915,8 +2915,8 @@
      "description": "Tinutulungan ng event queue management software ang mga venue na bawasan ang siksikan, i-update ang mga bisita, at pabilisin ang trabaho ng staff."
     },
     "fr": {
-     "title": "Logiciel de gestion de file d'attente pour événements : fluidifiez l'accueil",
-     "description": "Un logiciel de gestion de file d'attente pour événements réduit l'affluence, informe les visiteurs et aide le personnel à gérer chaque arrivée."
+     "title": "Logiciel de file d’attente pour événements : fluidifiez l’accueil",
+     "description": "Un logiciel de gestion de file d’attente pour événements réduit l’affluence, informe les visiteurs et aide le personnel à gérer chaque arrivée."
     },
     "es": {
      "title": "Software de gestión de filas para eventos que mantiene el flujo",
@@ -2987,8 +2987,8 @@
      "description": "Sa tamang appointment overflow management, updated ang customer, nakatutok ang staff, at maayos ang waiting area—walang dagdag na hardware o app download."
     },
     "fr": {
-     "title": "Gestion du débordement des rendez-vous : fluidifier la file d'attente",
-     "description": "Gérez le débordement des rendez-vous : clients informés, personnel concentré et salle d'attente sous contrôle, sans matériel ni application."
+     "title": "Gestion du débordement des rendez-vous : fluidifier la file d’attente",
+     "description": "Gérez le débordement des rendez-vous : clients informés, personnel concentré et salle d’attente sous contrôle, sans matériel ni application."
     },
     "es": {
      "title": "Gestión del exceso de citas para que la fila siga avanzando",
@@ -2999,7 +2999,7 @@
      "description": "Gestão do excesso de agendamentos: clientes informados, equipe focada e sala de espera sob controle, sem hardware extra nem baixar aplicativo."
     },
     "ru": {
-     "title": "Управление перегрузкой записи: как избежать очередей при наплыве клиентов",
+     "title": "Запись переполнена: как избежать очередей при наплыве клиентов",
      "description": "Как справляться с перегрузкой записи: клиенты в курсе, персонал сосредоточен, зона ожидания не переполнена — без лишнего оборудования и приложений."
     },
     "ar": {
@@ -3015,7 +3015,7 @@
      "description": "অ্যাপয়েন্টমেন্ট ওভারফ্লো ম্যানেজমেন্টে গ্রাহক আপডেট পান, কর্মীরা কাজে মন দেন, আর ওয়েটিং এরিয়ার ভিড় সামলানো যায় — বাড়তি হার্ডওয়্যার বা অ্যাপ ছাড়াই।"
     },
     "id": {
-     "title": "Cara Mengelola Antrean Janji Temu yang Membludak agar Layanan Tetap Lancar",
+     "title": "Cara Mengelola Janji Temu yang Membludak agar Antrean Lancar",
      "description": "Kelola janji temu yang membludak: pelanggan tetap terinformasi, staf fokus, ruang tunggu tak sesak — tanpa perangkat tambahan atau unduh aplikasi."
     },
     "th": {
@@ -3051,16 +3051,16 @@
      "description": "美容室のバーチャル待合室で、お客様に待ち状況を伝え、受付の混雑を解消し、スタイリストが施術に集中できる環境を整えましょう。"
     },
     "ko": {
-     "title": "미용실 원격 줄서기, 가상 대기실로 더 나은 방문 경험 만들기",
+     "title": "미용실 가상 대기실: 더 편안한 방문 경험 만들기",
      "description": "미용실 가상 대기실로 고객에게 대기 상황을 알리고 붐비는 대기 공간을 정리해 디자이너가 시술에 집중하도록 도우세요."
     },
     "tl": {
-     "title": "Virtual Waiting Room para sa Salon: Mas Maginhawang Pagbisita, Walang Siksikan",
+     "title": "Virtual Waiting Room para sa Salon: Mas Maginhawang Pagbisita",
      "description": "Mag-set up ng virtual waiting room sa salon na nag-a-update sa customer, lumuluwag sa lobby, at nagbibigay sa stylist ng oras para sa bawat appointment."
     },
     "fr": {
-     "title": "Salle d'attente virtuelle pour salon de coiffure : des visites plus sereines",
-     "description": "Mettez en place une salle d'attente virtuelle qui informe vos clients, désengorge l'accueil et laisse vos coiffeurs se concentrer sur chaque rendez-vous."
+     "title": "Salle d’attente virtuelle pour salon de coiffure : un meilleur accueil",
+     "description": "Mettez en place une salle d’attente virtuelle qui informe vos clients, désengorge l’accueil et laisse vos coiffeurs se concentrer sur chaque rendez-vous."
     },
     "es": {
      "title": "Sala de espera virtual para salones de belleza: mejores visitas",
@@ -3131,7 +3131,7 @@
      "description": "Binabawasan ng wait time notifications ang siksikang pila at abala sa staff, at tinutulungan ang customer na bumalik sakto sa kanilang turn."
     },
     "fr": {
-     "title": "Notifications de temps d’attente : comment informer vos clients efficacement",
+     "title": "Notifications de temps d’attente : bien informer vos clients",
      "description": "Les notifications de temps d’attente désengorgent la file, limitent les interruptions du personnel et font revenir les clients au bon moment."
     },
     "es": {
@@ -3151,7 +3151,7 @@
      "description": "إشعارات وقت الانتظار تخفف ازدحام الطوابير وتقلل مقاطعة الموظفين وتساعد العملاء على العودة في الوقت المناسب لخدمتهم."
     },
     "hi": {
-     "title": "ग्राहकों को इंतज़ार के समय की सूचना: कतार में भीड़ घटाने के असरदार तरीके",
+     "title": "ग्राहकों को इंतज़ार के समय की सूचना देने के असरदार तरीके",
      "description": "इंतज़ार के समय की सूचनाएँ कतार की भीड़ और स्टाफ़ से बार-बार के सवाल घटाती हैं, और ग्राहकों को अपनी बारी पर सही समय पर लौटने में मदद करती हैं।"
     },
     "bn": {
@@ -3203,7 +3203,7 @@
      "description": "Binabawasan ng queue management sa service desk ang mahahabang pila, pinananatiling updated ang customer, at pinadadali ang pag-handle sa peak hours."
     },
     "fr": {
-     "title": "Gestion de file d’attente pour les comptoirs d’accueil : ce qui fonctionne",
+     "title": "Gérer la file d’attente au comptoir d’accueil : ce qui fonctionne",
      "description": "Une gestion de file d’attente au comptoir réduit les files visibles, informe les clients et aide vos équipes à absorber les pics d’affluence."
     },
     "es": {
@@ -3275,8 +3275,8 @@
      "description": "Sa mobile waitlist, lumuluwag ang entrance ng restaurant, malinaw ang update sa customer, at mas madali sa host ang pag-aasikaso ng mesa araw-araw."
     },
     "fr": {
-     "title": "Liste d'attente mobile pour restaurant : fluidifiez l'accueil",
-     "description": "Une liste d'attente mobile pour restaurant désengorge l'entrée, informe clairement les clients et aide l'accueil à gérer les tables plus sereinement."
+     "title": "Liste d’attente mobile pour restaurant : fluidifiez l’accueil",
+     "description": "Une liste d’attente mobile pour restaurant désengorge l’entrée, informe clairement les clients et aide l’accueil à gérer les tables plus sereinement."
     },
     "es": {
      "title": "Lista de espera móvil para restaurantes que agiliza tu servicio",
@@ -3347,7 +3347,7 @@
      "description": "Pinapalitan ng walk-in management software ang siksikang pila ng malinaw na updates sa phone, mas mabilis na serbisyo, at mas magaan na trabaho ng staff."
     },
     "fr": {
-     "title": "Logiciel de gestion des clients sans rendez-vous : finies les files d'attente",
+     "title": "Logiciel de gestion des clients sans rendez-vous : moins d’attente",
      "description": "Un logiciel de gestion des clients sans rendez-vous remplace les files bondées par des mises à jour sur mobile, un service plus rapide et moins de travail."
     },
     "es": {
@@ -3419,8 +3419,8 @@
      "description": "Sa digital queue para sa clinic, updated ang pasyente, hindi siksikan ang waiting room, at mas madali para sa staff ang pag-handle ng dating at delay."
     },
     "fr": {
-     "title": "File d'attente digitale pour cabinets médicaux : moins d'attente",
-     "description": "Une file d'attente digitale informe les patients, désengorge la salle d'attente et aide le personnel à gérer arrivées et retards plus simplement."
+     "title": "File d’attente digitale pour cabinets médicaux : moins d’attente",
+     "description": "Une file d’attente digitale informe les patients, désengorge la salle d’attente et aide le personnel à gérer arrivées et retards plus simplement."
     },
     "es": {
      "title": "Fila digital para clínicas: menos espera para tus pacientes",
@@ -3503,7 +3503,7 @@
      "description": "A gestão de filas no varejo reduz filas visíveis, informa o cliente sobre a espera e ajuda a equipe da loja a atender mais pessoas."
     },
     "ru": {
-     "title": "Управление очередью в магазине: как сделать так, чтобы очередь двигалась",
+     "title": "Управление очередью в магазине: как ускорить её движение",
      "description": "Электронная очередь в магазине убирает толпу у кассы, сообщает покупателям понятный статус ожидания и помогает персоналу обслуживать больше клиентов."
     },
     "ar": {
@@ -3563,8 +3563,8 @@
      "description": "Alamin kung paano binabawasan ng QR code queue system ang mahahabang pila, inaabisuhan ang customer sa phone, at pinapadali ang trabaho ng staff."
     },
     "fr": {
-     "title": "File d'attente par QR code : des visites en magasin plus fluides",
-     "description": "La file d'attente par QR code réduit les files visibles, informe vos clients sur leur téléphone et allège le travail du personnel aux heures de pointe."
+     "title": "File d’attente par QR code : des visites en magasin plus fluides",
+     "description": "La file d’attente par QR code réduit les files visibles, informe vos clients sur leur téléphone et allège le travail du personnel aux heures de pointe."
     },
     "es": {
      "title": "Sistema de turnos con código QR para visitas más ágiles",
@@ -3647,7 +3647,7 @@
      "description": "Um software para substituir a máquina de senhas troca papel, manutenção de totens e filas visíveis por avisos simples de espera no celular."
     },
     "ru": {
-     "title": "Программа вместо терминала для талонов: электронная очередь для вашего бизнеса",
+     "title": "Электронная очередь вместо терминала для талонов: что выбрать",
      "description": "Программа вместо терминала для талонов заменяет бумажные талоны, обслуживание киосков и живые очереди простыми уведомлениями на телефоне."
     },
     "ar": {
@@ -3779,7 +3779,7 @@
      "description": "Bawasan ang mahahabang pila at panatilihing updated ang customer gamit ang digital queue management software, nang mas kaunting hardware."
     },
     "fr": {
-     "title": "Logiciel de gestion de file d’attente : une solution adaptée au terrain",
+     "title": "Logiciel de gestion de file d’attente adapté au terrain",
      "description": "Un logiciel de gestion de file d’attente réduit les files visibles, informe vos clients et fluidifie l’accueil, avec moins de matériel au quotidien."
     },
     "es": {
@@ -3803,7 +3803,7 @@
      "description": "डिजिटल कतार प्रबंधन सॉफ़्टवेयर लंबी कतारें घटाता है, ग्राहकों को अपडेट रखता है और कम हार्डवेयर में व्यस्त समय संभालने में मदद करता है।"
     },
     "bn": {
-     "title": "ডিজিটাল কিউ ম্যানেজমেন্ট সফটওয়্যার: বাস্তব ব্যবসার জন্য সহজ সারি ব্যবস্থাপনা",
+     "title": "ডিজিটাল কিউ ম্যানেজমেন্ট সফটওয়্যার: বাস্তব ব্যবসার জন্য সহজ সমাধান",
      "description": "ডিজিটাল কিউ ম্যানেজমেন্ট সফটওয়্যার কম যন্ত্রপাতিতে লম্বা লাইন কমায়, গ্রাহককে আপডেট রাখে এবং ব্যস্ত সার্ভিস এলাকা সামলাতে সাহায্য করে।"
     },
     "id": {
