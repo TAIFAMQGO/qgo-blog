@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "what-causes-checkout-bottlenecks",
+   "pubDate": "2026-12-20T02:00:31.000Z",
+   "img": "img/what-causes-checkout-bottlenecks.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/ce8730a0-0c55-4a2d-b7fa-2419d9c262a4.webp",
+   "langs": {
+    "en": {
+     "title": "What Causes Checkout Bottlenecks in Stores?",
+     "description": "Learn what causes checkout bottlenecks in busy stores, how to spot the real constraint, and practical ways to keep customers moving before peak hours."
+    }
+   }
+  },
+  {
    "slug": "customer-check-in-systems",
    "pubDate": "2026-12-18T02:01:49.000Z",
    "img": "img/customer-check-in-systems.webp",
