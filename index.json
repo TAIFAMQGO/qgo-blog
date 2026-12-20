@@ -9,6 +9,66 @@
     "en": {
      "title": "What Causes Checkout Bottlenecks in Stores?",
      "description": "Learn what causes checkout bottlenecks in busy stores, how to spot the real constraint, and practical ways to keep customers moving before peak hours."
+    },
+    "zh-tw": {
+     "title": "結帳瓶頸怎麼來的？找出門市大排長龍的真正原因",
+     "description": "結帳為什麼總是卡住？認識繁忙門市常見的結帳瓶頸成因，學會找出真正的癥結，趕在尖峰來臨前讓隊伍動起來。"
+    },
+    "zh-hk": {
+     "title": "結賬樽頸從何而來？拆解店舖大排長龍的真正原因",
+     "description": "結賬為何經常受阻？了解繁忙店舖出現結賬樽頸的成因，找出真正癥結，在高峰時段來臨前令人龍保持流動。"
+    },
+    "zh-cn": {
+     "title": "结账瓶颈是怎么形成的？找准门店排长队的真正原因",
+     "description": "结账为什么总是卡住？了解繁忙门店结账瓶颈的常见成因，学会找准真正的症结，赶在高峰到来前让队伍动起来。"
+    },
+    "ja": {
+     "title": "レジ混雑の原因とは？ボトルネックの見つけ方と解消策",
+     "description": "レジのボトルネックはなぜ起こるのか。混雑の本当の原因を見極める方法と、ピーク前に打てる実践的な改善策を解説します。"
+    },
+    "ko": {
+     "title": "매장 계산대 병목의 원인: 줄이 막히는 이유와 해결 방법",
+     "description": "붐비는 매장의 계산대 병목은 왜 생길까요? 진짜 원인을 찾는 방법과 피크 시간 전에 고객 흐름을 원활하게 만드는 실전 해결책을 소개합니다."
+    },
+    "tl": {
+     "title": "Ano ang Sanhi ng Bottleneck sa Checkout ng mga Tindahan?",
+     "description": "Alamin ang sanhi ng bottleneck sa checkout, paano makita ang tunay na sagabal, at paano panatilihing umuusad ang mga customer bago mag-peak hours."
+    },
+    "fr": {
+     "title": "Goulots d’étranglement en caisse : quelles en sont les causes ?",
+     "description": "Découvrez les causes des goulots d’étranglement en caisse, comment repérer le vrai point de blocage et fluidifier la file avant les heures de pointe."
+    },
+    "es": {
+     "title": "Cuellos de botella en caja: ¿qué los causa en las tiendas?",
+     "description": "Descubre qué causa los cuellos de botella en caja, cómo detectar el verdadero obstáculo y cómo mantener la fila en movimiento antes de las horas pico."
+    },
+    "pt": {
+     "title": "O que causa gargalos no caixa das lojas?",
+     "description": "Entenda o que causa gargalos no caixa em lojas movimentadas, como achar o verdadeiro entrave e como manter a fila andando antes do horário de pico."
+    },
+    "ru": {
+     "title": "Почему в магазине возникают заторы на кассе?",
+     "description": "Почему на кассе возникают заторы, как найти настоящее узкое место и что сделать до часа пик, чтобы очередь в магазине не стояла на месте."
+    },
+    "ar": {
+     "title": "ما أسباب الاختناقات عند الدفع في المتاجر؟",
+     "description": "تعرّف على أسباب الاختناقات عند الدفع في المتاجر المزدحمة، وكيف تكتشف مصدرها الحقيقي، وخطوات عملية للحفاظ على انسيابية الحركة قبل ساعات الذروة."
+    },
+    "hi": {
+     "title": "चेकआउट पर रुकावट क्यों आती है? दुकानों के लिए कारण और उपाय",
+     "description": "जानें कि व्यस्त दुकानों में चेकआउट पर रुकावट क्यों आती है, असली अड़चन कैसे पहचानें और पीक आवर्स से पहले ग्राहकों को आगे कैसे बढ़ाते रहें।"
+    },
+    "bn": {
+     "title": "দোকানের চেকআউটে জট কেন হয়? কারণ ও সমাধান",
+     "description": "ব্যস্ত দোকানে চেকআউটে জট কেন হয়, আসল বাধা কীভাবে চিনবেন আর ব্যস্ত সময়ের আগেই গ্রাহকদের সচল রাখার বাস্তব উপায় জেনে নিন।"
+    },
+    "id": {
+     "title": "Apa Penyebab Antrean Kasir Tersendat di Toko?",
+     "description": "Kenali penyebab antrean kasir tersendat di toko ramai, cara menemukan hambatan sebenarnya, dan langkah praktis agar antrean lancar sebelum jam sibuk."
+    },
+    "th": {
+     "title": "คอขวดหน้าแคชเชียร์เกิดจากอะไร สาเหตุที่คิวจ่ายเงินติดขัดและวิธีแก้",
+     "description": "รู้ทันสาเหตุของคอขวดหน้าแคชเชียร์ วิธีหาต้นตอที่แท้จริง และแนวทางที่ทำได้จริงเพื่อให้คิวเดินต่อเนื่องก่อนถึงช่วงพีค"
     }
    }
   },
