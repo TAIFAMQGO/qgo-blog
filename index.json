@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Reduce Visible Lines in Your Store",
      "description": "Learn how to reduce visible lines with mobile queues, clearer service flow, and real-time wait updates that keep customers moving and staff focused daily."
+    },
+    "zh-tw": {
+     "title": "如何減少店內排隊人龍？讓隊伍移到客人手機上",
+     "description": "用手機排隊、清楚的服務動線與即時等候通知，減少現場看得見的排隊人龍，讓客人順暢前進、工作人員專心服務。"
+    },
+    "zh-hk": {
+     "title": "如何減少店內排隊人龍？讓輪候轉到客人手機",
+     "description": "以手機取籌、清晰服務流程及即時輪候通知，減少現場可見的人龍，讓客人暢順輪候、職員專注服務。"
+    },
+    "zh-cn": {
+     "title": "如何减少门店排队长龙？让队伍转到顾客手机上",
+     "description": "用手机排队、清晰的服务动线和实时等待通知，减少现场看得见的排队长龙，让顾客顺畅流动、员工专注服务。"
+    },
+    "ja": {
+     "title": "店舗で目に見える行列を減らす方法",
+     "description": "スマホでの順番待ち、わかりやすい案内、リアルタイム通知で、店舗の目に見える行列を減らす方法を解説。お客様もスタッフもスムーズに。"
+    },
+    "ko": {
+     "title": "매장에서 눈에 보이는 대기 줄을 줄이는 방법",
+     "description": "모바일 대기, 명확한 서비스 동선, 실시간 알림으로 눈에 보이는 대기 줄을 줄이고 고객 흐름과 직원 업무를 원활하게 만드는 방법."
+    },
+    "tl": {
+     "title": "Paano Bawasan ang Pisikal na Pila sa Iyong Tindahan",
+     "description": "Alamin kung paano bawasan ang pisikal na pila gamit ang mobile queue, mas malinaw na daloy ng serbisyo, at real-time na update sa paghihintay."
+    },
+    "fr": {
+     "title": "Réduire les files d’attente visibles dans votre commerce",
+     "description": "Réduisez les files d’attente visibles : file sur mobile, parcours plus clair et suivi en temps réel pour des clients sereins et une équipe concentrée."
+    },
+    "es": {
+     "title": "Cómo reducir las filas visibles en tu negocio",
+     "description": "Reduce las filas visibles con filas desde el celular, un flujo de atención más claro y avisos en tiempo real para clientes y personal."
+    },
+    "pt": {
+     "title": "Como reduzir filas visíveis na sua loja",
+     "description": "Reduza as filas visíveis com fila pelo celular, um fluxo de atendimento mais claro e atualizações em tempo real para clientes e equipe."
+    },
+    "ru": {
+     "title": "Как сократить живую очередь в магазине",
+     "description": "Как сократить живую очередь: электронная очередь на смартфоне, понятный порядок обслуживания и уведомления в реальном времени."
+    },
+    "ar": {
+     "title": "كيف تقلّل الطوابير الظاهرة في متجرك",
+     "description": "تعرّف على طرق تقليل الطوابير الظاهرة عبر طابور إلكتروني على الهاتف، وتنظيم أوضح للخدمة، وتحديثات فورية للانتظار تُريح العملاء والموظفين."
+    },
+    "hi": {
+     "title": "अपनी दुकान में दिखने वाली कतारें कैसे कम करें",
+     "description": "मोबाइल कतार, साफ़ सर्विस फ़्लो और रियल-टाइम अपडेट से दुकान में दिखने वाली कतारें घटाएँ, ताकि ग्राहक आगे बढ़ते रहें और स्टाफ़ काम पर ध्यान दे।"
+    },
+    "bn": {
+     "title": "আপনার দোকানে দৃশ্যমান লাইন কীভাবে কমাবেন",
+     "description": "মোবাইল সারি, স্পষ্ট সেবা প্রবাহ আর রিয়েল-টাইম আপডেট দিয়ে দোকানের দৃশ্যমান লাইন কমান — গ্রাহক এগিয়ে যাবেন, কর্মীরা থাকবেন কাজে মনোযোগী।"
+    },
+    "id": {
+     "title": "Cara Mengurangi Antrean yang Terlihat di Toko Anda",
+     "description": "Kurangi antrean yang terlihat di toko dengan antrean via ponsel, alur layanan jelas, dan info waktu tunggu real-time agar staf tetap fokus."
+    },
+    "th": {
+     "title": "วิธีลดแถวคิวที่ลูกค้ามองเห็นในร้านของคุณ",
+     "description": "วิธีลดแถวคิวที่มองเห็นในร้าน ด้วยคิวผ่านมือถือ ขั้นตอนบริการที่ชัดเจน และการแจ้งเวลารอแบบเรียลไทม์ ให้ลูกค้าไม่ต้องยืนออและพนักงานโฟกัสกับงานได้"
     }
    }
   },
