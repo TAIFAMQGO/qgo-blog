@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Digitize Store Waiting Without New Hardware",
      "description": "Learn how to digitize store waiting with a mobile queue that reduces visible lines, keeps customers informed, and lets teams serve people faster daily."
+    },
+    "zh-tw": {
+     "title": "店內排隊如何數位化？免添購硬體的叫號做法",
+     "description": "免添購新硬體，用手機排隊把店內等候數位化：減少店內人龍、讓客人隨時掌握進度，團隊每天也能更快服務客人。"
+    },
+    "zh-hk": {
+     "title": "店舖排隊如何數碼化？毋須新硬件的取籌方案",
+     "description": "毋須添置新硬件，以手機取籌將店舖輪候數碼化：減少店內人龍、讓客人掌握進度，團隊每天亦能更快服務客人。"
+    },
+    "zh-cn": {
+     "title": "门店排队如何数字化？无需新硬件的取号方案",
+     "description": "无需添置新硬件，用手机排队实现门店等候数字化：减少现场排长队，让顾客随时掌握进度，团队每天也能更快服务顾客。"
+    },
+    "ja": {
+     "title": "店舗の順番待ちをデジタル化する方法｜新しい機器は不要",
+     "description": "新しい機器なしで店舗の順番待ちをデジタル化する方法。スマホ受付で行列を減らし、お客様に状況を伝え、スタッフの対応をスムーズにします。"
+    },
+    "ko": {
+     "title": "새 장비 없이 매장 대기를 디지털화하는 방법",
+     "description": "새 장비 없이 매장 대기를 디지털화하는 방법. 모바일 대기로 눈에 보이는 줄을 줄이고 고객에게 진행 상황을 알리며 더 빠르게 응대하세요."
+    },
+    "tl": {
+     "title": "Paano I-digitize ang Pila sa Tindahan Nang Walang Bagong Hardware",
+     "description": "Gawing digital ang paghihintay sa tindahan: pila sa phone, mas kaunting nakapila, updated ang customer, at mas mabilis makapagsilbi ang staff."
+    },
+    "fr": {
+     "title": "Digitaliser l’attente en magasin sans nouveau matériel",
+     "description": "Digitalisez l’attente en magasin grâce à une file mobile : moins de files visibles, des clients informés et un service plus rapide au quotidien."
+    },
+    "es": {
+     "title": "Cómo digitalizar la espera en tu tienda sin hardware nuevo",
+     "description": "Digitaliza la espera en tu tienda con una fila desde el teléfono: menos filas visibles, clientes informados y un equipo que atiende más rápido."
+    },
+    "pt": {
+     "title": "Como digitalizar a espera na loja sem equipamento novo",
+     "description": "Digitalize a espera na sua loja com uma fila pelo celular: menos filas visíveis, clientes informados e equipe atendendo mais rápido todo dia."
+    },
+    "ru": {
+     "title": "Как внедрить электронную очередь в магазине без нового оборудования",
+     "description": "Как внедрить электронную очередь в магазине: клиенты ждут со смартфона и в курсе всего, живых очередей меньше, а персонал обслуживает быстрее."
+    },
+    "ar": {
+     "title": "كيف تحوّل الانتظار في متجرك إلى طابور رقمي دون أجهزة جديدة",
+     "description": "تعرّف على كيفية تحويل الانتظار في متجرك إلى طابور رقمي عبر الهاتف يقلّل الطوابير الظاهرة ويُبقي العملاء على اطلاع ويساعد فريقك على خدمتهم أسرع."
+    },
+    "hi": {
+     "title": "बिना नए हार्डवेयर के दुकान में इंतज़ार को डिजिटल कैसे बनाएँ",
+     "description": "मोबाइल कतार से दुकान का इंतज़ार डिजिटल बनाएँ: सामने लगी लाइनें घटाएँ, ग्राहकों को अपडेट देते रहें और टीम रोज़ तेज़ सर्विस दे सके।"
+    },
+    "bn": {
+     "title": "নতুন হার্ডওয়্যার ছাড়াই দোকানের অপেক্ষা ডিজিটাল করবেন যেভাবে",
+     "description": "মোবাইল সারিতে দোকানের অপেক্ষা ডিজিটাল করুন: দৃশ্যমান লাইন কমান, গ্রাহকদের জানিয়ে রাখুন, আর টিম যেন প্রতিদিন আরও দ্রুত সেবা দিতে পারে।"
+    },
+    "id": {
+     "title": "Cara Mendigitalkan Antrean Toko Tanpa Perangkat Keras Baru",
+     "description": "Digitalkan antrean toko lewat ponsel: antrean fisik berkurang, pelanggan selalu tahu kabarnya, dan tim bisa melayani lebih cepat setiap hari."
+    },
+    "th": {
+     "title": "วิธีเปลี่ยนการรอคิวในร้านเป็นดิจิทัล ไม่ต้องซื้ออุปกรณ์ใหม่",
+     "description": "เรียนรู้วิธีเปลี่ยนการรอคิวในร้านเป็นดิจิทัลด้วยคิวผ่านมือถือ ลดแถวที่มองเห็นได้ แจ้งความคืบหน้าให้ลูกค้า และช่วยให้ทีมให้บริการได้เร็วขึ้นทุกวัน"
     }
    }
   },
