@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "how-to-digitize-store-waiting",
+   "pubDate": "2026-12-24T01:54:38.000Z",
+   "img": "img/how-to-digitize-store-waiting.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/4877163a-8285-405b-9f07-ff30d67ee6dd.webp",
+   "langs": {
+    "en": {
+     "title": "How to Digitize Store Waiting Without New Hardware",
+     "description": "Learn how to digitize store waiting with a mobile queue that reduces visible lines, keeps customers informed, and lets teams serve people faster daily."
+    }
+   }
+  },
+  {
    "slug": "how-to-reduce-visible-lines",
    "pubDate": "2026-12-22T01:54:55.000Z",
    "img": "img/how-to-reduce-visible-lines.webp",
