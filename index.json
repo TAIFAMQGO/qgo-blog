@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "set-up-mobile-check-in-without-kiosks",
+   "pubDate": "2026-12-26T01:54:41.000Z",
+   "img": "img/set-up-mobile-check-in-without-kiosks.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/a9b19c23-4ee0-4e9b-b240-bac6e189fa6a.webp",
+   "langs": {
+    "en": {
+     "title": "How to Set Up Mobile Check In Without Kiosks",
+     "description": "Learn how to set up mobile check in for your location, reduce visible lines, keep customers informed, and launch fast without kiosks or app downloads."
+    }
+   }
+  },
+  {
    "slug": "how-to-digitize-store-waiting",
    "pubDate": "2026-12-24T01:54:38.000Z",
    "img": "img/how-to-digitize-store-waiting.webp",
