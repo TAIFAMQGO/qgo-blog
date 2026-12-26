@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Set Up Mobile Check In Without Kiosks",
      "description": "Learn how to set up mobile check in for your location, reduce visible lines, keep customers informed, and launch fast without kiosks or app downloads."
+    },
+    "zh-tw": {
+     "title": "手機報到怎麼設定？免自助報到機的 5 個步驟",
+     "description": "教你設定手機報到：減少門口看得見的排隊人潮、讓客人隨時掌握進度，不需自助報到機、不用下載 App，也能快速上線。"
+    },
+    "zh-hk": {
+     "title": "如何設定手機登記？毋須自助登記機的五個步驟",
+     "description": "教你設定手機登記：減少門口的實體人龍、讓客人隨時掌握進度，毋須自助登記機或下載 App，亦可快速推出。"
+    },
+    "zh-cn": {
+     "title": "手机签到怎么设置？无需自助签到机的5个步骤",
+     "description": "教你设置手机签到：减少门口看得见的排队人群、让顾客随时掌握进度，无需自助签到机或下载 App，也能快速上线。"
+    },
+    "ja": {
+     "title": "スマホ受付の導入方法｜キオスク端末なしで始める5ステップ",
+     "description": "キオスク端末もアプリのダウンロードも不要。スマホ受付で目に見える行列を減らし、お客様に状況を伝えながらすぐに運用を始める方法を解説します。"
+    },
+    "ko": {
+     "title": "키오스크 없이 모바일 체크인 도입하는 방법",
+     "description": "키오스크나 앱 설치 없이 모바일 체크인을 빠르게 도입해 눈에 보이는 대기 줄을 줄이고 고객에게 진행 상황을 알리는 방법을 소개합니다."
+    },
+    "tl": {
+     "title": "Paano Mag-set Up ng Mobile Check-In Nang Walang Kiosk",
+     "description": "Alamin kung paano mag-set up ng mobile check-in, bawasan ang pilang tanaw ng lahat, at ilunsad ito agad nang walang kiosk o app download."
+    },
+    "fr": {
+     "title": "Comment mettre en place l’enregistrement mobile sans borne",
+     "description": "Mettez en place l’enregistrement mobile : moins de files visibles, des clients informés et un lancement rapide, sans borne ni appli."
+    },
+    "es": {
+     "title": "Cómo configurar el check-in móvil sin kioscos",
+     "description": "Aprende a configurar el check-in móvil: menos filas visibles, clientes informados y un lanzamiento rápido, sin kioscos ni descargas de apps."
+    },
+    "pt": {
+     "title": "Como configurar o check-in pelo celular sem totem",
+     "description": "Aprenda a configurar o check-in pelo celular: menos filas visíveis, clientes informados e implantação rápida, sem totem nem download de app."
+    },
+    "ru": {
+     "title": "Как настроить регистрацию через смартфон без терминалов",
+     "description": "Как запустить регистрацию через смартфон: меньше живых очередей, клиенты в курсе, быстрый старт без терминалов и скачивания приложений."
+    },
+    "ar": {
+     "title": "كيف تُعدّ تسجيل الوصول عبر الهاتف دون أجهزة خدمة ذاتية",
+     "description": "أعِدّ تسجيل الوصول عبر الهاتف في موقعك لتقليل الطوابير الظاهرة وإبقاء العملاء على اطلاع، وانطلق بسرعة دون أجهزة خدمة ذاتية أو تنزيل تطبيقات."
+    },
+    "hi": {
+     "title": "बिना कियोस्क के मोबाइल चेक-इन कैसे सेट करें",
+     "description": "अपनी जगह पर मोबाइल चेक-इन सेट करें, दिखने वाली कतारें घटाएँ, ग्राहकों को अपडेट देते रहें और बिना कियोस्क या ऐप डाउनलोड के जल्दी शुरुआत करें।"
+    },
+    "bn": {
+     "title": "কিয়স্ক ছাড়া মোবাইল চেক-ইন কীভাবে চালু করবেন",
+     "description": "আপনার প্রতিষ্ঠানে কিয়স্ক বা অ্যাপ ডাউনলোড ছাড়াই দ্রুত মোবাইল চেক-ইন চালু করুন, চোখে পড়া লাইন কমান এবং গ্রাহকদের আপডেট দিন।"
+    },
+    "id": {
+     "title": "Cara Menyiapkan Check-In lewat Ponsel Tanpa Kios Layanan Mandiri",
+     "description": "Siapkan check-in lewat ponsel: kurangi antrean yang terlihat, pelanggan tetap dapat kabar, dan mulai cepat tanpa kios layanan mandiri atau aplikasi."
+    },
+    "th": {
+     "title": "วิธีตั้งระบบเช็กอินผ่านมือถือ ไม่ต้องใช้ตู้คีออสก์",
+     "description": "เรียนรู้วิธีตั้งระบบเช็กอินผ่านมือถือ ลดแถวคิวหน้าร้าน แจ้งความคืบหน้าให้ลูกค้ารู้ และเริ่มใช้ได้เร็วโดยไม่ต้องมีตู้คีออสก์หรือโหลดแอป"
     }
    }
   },
