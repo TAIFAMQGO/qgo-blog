@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "retail-line-tools",
+   "pubDate": "2026-12-28T01:54:33.000Z",
+   "img": "img/retail-line-tools.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/afdf8368-e76e-4565-ad01-efc8e59a4513.webp",
+   "langs": {
+    "en": {
+     "title": "Retail Line Tools That Reduce In-Store Waits",
+     "description": "Retail line tools help stores replace visible queues with mobile wait updates, less staff coordination, and more room for customers to shop more easily."
+    }
+   }
+  },
+  {
    "slug": "set-up-mobile-check-in-without-kiosks",
    "pubDate": "2026-12-26T01:54:41.000Z",
    "img": "img/set-up-mobile-check-in-without-kiosks.webp",
