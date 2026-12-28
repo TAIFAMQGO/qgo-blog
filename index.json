@@ -9,6 +9,66 @@
     "en": {
      "title": "Retail Line Tools That Reduce In-Store Waits",
      "description": "Retail line tools help stores replace visible queues with mobile wait updates, less staff coordination, and more room for customers to shop more easily."
+    },
+    "zh-tw": {
+     "title": "零售排隊工具：減少店內等候的實用做法",
+     "description": "零售排隊工具讓門市以手機等候通知取代店內排隊人龍，減少工作人員協調，也讓客人能更自在地逛街購物。"
+    },
+    "zh-hk": {
+     "title": "零售排隊工具：有效減少店內輪候時間",
+     "description": "零售排隊工具讓店舖以手機輪候通知取代店內人龍，減少職員協調工作，讓客人可以更自在地購物。"
+    },
+    "zh-cn": {
+     "title": "零售排队工具：减少门店等候的实用方法",
+     "description": "零售排队工具帮助门店用手机等候提醒取代现场长队，减少工作人员协调负担，让顾客更自在地逛店购物。"
+    },
+    "ja": {
+     "title": "小売店の行列対策ツール｜店内の待ち時間を減らす方法",
+     "description": "スマホで待ち状況を知らせて目に見える行列を減らし、スタッフの負担を軽くしながら、お客様が買い物を楽しめる余裕を生む行列対策ツールを解説します。"
+    },
+    "ko": {
+     "title": "리테일 대기 관리 도구로 매장 대기 시간 줄이기",
+     "description": "눈에 보이는 줄을 휴대폰 대기 안내로 바꿔 직원 부담을 덜고, 고객이 더 편하게 쇼핑하도록 돕는 리테일 대기 관리 도구를 소개합니다."
+    },
+    "tl": {
+     "title": "Mga Tool sa Pila para sa Retail: Paikliin ang Hintay sa Tindahan",
+     "description": "Gamit ang mga tool sa pila, napapalitan ng mobile na update ang pisikal na pila, gumagaan ang trabaho ng staff, at malayang makapamili ang customer."
+    },
+    "fr": {
+     "title": "Outils de file d’attente en magasin : réduire l’attente sur place",
+     "description": "Les outils de file d’attente remplacent les files visibles par un suivi mobile, soulagent le personnel et laissent les clients faire leurs achats."
+    },
+    "es": {
+     "title": "Herramientas de filas para tiendas que reducen la espera",
+     "description": "Las herramientas de filas cambian las filas visibles por avisos en el teléfono, menos coordinación del personal y más libertad para comprar."
+    },
+    "pt": {
+     "title": "Ferramentas de fila para o varejo que reduzem a espera na loja",
+     "description": "Ferramentas de fila ajudam lojas a trocar filas visíveis por avisos no celular, menos coordenação da equipe e mais espaço para o cliente comprar."
+    },
+    "ru": {
+     "title": "Инструменты для очередей в магазине: как сократить ожидание",
+     "description": "Инструменты для очередей помогают магазинам заменить живую очередь уведомлениями на телефон, разгрузить персонал и дать клиентам спокойно выбирать."
+    },
+    "ar": {
+     "title": "أدوات إدارة الطوابير لمتاجر التجزئة: انتظار أقل داخل المتجر",
+     "description": "تساعد أدوات إدارة الطوابير المتاجر على استبدال الطوابير الظاهرة بتحديثات على الهاتف، وتخفيف عبء التنسيق عن الموظفين، ومنح العملاء حرية التسوق."
+    },
+    "hi": {
+     "title": "रिटेल कतार टूल: दुकान में इंतज़ार घटाने के असरदार तरीके",
+     "description": "रिटेल कतार टूल दिखने वाली कतार की जगह फ़ोन पर अपडेट देते हैं, स्टाफ़ पर तालमेल का बोझ घटाते हैं और ग्राहकों को आराम से खरीदारी करने देते हैं।"
+    },
+    "bn": {
+     "title": "রিটেইল লাইন টুল: দোকানে অপেক্ষা কমানোর কার্যকর উপায়",
+     "description": "রিটেইল লাইন টুল দৃশ্যমান লাইনের বদলে ফোনে অপেক্ষার আপডেট দেয়, কর্মীদের সমন্বয়ের চাপ কমায় এবং গ্রাহকদের স্বচ্ছন্দে কেনাকাটার সুযোগ দেয়।"
+    },
+    "id": {
+     "title": "Alat Antrean Ritel untuk Mengurangi Waktu Tunggu di Toko",
+     "description": "Alat antrean ritel membantu toko mengganti antrean fisik dengan pembaruan di ponsel, meringankan koordinasi staf, dan memberi ruang berbelanja."
+    },
+    "th": {
+     "title": "เครื่องมือจัดคิวร้านค้าปลีก ช่วยลดเวลารอในร้าน",
+     "description": "เครื่องมือจัดคิวร้านค้าปลีกช่วยเปลี่ยนแถวที่มองเห็นได้เป็นการแจ้งสถานะผ่านมือถือ ลดภาระการประสานงานของพนักงาน และให้ลูกค้าเลือกซื้อของได้สบายขึ้น"
     }
    }
   },
