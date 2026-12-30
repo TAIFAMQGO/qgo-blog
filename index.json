@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "wait-time-messaging",
+   "pubDate": "2026-12-30T01:54:18.000Z",
+   "img": "img/wait-time-messaging.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/0204c998-a943-426a-8853-310d331472e2.webp",
+   "langs": {
+    "en": {
+     "title": "Wait Time Messaging That Keeps Customers Calm",
+     "description": "Wait time messaging keeps customers informed, reduces line frustration, and helps teams manage busy service periods with less effort and fewer walkouts."
+    }
+   }
+  },
+  {
    "slug": "retail-line-tools",
    "pubDate": "2026-12-28T01:54:33.000Z",
    "img": "img/retail-line-tools.webp",
