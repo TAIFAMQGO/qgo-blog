@@ -9,6 +9,66 @@
     "en": {
      "title": "Wait Time Messaging That Keeps Customers Calm",
      "description": "Wait time messaging keeps customers informed, reduces line frustration, and helps teams manage busy service periods with less effort and fewer walkouts."
+    },
+    "zh-tw": {
+     "title": "等候時間訊息怎麼寫？讓客人安心排隊的實用技巧",
+     "description": "清楚的等候時間訊息讓客人掌握排隊進度，減少焦躁與中途離開，也讓忙碌時段的團隊更省力。"
+    },
+    "zh-hk": {
+     "title": "輪候時間訊息怎樣寫？讓客人安心等候的實用技巧",
+     "description": "清晰的輪候時間訊息讓客人掌握排隊進度，減少焦躁及中途離開，亦令繁忙時段的團隊更省力。"
+    },
+    "zh-cn": {
+     "title": "等候时间提示怎么写？让顾客安心排队的实用技巧",
+     "description": "清晰的等候时间提示让顾客掌握排队进度，减少焦躁和中途离开，也让高峰时段的团队更省心。"
+    },
+    "ja": {
+     "title": "待ち時間メッセージでお客様を安心させる伝え方",
+     "description": "待ち時間の案内メッセージは、お客様の不安と行列のストレスを和らげ、混雑時の対応を楽にし、途中で帰るお客様も減らします。"
+    },
+    "ko": {
+     "title": "고객을 안심시키는 대기 시간 안내 메시지 작성법",
+     "description": "대기 시간 안내 메시지는 고객에게 상황을 알려 줄서기 스트레스를 줄이고, 바쁜 시간대에도 직원 부담과 고객 이탈을 줄여 줍니다."
+    },
+    "tl": {
+     "title": "Wait Time Messaging: Mga Mensaheng Nagpapakalma sa Customer",
+     "description": "Wait time messaging: updated ang customer, mas kaunti ang inis at umaalis sa pila, at mas magaan ang trabaho ng team kapag dagsa ang tao."
+    },
+    "fr": {
+     "title": "Messages sur le temps d’attente : gardez vos clients sereins",
+     "description": "Informer sur l’attente rassure vos clients, limite la frustration dans la file et allège le travail de vos équipes, avec moins d’abandons."
+    },
+    "es": {
+     "title": "Mensajes de tiempo de espera que tranquilizan a tus clientes",
+     "description": "Los mensajes de tiempo de espera informan a tus clientes, reducen la frustración en la fila y ayudan a tu equipo en horas pico, con menos abandonos."
+    },
+    "pt": {
+     "title": "Mensagens de tempo de espera que deixam os clientes tranquilos",
+     "description": "Mensagens de tempo de espera informam os clientes, reduzem a frustração na fila e ajudam a equipe nos horários de pico, com menos desistências."
+    },
+    "ru": {
+     "title": "Сообщения о времени ожидания, которые успокаивают клиентов",
+     "description": "Сообщения о времени ожидания держат клиентов в курсе, снижают раздражение в очереди и помогают в часы пик: меньше усилий и меньше ушедших клиентов."
+    },
+    "ar": {
+     "title": "رسائل وقت الانتظار التي تُبقي العملاء مطمئنين",
+     "description": "رسائل وقت الانتظار تُبقي العملاء على اطلاع، وتخفف توترهم في الطابور، وتساعد فريقك في أوقات الذروة بجهد أقل وعدد أقل ممن يغادرون قبل دورهم."
+    },
+    "hi": {
+     "title": "इंतज़ार के समय के मैसेज जो ग्राहकों को शांत रखें",
+     "description": "इंतज़ार के सही मैसेज ग्राहकों को अपडेट रखते हैं, कतार की झुंझलाहट घटाते हैं और व्यस्त समय में टीम का काम आसान कर बीच में लौटने वाले ग्राहक कम करते हैं।"
+    },
+    "bn": {
+     "title": "অপেক্ষার সময়ের বার্তা যা গ্রাহকদের শান্ত রাখে",
+     "description": "সঠিক অপেক্ষার বার্তা গ্রাহকদের আপডেট রাখে, লাইনের বিরক্তি কমায় এবং ব্যস্ত সময় কম পরিশ্রমে সামলাতে সাহায্য করে, ফলে মাঝপথে কম গ্রাহক ফিরে যান।"
+    },
+    "id": {
+     "title": "Pesan Waktu Tunggu yang Membuat Pelanggan Tetap Tenang",
+     "description": "Pesan waktu tunggu membuat pelanggan tetap terinformasi, meredam kesal di antrean, dan memudahkan tim saat ramai agar lebih sedikit yang batal antre."
+    },
+    "th": {
+     "title": "ข้อความแจ้งเวลารอคิว ช่วยให้ลูกค้ารออย่างสบายใจ",
+     "description": "ข้อความแจ้งเวลารอคิวช่วยให้ลูกค้ารู้สถานะ ลดความหงุดหงิดจากการต่อแถว และช่วยทีมรับมือช่วงงานยุ่งได้ง่ายขึ้นโดยมีลูกค้าเลิกรอกลางคันน้อยลง"
     }
    }
   },
