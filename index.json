@@ -1,6 +1,18 @@
 {
  "articles": [
   {
+   "slug": "manage-walk-in-customer-surges",
+   "pubDate": "2027-01-01T01:53:36.000Z",
+   "img": "img/manage-walk-in-customer-surges.webp",
+   "imageOrig": "https://afocirmbqdxnkyescnev.supabase.co/storage/v1/object/public/featured-images/47cccbfb-b22e-46cc-b5ea-3e59deb0fa86/workflows/16565adb-3188-46d5-b815-01df5a3bdf35.webp",
+   "langs": {
+    "en": {
+     "title": "How to Manage Walk-In Customer Surges Without Lines",
+     "description": "Learn how to manage walk-in customer surges with mobile queues, clear updates, and flexible staffing that keeps service moving and customers calm today."
+    }
+   }
+  },
+  {
    "slug": "wait-time-messaging",
    "pubDate": "2026-12-30T01:54:18.000Z",
    "img": "img/wait-time-messaging.webp",
