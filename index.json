@@ -9,6 +9,66 @@
     "en": {
      "title": "How to Manage Walk-In Customer Surges Without Lines",
      "description": "Learn how to manage walk-in customer surges with mobile queues, clear updates, and flexible staffing that keeps service moving and customers calm today."
+    },
+    "zh-tw": {
+     "title": "現場來客暴增怎麼辦？不必大排長龍的尖峰應對法",
+     "description": "用手機排隊、清楚的等候更新與彈性人力調度應付現場來客暴增，讓服務順暢運作，客人也能安心等候。"
+    },
+    "zh-hk": {
+     "title": "即場客人突然激增？毋須大排長龍的高峰應對方法",
+     "description": "以手機取籌、清晰的輪候更新及靈活的人手調配應對即場客人激增，令服務持續運作，客人亦能安心等候。"
+    },
+    "zh-cn": {
+     "title": "门店客流突增怎么办？不用排长队的高峰应对方法",
+     "description": "用手机排队、清晰的等候更新和灵活的人员调配应对现场客流突增，让服务顺畅运转，顾客也能安心等待。"
+    },
+    "ja": {
+     "title": "飛び込み客の来店ラッシュ対策｜行列なしで急な混雑を乗り切る方法",
+     "description": "スマホでの順番待ち、わかりやすい状況案内、柔軟な人員配置で、サービスを止めずにお客様の不安を和らげ、飛び込み客の急な混雑を乗り切る方法を解説します。"
+    },
+    "ko": {
+     "title": "워크인 고객 급증 대응법: 대기 줄 없이 혼잡 관리하기",
+     "description": "모바일 대기, 명확한 안내, 유연한 인력 배치로 서비스 흐름을 유지하고 고객을 안심시키며 워크인 고객 급증에 대응하는 방법을 알아봅니다."
+    },
+    "tl": {
+     "title": "Paano Harapin ang Biglang Dagsa ng Walk-in Customer Nang Walang Pila",
+     "description": "Harapin ang biglang dagsa ng walk-in gamit ang mobile queue, malinaw na updates, at flexible na staffing: tuloy ang serbisyo, kalmado ang customer."
+    },
+    "fr": {
+     "title": "Pics d’affluence sans rendez-vous : les gérer sans file d’attente",
+     "description": "Gérez les pics de clients sans rendez-vous grâce à une file d’attente mobile, des délais clairs et un personnel flexible, pour un service fluide."
+    },
+    "es": {
+     "title": "Cómo gestionar picos de clientes sin cita y evitar filas",
+     "description": "Gestiona los picos de clientes sin cita con filas virtuales, avisos claros y personal flexible para un servicio ágil y clientes tranquilos."
+    },
+    "pt": {
+     "title": "Como lidar com picos de clientes sem agendamento e evitar filas",
+     "description": "Saiba lidar com picos de clientes sem agendamento com fila pelo celular, espera clara e equipe flexível para um atendimento ágil e clientes tranquilos."
+    },
+    "ru": {
+     "title": "Наплыв клиентов без записи: как справиться без очередей",
+     "description": "Электронная очередь, понятные уведомления и гибкое распределение персонала помогут пережить наплыв клиентов без записи спокойно и без заторов."
+    },
+    "ar": {
+     "title": "ذروة توافد العملاء دون موعد: كيف تديرها بلا طوابير",
+     "description": "تعرّف على إدارة ذروة توافد العملاء دون موعد عبر طابور على الهاتف وتحديثات واضحة وتوزيع مرن للموظفين يُبقي الخدمة متحركة والعملاء مطمئنين."
+    },
+    "hi": {
+     "title": "वॉक-इन ग्राहकों की अचानक भीड़ को बिना कतार के कैसे संभालें",
+     "description": "मोबाइल कतार, साफ़ अपडेट और लचीली स्टाफ़ तैनाती से वॉक-इन ग्राहकों की अचानक भीड़ संभालें, ताकि सर्विस चलती रहे और ग्राहक शांत रहें।"
+    },
+    "bn": {
+     "title": "ওয়াক-ইন গ্রাহকের হঠাৎ ভিড়: লাইন ছাড়াই সামলানোর উপায়",
+     "description": "মোবাইল সারি, স্পষ্ট আপডেট ও নমনীয় কর্মী বণ্টনে ওয়াক-ইন গ্রাহকের হঠাৎ ভিড় সামলান — সেবা থাকবে সচল, গ্রাহক থাকবেন নিশ্চিন্ত।"
+    },
+    "id": {
+     "title": "Lonjakan Pelanggan Walk-In: Cara Mengatasinya Tanpa Antrean",
+     "description": "Atasi lonjakan pelanggan walk-in dengan antrean di ponsel, info jelas, dan pengaturan staf fleksibel agar layanan lancar dan pelanggan tetap tenang."
+    },
+    "th": {
+     "title": "วิธีรับมือลูกค้า walk-in ที่มาพร้อมกันจำนวนมาก โดยไม่ต้องต่อแถว",
+     "description": "รับมือลูกค้า walk-in ที่แห่เข้าร้านพร้อมกัน ด้วยคิวผ่านมือถือ การแจ้งสถานะที่ชัดเจน และการจัดพนักงานแบบยืดหยุ่น ให้บริการลื่นไหล ลูกค้ารออย่างสบายใจ"
     }
    }
   },
